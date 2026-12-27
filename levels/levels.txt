@@ -1,0 +1,9322 @@
+; Made by tools/levelgen 500 (seed 1). '#' is outside the board, letters are blocks.
+; colors: one digit per block, a first. door: side, first cell x y, length, color, lock count.
+level 1 time 35 par 7 proven 1 limit 9 score 110
+ecca
+edda
+e.ba
+.fb.
+.f..
+colors 933949
+door D 2 4 2 9 0
+door L 0 0 2 3 0
+door D 0 4 1 4 0
+end
+level 2 time 35 par 5 proven 1 limit 7 score 110
+.dbb
+.dbb
+..aa
+ccaa
+cc..
+colors 4022
+door U 2 0 2 4 0
+door L 0 1 2 2 0
+door R 3 1 2 0 0
+end
+level 3 time 35 par 6 proven 1 limit 8 score 129
+a...
+aae.
+cdeb
+cd.b
+cd.b
+colors 34040
+door R 3 0 2 3 0
+door R 3 2 3 0 0
+door U 2 0 1 4 0
+end
+level 4 time 35 par 6 proven 1 limit 8 score 145
+..aa
+.cae
+bcce
+b.dd
+b..d
+colors 44552
+door D 2 4 1 2 0
+door R 3 1 3 4 0
+door L 0 3 2 5 0
+end
+level 5 time 30 par 5 proven 1 limit 7 score 182
+dd.b
+.dbb
+ccc.
+a...
+aa..
+colors 2231
+door U 1 0 2 1 0
+door L 0 0 1 3 0
+door R 3 1 2 2 0
+end
+level 6 time 50 par 8 proven 1 limit 11 score 206
+bbc.
+.fcc
+#fd#
+#ae#
+.a..
+colors 883818
+door R 2 2 1 1 0
+door L 1 2 2 8 0
+door R 3 0 2 3 0
+end
+level 7 time 45 par 8 proven 1 limit 11 score 244
+cce.
+c.ee
+..aa
+bba.
+bfd.
+ffdd
+colors 754457
+door R 3 1 2 5 0
+door L 0 3 2 4 0
+door D 0 5 2 7 0
+end
+level 8 time 45 par 7 proven 1 limit 9 score 252
+be.c
+bddc
+bb.a
+...a
+..aa
+colors 99166
+door R 3 0 3 9 0
+door U 0 0 1 1 0
+door U 2 0 2 6 0
+end
+level 9 time 45 par 7 proven 1 limit 9 score 273
+aac.
+aac.
+.cce
+d.be
+ddb.
+.bb.
+colors 75875
+door R 3 2 3 8 0
+door L 0 4 2 7 0
+door D 0 5 2 5 0
+end
+level 10 time 45 par 9 proven 1 limit 12 score 281
+...##
+.e.##
+ff.##
+g.abb
+gdaac
+gdacc
+colors 0791000
+door D 0 5 2 0 0
+door L 0 0 2 9 0
+door R 4 4 2 1 0
+door L 0 2 1 7 0
+end
+level 11 time 45 par 8 proven 1 limit 10 score 244
+ee#cc
+e.#dc
+.ffdd
+.bba.
+..baa
+...a.
+colors 304838
+door R 4 3 2 4 0
+door L 0 1 3 3 0
+door D 1 5 2 0 0
+door U 3 0 2 8 0
+end
+level 12 time 50 par 8 proven 1 limit 10 score 344
+eebb.
+e.bdd
+aa#dd
+a..cc
+...c.
+colors 34727
+door R 4 0 2 4 0
+door U 0 0 2 2 4
+door D 2 4 2 7 0
+door L 0 0 2 3 0
+end
+level 13 time 60 par 9 proven 1 limit 12 score 335
+ee.#
+ea.#
+dacc
+dabc
+#.b.
+#.b.
+colors 73536
+door R 3 2 3 7 2
+door L 1 4 2 5 0
+door U 1 0 2 6 0
+door L 0 0 3 3 0
+end
+level 14 time 40 par 6 proven 1 limit 8 score 348
+#aad
+caad
+cc.d
+c.b.
+..b#
+colors 7531
+door D 0 4 2 7 3
+door L 0 2 3 3 0
+door R 3 0 2 5 0
+door D 2 4 1 1 2
+end
+level 15 time 50 par 9 proven 1 limit 12 score 411
+ffddd
+bb.a.
+cb.a.
+cc.aa
+c.ee.
+colors 704002
+door L 0 0 2 0 0
+door D 1 4 2 2 0
+door R 4 1 3 4 0
+door U 1 0 2 7 0
+end
+level 16 time 60 par 12 proven 0 limit 15 score 388
+ee#..
+ec#.f
+ccc..
+aaagb
+.a.db
+.h.db
+colors 28339393
+door D 1 5 3 2 7
+door R 4 2 2 3 0
+door L 0 1 2 9 0
+door D 4 5 1 8 4
+end
+level 17 time 70 par 12 proven 1 limit 15 score 430
+#...#
+bbe..
+bb...
+gdaaa
+dddca
+#d.f#
+colors 5722000
+door D 1 5 3 2 0
+door L 0 2 2 5 3
+door R 4 2 2 7 0
+door U 2 0 1 0 0
+end
+level 18 time 55 par 11 proven 1 limit 14 score 424
+ff#.h
+.aadh
+aa.dd
+cccge
+bbc.e
+.b#..
+colors 73383863
+door L 0 2 2 7 7
+door R 4 4 2 3 0
+door L 0 0 1 6 6
+door U 3 0 2 8 0
+end
+level 19 time 55 par 8 proven 1 limit 10 score 407
+#cc#
+#cc#
+da..
+aaee
+#b.#
+#b.#
+colors 06788
+door L 0 2 2 0 0
+door L 1 0 2 6 2
+door R 3 2 1 8 0
+door R 2 0 2 7 2
+end
+level 20 time 75 par 12 proven 1 limit 15 score 551
+..ddd
+efdc.
+ee.cc
+aaabc
+a#gbb
+..g..
+colors 4450080
+door D 3 5 2 5 0
+door U 0 0 3 0 0
+door R 4 2 2 4 0
+door L 0 3 1 8 6
+end
+level 21 time 55 par 11 proven 1 limit 14 score 382
+.dcgf
+.dcgf
+#ccg#
+#aa.#
+bbb..
+eb.h.
+colors 46464585
+door U 2 0 2 4 0
+door L 0 4 2 6 0
+door R 3 2 2 5 0
+door D 1 5 1 8 4
+end
+level 22 time 65 par 14 proven 1 limit 18 score 445
+ca.gh
+caihh
+#.i.#
+#.bb#
+jdfe.
+jdfe.
+colors 3669627392
+door D 4 5 1 9 0
+door U 1 0 1 2 0
+door L 1 2 2 3 0
+door D 0 5 2 6 0
+door U 0 0 1 7 0
+end
+level 23 time 75 par 12 proven 1 limit 15 score 508
+.bc.g
+bbbe.
+#b.e#
+#..e#
+faaa.
+fddd.
+colors 1866066
+door D 2 5 3 6 0
+door L 1 2 1 1 6
+door U 2 0 3 8 3
+door U 1 0 1 0 0
+end
+level 24 time 70 par 11 proven 1 limit 14 score 453
+bbb.
+bdd.
+bd..
+ef..
+eea.
+ccaa
+colors 150480
+door L 0 4 2 4 0
+door D 0 5 2 1 5
+door L 0 2 2 8 0
+door U 0 0 3 5 4
+door R 3 5 1 0 0
+end
+level 25 time 70 par 11 proven 1 limit 14 score 538
+eee.f
+ebbb.
+.cca.
+##caa
+##ddd
+##..d
+colors 594912
+door D 2 5 1 2 0
+door R 4 2 2 9 0
+door L 2 4 2 5 5
+door U 1 0 3 1 0
+door R 4 0 2 4 3
+end
+level 26 time 65 par 11 proven 1 limit 14 score 461
+#b.d
+bb.d
+ee.d
+.ea.
+caaf
+cc.#
+colors 944866
+door U 1 0 1 8 0
+door D 1 5 2 9 0
+door L 0 2 2 4 0
+door R 3 1 2 6 0
+end
+level 27 time 55 par 12 proven 1 limit 15 score 493
+#aa.#
+#...#
+gefff
+g.h.c
+gi.dc
+#ibd#
+#bbd#
+colors 334435449
+door R 4 3 2 3 0
+door U 0 2 1 9 0
+door U 1 0 1 4 0
+door L 0 3 1 5 0
+end
+level 28 time 70 par 13 proven 1 limit 16 score 489
+.dd..
+gdabb
+g.abb
+gaabb
+.eee.
+.eccc
+.efff
+colors 9995388
+door U 1 0 3 3 5
+door L 0 0 2 5 0
+door L 0 3 3 9 0
+door D 1 6 3 8 0
+end
+level 29 time 70 par 15 proven 1 limit 19 score 516
+###dg.
+##dd.f
+#a.cff
+e..cik
+ejcc..
+.j.bhb
+.j.bbb
+colors 89394843289
+door D 0 6 3 9 0
+door D 4 6 2 3 0
+door L 0 4 1 2 5
+door R 5 5 2 4 0
+door U 3 0 2 8 0
+end
+level 30 time 70 par 13 proven 0 limit 16 score 513
+.e#fg
+.ebbg
+.eeb.
+aaahd
+acccd
+..#.d
+colors 22465220
+door D 0 5 1 6 0
+door R 4 2 2 2 0
+door U 0 0 2 5 0
+door R 4 5 1 0 0
+door L 0 3 1 4 0
+end
+level 31 time 40 par 11 proven 1 limit 14 score 392
+ciiaa.
+ccaa..
+#eee.#
+#..ff#
+hbb...
+ggbddd
+colors 955221215
+door R 4 2 2 9 5
+door D 0 5 2 5 0
+door D 4 5 2 1 0
+door L 1 3 1 2 0
+end
+level 32 time 65 par 13 proven 0 limit 16 score 523
+.d..b
+.ddbb
+#.a.#
+#c..#
+ccc.h
+eee.h
+gggff
+colors 58198144
+door L 1 2 2 9 0
+door U 1 0 3 1 0
+door D 1 6 3 8 0
+door R 4 5 2 4 0
+door D 4 6 1 5 5
+end
+level 33 time 60 par 12 proven 1 limit 15 score 497
+accce
+aabbe
+....e
+.ffhh
+..fd.
+.g.d.
+gggdd
+colors 91886165
+door L 0 3 3 8 0
+door R 4 2 2 1 0
+door D 1 6 3 6 0
+door L 0 0 1 5 7
+door U 3 0 2 9 6
+end
+level 34 time 65 par 14 proven 1 limit 17 score 541
+..fii
+h.ff.
+.d.eg
+dddee
+cccb.
+cccb.
+.aabb
+colors 980999992
+door U 0 0 2 2 8
+door U 2 0 3 9 0
+door R 4 2 2 0 0
+door L 0 4 3 8 6
+end
+level 35 time 75 par 14 proven 0 limit 17 score 611
+.ccc..
+.d.c..
+dddee.
+.gaee.
+ggaeef
+.baaff
+bb..hh
+colors 62558295
+door R 5 5 2 2 0
+door L 0 1 3 6 6
+door U 1 0 2 9 4
+door D 3 6 2 8 0
+door L 0 4 2 5 0
+end
+level 36 time 75 par 13 proven 1 limit 16 score 516
+aa#cc
+.a#ce
+.dd.e
+bdb.e
+bbbfg
+...gg
+colors 4853048
+door R 4 2 2 8 0
+door R 4 0 2 5 0
+door R 4 4 2 4 0
+door D 1 5 2 3 0
+door D 3 5 1 0 0
+end
+level 37 time 65 par 12 proven 1 limit 15 score 553
+..bbb.
+ffbccc
+febccc
+.ee.ga
+.d..ga
+.dd..a
+colors 4616046
+door R 5 2 2 1 6
+door D 2 5 2 4 0
+door U 3 0 2 0 4
+door L 0 0 3 6 0
+end
+level 38 time 70 par 15 proven 0 limit 19 score 523
+.ee...
+aa.ggg
+affddd
+ff.d..
+#ccc.#
+#cibb#
+#h.b.#
+colors 077931199
+door L 0 2 2 1 0
+door R 5 1 2 7 0
+door L 1 4 2 9 0
+door U 0 0 2 3 6
+door U 3 0 2 0 0
+end
+level 39 time 65 par 15 proven 0 limit 18 score 550
+db##c.
+dbhhcc
+bbff.c
+ggjje.
+ag..ee
+aa...i
+a.##.i
+colors 0068002929
+door D 2 5 2 6 0
+door R 5 4 3 0 0
+door L 0 1 1 9 0
+door L 0 5 2 8 0
+door U 2 1 2 2 0
+end
+level 40 time 100 par 15 proven 1 limit 18 score 718
+##ddd
+#.cd.
+a.cbb
+aacce
+af.ee
+fff..
+.gg..
+colors 6650142
+door L 0 3 2 0 3
+door D 0 6 2 6 0
+door L 0 6 1 2 5
+door U 2 0 2 1 0
+door D 2 6 3 4 0
+door R 4 4 3 5 0
+end
+level 41 time 60 par 13 proven 1 limit 16 score 417
+.bb.e
+gb.ee
+g.a..
+caaff
+cchhf
+..#.d
+ii#.d
+colors 159890355
+door L 0 3 2 5 0
+door U 1 0 1 8 0
+door L 0 5 2 9 0
+door R 4 0 2 3 0
+door R 4 4 2 0 0
+door U 3 0 2 1 0
+end
+level 42 time 70 par 14 proven 1 limit 17 score 573
+beee..
+beee..
+bb.ahh
+c..aa.
+c..aff
+ccdddf
+..idgg
+colors 090520010
+door R 5 0 3 0 0
+door U 1 0 3 5 0
+door L 0 3 3 9 4
+door R 5 3 1 1 5
+door L 0 0 2 2 0
+end
+level 43 time 75 par 16 proven 0 limit 20 score 571
+.....j
+.dddb.
+ed.bbb
+edgccc
+eegg.c
+aaa...
+hiiff.
+colors 4288667556
+door D 2 6 2 7 0
+door D 0 6 2 6 0
+door R 5 4 3 8 0
+door L 0 1 1 5 0
+door R 5 3 1 4 9
+door R 5 0 2 2 8
+end
+level 44 time 70 par 12 proven 1 limit 15 score 563
+fffaa
+eeaa.
+.e.bg
+.ddbg
+#dd.#
+#dd.#
+#.c.#
+#ccc#
+colors 4881032
+door L 1 6 2 2 0
+door L 0 0 1 3 0
+door R 3 4 2 0 0
+door L 0 1 2 4 0
+door R 4 2 2 8 0
+door U 3 0 2 1 0
+end
+level 45 time 80 par 15 proven 1 limit 18 score 653
+.b#gg
+.b#.c
+.bb.c
+eee.c
+eaddd
+aaa..
+ha.ff
+hh.ff
+colors 21195120
+door D 0 7 2 1 0
+door L 0 4 2 5 0
+door D 2 7 3 9 4
+door L 0 6 2 0 0
+door R 4 4 3 2 0
+end
+level 46 time 65 par 14 proven 0 limit 17 score 564
+fff.bb
+caaadb
+c.add.
+cc.ieg
+###.eg
+###eeg
+###..h
+###..h
+colors 948103818
+door D 4 7 2 8 0
+door L 0 0 2 1 0
+door R 5 2 1 3 0
+door R 5 4 3 0 0
+door U 1 0 3 9 0
+door D 1 3 2 4 0
+end
+level 47 time 85 par 18 proven 0 limit 22 score 587
+ddaaak
+d.eejj
+..bb.j
+#ibb.#
+#gbb.#
+.gfhcc
+..ff.c
+colors 70184504840
+door L 0 0 3 0 0
+door R 4 3 2 8 0
+door U 4 0 2 4 0
+door U 2 0 2 1 0
+door D 3 6 3 7 5
+door L 1 3 2 5 0
+end
+level 48 time 80 par 15 proven 0 limit 18 score 600
+#.ca.#
+#.caa#
+#.cca#
+.ddeff
+bdggff
+b.gg.h
+bb...h
+colors 04481446
+door D 4 6 2 4 0
+door R 4 1 2 8 0
+door D 1 6 1 1 0
+door R 5 4 3 0 6
+door L 0 4 2 6 0
+end
+level 49 time 80 par 15 proven 1 limit 18 score 581
+eegffd
+beggfd
+baaa.d
+bb.ac.
+###cc.
+###.hh
+###.h.
+colors 55462062
+door D 3 6 2 4 0
+door U 1 0 2 0 0
+door L 3 4 2 2 0
+door R 5 0 3 5 0
+door U 3 0 2 6 0
+end
+level 50 time 95 par 15 proven 1 limit 18 score 779
+affe#
+aaee#
+a.ccc
+d.cb.
+d.bbb
+dd...
+#.g..
+#gg..
+colors 5165906
+door R 4 5 2 9 5
+door D 2 7 3 1 3
+door L 0 2 1 0 0
+door R 3 0 2 6 0
+door U 2 0 2 5 0
+end
+level 51 time 55 par 12 proven 1 limit 15 score 494
+g.cd.
+gccdd
+g.hhd
+fbb#.
+fbeee
+faae.
+.a...
+colors 35261191
+door R 4 1 3 6 0
+door L 0 2 2 3 0
+door D 0 6 1 9 0
+door D 3 6 2 5 0
+door R 4 4 2 2 0
+door U 0 0 3 1 0
+end
+level 52 time 80 par 15 proven 0 limit 18 score 587
+..cc#
+bb.c#
+bbfaa
+bb.aa
+.dgaa
+#dd.e
+#hhh.
+colors 10883873
+door L 0 1 3 0 4
+door L 1 5 1 3 0
+door U 1 0 2 1 4
+door R 4 4 2 8 0
+door R 3 1 1 7 0
+end
+level 53 time 85 par 15 proven 0 limit 18 score 623
+cccbb
+c.eeb
+ch.eg
+aaa.g
+..afg
+#...d
+##.dd
+colors 82790889
+door L 0 2 3 7 0
+door R 4 2 2 9 0
+door L 0 0 2 2 0
+door D 2 6 2 0 4
+door U 2 0 3 8 0
+end
+level 54 time 70 par 15 proven 0 limit 18 score 598
+.i#gg
+.i#be
+dddbb
+dhhba
+dfffa
+cc.aa
+.c...
+.....
+colors 091939936
+door U 0 0 2 1 6
+door L 0 5 3 9 0
+door R 4 2 2 6 0
+door D 0 7 2 0 6
+door R 4 0 1 3 0
+end
+level 55 time 95 par 20 proven 0 limit 24 score 678
+.fddd
+.ccc.
+hccce
+.bbee
+ggbii
+.g...
+aal.k
+alljj
+colors 949644749429
+door R 4 3 1 2 0
+door L 0 2 2 9 0
+door D 1 7 2 4 0
+door U 1 0 3 6 0
+door L 0 6 2 7 11
+end
+level 56 time 90 par 19 proven 1 limit 23 score 635
+kbbe..
+kbeeii
+hh.aaa
+hljja.
+cddgg.
+c.d.g.
+cc.fff
+colors 168739666783
+door L 0 2 3 8 0
+door L 0 5 1 9 0
+door U 3 0 2 6 0
+door L 0 0 2 3 0
+door R 5 4 2 7 0
+door D 3 6 3 1 8
+end
+level 57 time 75 par 15 proven 0 limit 18 score 586
+...ddd
+ee.d..
+ee.b.h
+eebbhh
+aaaggg
+f..ccc
+ff.ccc
+colors 84264356
+door L 0 1 1 8 0
+door R 5 4 2 6 0
+door U 1 0 3 2 7
+door D 2 6 2 3 0
+door R 5 1 3 4 0
+door L 0 5 1 5 0
+end
+level 58 time 80 par 19 proven 1 limit 23 score 579
+.hhhf
+edihl
+edill
+.dij.
+ggjjb
+g..ab
+.ccab
+kc.a.
+colors 981292991012
+door R 4 1 3 9 0
+door L 0 3 3 2 0
+door U 0 0 2 0 6
+door R 4 4 3 8 5
+door D 2 7 2 1 0
+end
+level 59 time 70 par 18 proven 0 limit 22 score 534
+fffii
+b..al
+bddaa
+bjd.g
+ejj.h
+eek..
+.mmcc
+.m.cc
+colors 9611334819119
+door U 2 0 2 1 0
+door L 0 2 1 4 10
+door L 0 4 3 6 6
+door D 2 7 3 3 0
+door D 0 7 2 9 0
+door R 4 1 1 8 0
+end
+level 60 time 95 par 21 proven 0 limit 25 score 738
+aaehhh
+a.e.h.
+jjeeii
+j.....
+kkdddf
+kbbdcf
+lbbccf
+lbb.gg
+colors 106012106051
+door L 0 1 2 6 0
+door U 3 0 2 5 11
+door L 0 4 3 1 0
+door D 2 7 1 2 7
+door R 5 1 3 0 0
+end
+level 61 time 65 par 14 proven 1 limit 17 score 483
+aa.ggg
+aa...g
+ccc.bb
+.eiibb
+fee.bb
+feddd#
+ff.d##
+.h.###
+colors 361695895
+door L 0 5 3 5 0
+door R 5 1 2 8 5
+door U 3 0 3 6 0
+door U 0 0 2 3 5
+door L 0 2 3 9 0
+door R 5 0 1 1 5
+end
+level 62 time 80 par 16 proven 1 limit 19 score 602
+e..a#
+eeaa#
+.c.dd
+hccdd
+.fc..
+.ffgg
+#fbgi
+#.bbi
+colors 055943574
+door U 0 0 1 7 0
+door D 1 7 2 0 0
+door R 3 0 2 9 0
+door D 3 7 2 5 0
+door L 0 3 3 3 0
+door U 2 0 2 4 0
+end
+level 63 time 70 par 14 proven 0 limit 17 score 574
+hha.c.
+hhaace
+.fdcce
+.fd.ge
+bbb.g#
+bbb.##
+...###
+colors 33264855
+door U 0 0 3 3 0
+door D 2 6 1 6 0
+door U 3 0 2 2 0
+door L 0 4 2 5 0
+door D 1 6 1 8 0
+door D 4 4 1 4 0
+end
+level 64 time 70 par 16 proven 0 limit 19 score 593
+bb.i#
+bea.#
+feaa.
+cea..
+cc.g.
+#ddg.
+#dhgj
+colors 4704616561
+door L 0 2 3 4 0
+door L 1 5 2 7 9
+door U 2 0 1 1 0
+door L 0 0 2 0 7
+door D 0 4 1 5 7
+door D 4 6 1 6 0
+end
+level 65 time 80 par 14 proven 1 limit 17 score 715
+#eee#
+#e..#
+#fff#
+#gf.#
+.gbbb
+..bcc
+.dcc.
+ddaaa
+colors 0832376
+door L 1 3 1 0 4
+door L 0 5 2 3 0
+door R 4 5 2 8 0
+door L 1 1 2 6 4
+door R 3 2 2 7 0
+door U 1 0 2 2 3
+end
+level 66 time 70 par 14 proven 0 limit 17 score 602
+hhh..#
+fccc..
+f.aaa.
+ffad..
+b.ad.e
+bb.dde
+#bgg.e
+colors 96725293
+door L 0 3 3 6 0
+door R 5 3 1 7 0
+door U 1 0 2 2 0
+door L 0 0 3 9 0
+door D 1 6 3 3 5
+door D 4 6 1 5 0
+end
+level 67 time 95 par 22 proven 0 limit 27 score 626
+.k.hhh
+gkke.f
+g.ee#f
+ll#.mf
+ilaadd
+.aaddj
+cc#..j
+.cbbnn
+colors 42462355547525
+door L 0 2 2 5 0
+door R 5 0 3 3 0
+door U 4 0 2 2 0
+door D 1 7 2 7 0
+door R 5 6 2 4 0
+door R 5 4 2 6 0
+end
+level 68 time 80 par 15 proven 1 limit 18 score 615
+hhagff
+haaa..
+ddc...
+ddcc..
+eec###
+eb.###
+bbb###
+colors 00431239
+door L 0 2 2 9 0
+door U 2 0 2 4 0
+door D 3 3 3 0 0
+door L 0 5 1 2 7
+door U 0 0 2 3 0
+door U 4 0 2 1 0
+end
+level 69 time 70 par 14 proven 1 limit 17 score 593
+cc.ee
+ccfff
+...bh
+.abbg
+aaa.g
+#a..g
+##.dd
+colors 03125049
+door R 4 1 1 9 0
+door U 0 0 2 3 0
+door R 4 3 2 1 0
+door L 0 4 1 5 0
+door D 2 6 1 4 0
+door L 0 3 1 2 0
+door U 2 0 3 0 0
+end
+level 70 time 95 par 19 proven 0 limit 23 score 734
+.g.cii
+.gccii
+bg.d.a
+b..dka
+bb.daa
+.e.hf.
+jehhf.
+.eeff.
+colors 31410384536
+door D 1 7 2 3 0
+door U 3 0 2 5 9
+door L 0 3 2 4 0
+door U 2 0 1 6 0
+door R 5 0 3 1 0
+door D 3 7 2 0 0
+door R 5 3 3 8 0
+end
+level 71 time 65 par 16 proven 0 limit 19 score 482
+.gc.ee
+.gccee
+.gcfee
+.ahhhd
+.aa.dd
+iijbb.
+ii.b..
+colors 8295056279
+door L 0 1 2 2 0
+door U 4 0 1 6 5
+door D 0 6 2 5 0
+door D 2 6 2 7 0
+door R 5 1 3 0 0
+door L 0 4 3 9 0
+door R 5 4 2 8 7
+end
+level 72 time 70 par 15 proven 1 limit 18 score 572
+c..fff
+c..dhh
+c.dddh
+.#.dbb
+.eeebb
+a..ebb
+aagggi
+.a..ii
+colors 293036088
+door R 5 0 3 0 0
+door U 0 0 3 6 0
+door D 3 7 2 8 0
+door L 0 3 3 2 0
+door R 5 4 3 3 0
+door U 3 0 2 9 0
+end
+level 73 time 75 par 16 proven 0 limit 19 score 624
+aa..gg
+aa...g
+cceidd
+cbee.d
+bbbhhh
+f.fh.j
+fff.jj
+colors 2439831513
+door L 0 2 2 2 9
+door U 3 0 3 4 0
+door D 0 6 2 8 0
+door R 5 3 2 9 0
+door L 0 4 2 1 0
+door D 3 6 3 3 0
+door R 5 5 2 5 8
+end
+level 74 time 80 par 21 proven 0 limit 25 score 553
+meeeddo
+m..edff
+lllaa.f
+#bb.a.#
+#hb.cc#
+..i..cn
+.jiig.n
+kjjigg.
+colors 164429447792772
+door D 2 7 2 7 0
+door R 6 6 2 4 0
+door U 4 0 2 9 0
+door R 6 1 2 2 0
+door U 0 0 2 1 11
+door L 0 5 2 6 13
+end
+level 75 time 95 par 17 proven 1 limit 21 score 747
+###fff
+##gfdd
+#.g.bd
+aagcbb
+aa.ccb
+aaeeh.
+..ehh.
+colors 15233708
+door U 4 0 2 5 0
+door L 0 3 3 1 6
+door D 2 6 1 0 0
+door R 5 2 2 2 6
+door R 5 5 2 8 5
+door R 5 0 2 7 0
+door D 3 6 2 3 0
+end
+level 76 time 75 par 20 proven 0 limit 24 score 544
+om..eee
+hmjjj.e
+hhggjf.
+.nadfff
+nnadkl.
+..addll
+cc.iibb
+cc.i.b.
+colors 872012113001100
+door L 0 0 2 1 0
+door L 0 3 2 7 14
+door D 3 7 3 0 0
+door R 6 2 2 2 0
+door U 0 0 2 3 8
+door D 1 7 1 8 8
+end
+level 77 time 85 par 18 proven 0 limit 22 score 657
+h...e.
+hhk.ee
+h.kc.e
+#acci#
+#agii#
+jaabb.
+dddbb.
+d.fff.
+colors 19589269333
+door D 0 7 2 1 7
+door U 1 0 2 9 0
+door R 5 0 2 8 0
+door R 5 5 2 3 0
+door R 4 3 2 5 0
+door U 0 0 1 6 0
+door R 5 7 1 2 0
+end
+level 78 time 85 par 18 proven 0 limit 22 score 638
+#.bbb.
+ee.fh.
+e..fgg
+.i.fgj
+cccaa.
+cccaa.
+dd.aa#
+colors 9616641628
+door R 5 1 2 1 0
+door D 3 6 1 4 0
+door L 0 3 3 9 8
+door U 3 0 1 2 0
+door D 0 6 1 8 0
+door R 5 4 2 6 0
+end
+level 79 time 80 par 17 proven 0 limit 21 score 644
+ggg..##
+ffgcci.
+ffccii.
+jjj..dh
+jjj..dh
+.b..dd.
+.bbaae.
+##aaeee
+colors 1040403915
+door U 5 1 2 0 0
+door L 0 0 2 3 0
+door R 6 1 2 9 7
+door L 0 3 2 4 0
+door D 3 7 3 5 0
+door R 6 5 2 1 0
+end
+level 80 time 105 par 18 proven 1 limit 22 score 791
+gcaaeh
+gcaeee
+gb..e.
+bbbff.
+##.d##
+##dd##
+##..##
+colors 05166792
+door D 0 3 1 9 0
+door R 5 0 3 6 0
+door U 3 0 2 7 0
+door R 3 5 2 0 0
+door U 0 0 3 5 0
+door L 2 5 2 1 0
+door L 0 0 1 2 0
+end
+level 81 time 65 par 17 proven 0 limit 21 score 510
+kkk.jj.
+daaajii
+ddal..f
+cd.l.gf
+ccllgg.
+cebbbh.
+eee.bh.
+.e.....
+colors 683125331052
+door L 0 1 2 0 0
+door R 6 0 2 5 0
+door D 4 7 3 6 0
+door L 0 4 3 2 0
+door R 6 5 3 1 0
+door R 6 2 3 3 0
+door U 0 0 3 8 0
+end
+level 82 time 90 par 21 proven 0 limit 25 score 627
+l....##
+lbb....
+lffeeei
+ffcc.gi
+jjcdhgg
+.aadhg.
+##akkkm
+colors 2033915435942
+door L 0 0 2 1 0
+door R 6 3 2 3 0
+door D 4 6 2 2 0
+door L 0 2 3 4 0
+door D 2 6 2 0 0
+door U 0 0 2 5 0
+door R 6 6 1 9 0
+end
+level 83 time 90 par 18 proven 1 limit 22 score 631
+dhheee
+dhfeee
+.ffbbi
+aabb..
+#a.gg#
+#.cg.#
+#ccc.#
+#.cjj#
+colors 0661399008
+door R 4 4 3 6 0
+door U 1 0 2 9 0
+door L 1 5 2 1 0
+door D 2 7 3 3 0
+door L 0 0 2 0 0
+door U 3 0 2 8 7
+end
+level 84 time 85 par 17 proven 1 limit 20 score 631
+hg##ji
+bg##ji
+bggaei
+bbaaee
+ddcfff
+ddc...
+..c...
+colors 9787675475
+door U 0 0 2 6 8
+door R 5 1 2 9 7
+door L 0 0 3 5 0
+door D 1 6 3 7 0
+door D 5 6 1 8 7
+door L 0 5 1 4 0
+end
+level 85 time 90 par 19 proven 0 limit 23 score 720
+..##h.
+..##hh
+...bbh
+ffjbbc
+dddigc
+eeiigc
+ee##ga
+..##aa
+colors 9561208288
+door D 2 5 2 2 0
+door R 5 3 2 5 0
+door U 4 0 1 6 0
+door U 2 2 2 0 0
+door L 0 6 2 9 0
+door R 5 0 3 8 0
+door L 0 2 1 1 0
+end
+level 86 time 85 par 17 proven 1 limit 20 score 641
+a.##..
+aa##b.
+cac.bb
+ccc.ff
+hdddff
+.dddii
+.gje.e
+gg.eee
+colors 8878969843
+door R 5 5 2 9 0
+door U 2 2 1 3 0
+door D 3 7 2 4 5
+door R 5 2 2 7 0
+door D 0 7 3 8 0
+door L 0 0 2 6 4
+end
+level 87 time 70 par 17 proven 0 limit 20 score 619
+...kkbb
+iihddbb
+iihddbb
+.jhdd..
+ggeee.c
+.geee.c
+.a.#.cc
+aa.#fff
+colors 37715678784
+door L 0 2 2 3 10
+door U 1 0 2 7 0
+door D 4 7 2 1 0
+door L 0 0 2 5 0
+door R 6 0 1 6 6
+door U 4 0 2 4 5
+door R 6 5 3 8 0
+end
+level 88 time 85 par 15 proven 1 limit 18 score 642
+###aa.
+###aa.
+###.gg
+###bbg
+e..b..
+eeddf.
+heddff
+hh.ccc
+colors 00153241
+door U 4 0 2 0 0
+door L 0 5 2 1 0
+door D 2 7 2 3 0
+door L 3 1 2 4 5
+door R 5 6 2 2 3
+door U 0 4 2 5 5
+end
+level 89 time 75 par 18 proven 0 limit 22 score 605
+ggg.bb
+g..bb.
+...fff
+..hjjj
+.lh..d
+.chiid
+acc.dd
+aaeeek
+colors 144367735776
+door U 2 0 2 1 11
+door L 0 1 2 4 0
+door R 5 5 1 5 7
+door R 5 1 3 3 0
+door L 0 7 1 6 0
+door D 2 7 3 7 0
+end
+level 90 time 105 par 22 proven 0 limit 26 score 807
+.jjeee
+cccaea
+cccaaa
+..ggg.
+..hhhm
+lli.bf
+dd##b.
+k.##bb
+colors 0368627969688
+door L 0 2 2 0 12
+door R 5 2 3 3 8
+door R 5 7 1 2 0
+door D 2 5 2 8 0
+door U 3 0 3 7 10
+door R 5 5 1 9 0
+door L 0 4 2 6 0
+end
+level 91 time 70 par 19 proven 0 limit 23 score 513
+cccee##
+cfle.##
+cff..hh
+aaa.j.g
+a..kj.g
+.nnkdmm
+##ikdbb
+##iddbb
+colors 93567323337722
+door R 6 2 2 2 0
+door U 0 0 3 9 11
+door U 5 2 2 7 0
+door R 6 4 3 6 10
+door D 3 7 2 3 0
+door L 0 1 3 5 10
+end
+level 92 time 70 par 17 proven 0 limit 20 score 591
+#..c.#
+#g.c.#
+#ggcb#
+#gjjb#
+ke.jbb
+.ei.dd
+eeaadd
+ffaadd
+.faah.
+colors 64918263138
+door R 5 5 2 3 0
+door L 0 6 3 8 0
+door U 1 0 2 6 0
+door R 4 0 2 2 10
+door L 1 1 3 1 0
+door U 3 0 2 4 7
+door U 5 4 1 9 4
+end
+level 93 time 85 par 21 proven 0 limit 25 score 643
+bb##..
+b.##.f
+kkd.jj
+kddcmm
+aaccll
+nnee..
+gge...
+.iihhh
+colors 74876154066077
+door D 2 7 2 8 0
+door U 0 0 2 6 0
+door U 5 0 1 1 0
+door L 0 0 1 5 0
+door L 0 4 2 4 0
+door R 5 1 1 0 0
+door L 0 6 2 7 0
+end
+level 94 time 85 par 21 proven 0 limit 25 score 664
+ddb..j#
+d.bb.j.
+ccc..jl
+ccc.eel
+fffkeeh
+.aakknh
+gaaknnh
+g..ii..
+#.iimmm
+colors 43846596755559
+door R 6 1 2 8 11
+door U 1 0 3 7 0
+door D 3 8 3 5 0
+door R 6 6 2 4 0
+door R 6 4 2 9 0
+door U 4 0 2 6 0
+door L 0 0 2 3 9
+end
+level 95 time 90 par 19 proven 0 limit 23 score 730
+##hh##
+jj...f
+aa.bbf
+aaddcc
+eeecc.
+eiii..
+.gggkk
+##..##
+colors 45060288966
+door R 5 4 1 6 0
+door D 4 6 1 2 0
+door U 0 1 2 5 0
+door L 0 1 2 0 0
+door R 5 3 1 8 0
+door U 4 1 2 4 5
+door L 0 6 1 9 0
+end
+level 96 time 80 par 21 proven 0 limit 25 score 641
+nnmll.k
+nhhddfg
+ehddfff
+ee..b..
+.jj.boc
+i.ibbac
+iii#.aa
+...#..a
+colors 188392915051983
+door U 1 0 2 1 0
+door L 0 6 2 3 0
+door L 0 3 2 2 0
+door D 0 7 3 5 0
+door R 6 2 2 9 0
+door U 5 0 2 8 0
+door R 6 5 1 0 0
+end
+level 97 time 90 par 18 proven 1 limit 22 score 649
+jjafff
+gaacf.
+geeei.
+g.be..
+##bb##
+##bd##
+##.d##
+##hd##
+colors 7124771013
+door R 3 4 3 4 0
+door U 2 0 1 2 0
+door L 2 5 1 0 5
+door D 2 7 2 3 6
+door R 5 1 2 7 0
+door U 0 0 2 1 0
+end
+level 98 time 90 par 18 proven 0 limit 22 score 678
+..cc##
+..ccaa
+ddd.aa
+dbbee.
+dbb.e.
+ibbf.g
+ii.fhg
+##ffhg
+colors 129679703
+door L 0 0 3 6 8
+door U 2 0 2 1 5
+door U 4 1 2 7 0
+door R 5 3 2 3 0
+door R 5 1 2 0 0
+door L 0 3 3 2 0
+door D 4 7 2 9 0
+end
+level 99 time 80 par 18 proven 0 limit 22 score 668
+j..ffkh
+j..fghh
+jcccggl
+ic..gb.
+ic.dbbb
+i.ea.b#
+..eaa##
+..ee###
+colors 056457675049
+door U 0 0 1 9 0
+door R 6 3 2 7 0
+door L 0 2 3 5 0
+door U 4 0 3 6 0
+door R 6 0 3 0 0
+door U 3 0 1 4 0
+end
+level 100 time 110 par 23 proven 0 limit 28 score 819
+eee..g.
+..eccg.
+aacc.ll
+aafffbb
+aa#kkb.
+ddd.hhh
+d#jjih.
+..jjii.
+colors 222907572542
+door L 0 1 2 0 0
+door U 1 0 3 7 0
+door R 6 5 1 4 7
+door D 2 7 3 2 0
+door L 0 5 2 9 0
+door R 6 2 2 5 0
+end
+level 101 time 75 par 19 proven 0 limit 23 score 531
+mm.c###
+m.ccc##
+k..ggg#
+ka.bff.
+iaab.d.
+iiabddd
+eeel.d.
+eeeljh.
+colors 8518578186102
+door D 1 7 3 5 0
+door D 4 7 2 2 8
+door R 6 5 3 8 0
+door R 6 3 2 0 0
+door U 0 0 3 1 0
+door L 0 2 1 7 8
+door L 0 1 1 6 6
+end
+level 102 time 90 par 20 proven 0 limit 24 score 648
+.gggff
+ii.bf.
+ii.bbh
+.aaahh
+#addd#
+#cddd#
+.cj.kk
+.c.eek
+..eel.
+colors 714208499878
+door R 5 6 2 7 0
+door U 1 0 2 9 0
+door R 5 1 3 4 0
+door L 0 0 2 2 0
+door D 2 8 3 0 0
+door L 0 2 2 8 0
+door U 4 0 2 1 0
+end
+level 103 time 85 par 19 proven 0 limit 23 score 662
+..ggg..
+hllee.k
+hld.eck
+hdd.ccc
+j...fc.
+jjaaff.
+ijaafb.
+i.aabb.
+colors 400659690301
+door R 6 3 3 4 0
+door D 2 7 2 9 0
+door L 0 2 3 0 0
+door L 0 5 2 1 0
+door U 1 0 2 3 0
+door U 3 0 3 6 0
+door R 6 1 2 5 0
+end
+level 104 time 85 par 22 proven 0 limit 26 score 643
+.kk#hjj
+.k.#hhj
+eefffh.
+edf....
+gdd.bbb
+g..nnnb
+gmmm.cc
+ii.#lca
+ii.#.aa
+colors 93198428482294
+door U 4 0 2 8 0
+door D 0 8 2 2 0
+door L 0 1 2 4 0
+door U 1 0 2 1 12
+door L 0 7 2 3 10
+door R 6 5 2 9 0
+end
+level 105 time 85 par 17 proven 1 limit 20 score 702
+cccd..
+c.ddde
+aaadee
+aggbbb
+a..b..
+#hh.f#
+#hhff#
+#i.j.#
+#iijj#
+colors 1049602032
+door R 5 2 2 6 0
+door L 0 1 3 1 7
+door L 1 6 3 9 7
+door U 3 0 3 4 0
+door R 4 7 2 0 0
+door U 0 0 2 3 0
+door D 2 8 2 2 0
+end
+level 106 time 85 par 24 proven 0 limit 29 score 647
+lll.jjj
+le.kknm
+pe.k#nn
+eeaadd.
+..fccd.
+offfqqq
+o.gg..b
+hh#giib
+hh....b
+colors 01127781723134283
+door U 4 0 3 3 0
+door L 0 2 2 2 0
+door D 2 8 3 7 0
+door R 6 4 2 8 0
+door R 6 7 1 0 0
+door L 0 4 3 1 0
+door U 1 0 2 4 0
+end
+level 107 time 85 par 21 proven 0 limit 25 score 653
+aa##dd
+ka##d.
+kkiiim
+jfnnc.
+jjlccc
+eeehhh
+..e.hb
+.g##bb
+.g##..
+colors 65619044144661
+door R 5 6 2 9 13
+door L 0 0 1 0 0
+door L 0 5 2 1 0
+door U 2 2 2 5 8
+door R 5 4 2 6 0
+door L 0 2 2 4 0
+end
+level 108 time 90 par 20 proven 0 limit 24 score 645
+aaddee
+afd..h
+liib.h
+liibbh
+j..bkk
+##g.##
+##gg##
+##cg##
+##cc##
+colors 131983025911
+door R 5 0 2 9 0
+door U 4 0 2 3 0
+door R 3 5 3 2 0
+door L 2 5 3 0 0
+door D 0 4 2 1 0
+door U 2 0 2 5 6
+door U 0 0 2 8 0
+end
+level 109 time 90 par 25 proven 0 limit 30 score 670
+pkk#i..
+f.k#ii.
+ffllri.
+fcddggg
+.cca.en
+hmmaaen
+...aeej
+bb.#.oo
+bb.#.qo
+colors 430475655556644666
+door L 0 4 1 6 0
+door L 0 1 3 7 15
+door D 5 8 2 4 0
+door U 5 0 2 5 0
+door L 0 5 2 3 13
+door R 6 6 2 0 14
+end
+level 110 time 100 par 27 proven 0 limit 32 score 712
+qqqkkkm
+rr.khll
+gg..hh.
+ggcccjj
+.dn#cf.
+ddi.afa
+.oooaaa
+sobee..
+s.bbe.p
+colors 4836444414518514161
+door U 2 0 3 5 0
+door R 6 4 2 3 0
+door R 6 6 2 6 0
+door D 4 8 2 8 0
+door L 0 0 2 4 0
+door D 0 8 3 1 0
+end
+level 111 time 70 par 19 proven 0 limit 23 score 505
+hh.d.#
+.bbdd#
+bb..d#
+jjggg.
+..ffn.
+.kk.aa
+#keeaa
+#.lccc
+#mmic.
+colors 62340973336673
+door R 4 2 1 0 0
+door L 0 1 2 6 0
+door U 2 0 2 4 0
+door L 1 6 2 3 0
+door R 5 5 2 2 0
+door R 5 4 1 7 0
+door R 5 3 1 9 0
+end
+level 112 time 80 par 17 proven 0 limit 20 score 678
+ff.ggg
+aaaih.
+a.iihj
+a.##hj
+b.##.j
+bb.dcc
+beedc.
+eedd..
+colors 8474221456
+door D 3 7 3 2 0
+door D 1 7 2 7 0
+door U 0 0 3 8 0
+door L 0 0 1 1 7
+door U 4 0 2 4 0
+door R 5 5 2 5 7
+door R 5 0 3 6 0
+end
+level 113 time 95 par 22 proven 0 limit 26 score 702
+eeegg.k
+e.igghk
+niic.hk
+m.ccchf
+mm.caaf
+bbllaaf
+bjjdaa#
+...d.##
+..dd###
+colors 04598299888898
+door R 6 0 3 9 0
+door U 0 0 2 0 7
+door L 0 2 3 8 0
+door R 6 4 2 4 10
+door D 5 6 1 2 0
+door D 0 8 3 5 9
+end
+level 114 time 85 par 17 proven 1 limit 20 score 692
+.dd.i.g
+fdd.ieg
+ffaa.eg
+fcacee.
+.ccc###
+.bbb###
+hhb.###
+h...###
+colors 460681274
+door D 2 7 2 4 0
+door D 5 3 2 7 0
+door U 5 0 1 2 0
+door L 0 4 2 0 0
+door L 0 0 3 1 0
+door R 6 0 3 8 0
+door L 0 6 2 6 0
+end
+level 115 time 80 par 22 proven 0 limit 26 score 621
+eeff###
+eeiii##
+eedd.b#
+add..b.
+aop..b.
+aajjjnl
+.mmjccl
+g..kcc.
+ggkkhhh
+colors 9007340574474447
+door U 0 0 2 3 0
+door R 6 5 2 4 0
+door L 0 1 3 9 10
+door L 0 4 3 0 0
+door D 0 8 3 7 0
+door R 3 0 1 5 0
+end
+level 116 time 100 par 24 proven 0 limit 29 score 679
+eee...
+.bbbd.
+.bfddh
+mbjjjh
+...ii.
+.giiak
+gggca.
+lnnca.
+ll.cco
+colors 417623666336622
+door L 0 1 3 4 9
+door L 0 4 1 3 0
+door L 0 6 2 6 0
+door D 0 8 3 1 10
+door R 5 6 3 7 8
+door R 5 2 1 2 0
+end
+level 117 time 90 par 20 proven 0 limit 24 score 639
+hhh...
+...bbg
+eeebbc
+.eabbc
+d.aff.
+daaffi
+d.##li
+kj##ll
+colors 987241517728
+door L 0 5 3 9 10
+door L 0 1 3 8 0
+door U 3 0 3 1 0
+door U 0 0 3 4 5
+door D 1 7 1 2 0
+door R 5 6 2 7 0
+door R 5 2 1 5 0
+end
+level 118 time 75 par 19 proven 1 limit 23 score 585
+#a.d.j#
+#adddj#
+aa..bbb
+cc..kkb
+cghfkl.
+.ggfill
+#g.fe.#
+#mmeee#
+colors 3419466411165
+door U 2 0 2 3 7
+door D 4 7 2 5 0
+door D 1 7 2 6 0
+door R 6 2 2 1 0
+door L 1 6 2 9 6
+door R 6 4 2 4 0
+end
+level 119 time 90 par 24 proven 0 limit 29 score 648
+..ggg.o
+p.ganno
+pbaaac.
+bbb.ccm
+jjj.f.m
+jjjdffi
+hhhdf.i
+hkkdd.i
+kkl.eee
+colors 9606117301760444
+door U 2 0 3 6 0
+door D 5 8 2 0 0
+door R 6 2 2 9 0
+door R 6 5 2 3 9
+door L 0 3 2 7 0
+door D 0 8 3 1 0
+door U 0 0 2 4 0
+end
+level 120 time 100 par 21 proven 0 limit 25 score 760
+f....k
+fiiggg
+.iig..
+bb##ee
+bc##ee
+lcchhh
+laadjh
+.add..
+colors 395292528366
+door R 5 6 2 2 0
+door D 0 7 1 6 0
+door D 2 7 2 8 0
+door R 5 0 2 9 0
+door U 0 0 3 5 0
+door L 0 0 2 3 0
+end
+level 121 time 65 par 17 proven 0 limit 20 score 540
+ccc#ggg
+ckk#.g.
+ca.eee.
+aaajje.
+..h....
+ibbb.dd
+iblf.dd
+iblffdd
+colors 115891509302
+door U 4 0 2 8 0
+door L 0 3 3 1 0
+door R 6 2 3 5 0
+door R 6 6 2 2 7
+door D 1 7 3 9 0
+door R 6 0 1 0 0
+door L 0 0 1 3 8
+end
+level 122 time 95 par 22 proven 0 limit 26 score 653
+jjgccmb
+jkkcheb
+..ahhh.
+.aaddl.
+##.dd##
+##.dd##
+##fff##
+##i..##
+colors 9824559911129
+door U 2 0 2 4 0
+door R 6 2 2 9 0
+door L 0 1 2 1 0
+door R 4 5 2 8 0
+door R 6 0 1 5 0
+door D 2 7 2 2 0
+end
+level 123 time 80 par 19 proven 0 limit 23 score 679
+..eee.
+.geeeb
+fgd.bb
+ffdaaa
+#dda.#
+#kka.#
+.hhhii
+c.cii.
+cccjj.
+colors 94952077949
+door R 5 6 3 9 0
+door R 5 1 2 0 5
+door U 3 0 2 5 9
+door L 0 6 2 2 5
+door L 1 4 2 4 0
+door L 0 1 2 7 0
+end
+level 124 time 95 par 22 proven 0 limit 26 score 704
+c.cbbb
+ccc..b
+ffm#.g
+ffmhhg
+ffhh.g
+aldiii
+aadkk.
+..deej
+....ej
+colors 1258984878887
+door R 5 4 3 8 0
+door U 3 0 2 1 8
+door L 0 4 2 2 7
+door L 0 6 2 5 0
+door L 0 0 2 9 7
+door R 5 1 3 4 0
+door D 1 8 3 7 0
+end
+level 125 time 100 par 22 proven 0 limit 26 score 751
+lhheek
+lhceej
+ldcee.
+fdd.am
+ffdaam
+bf.g.m
+bb##i.
+.b##i.
+colors 0419899429222
+door U 0 0 2 9 0
+door L 0 1 3 4 0
+door R 5 6 2 0 11
+door R 5 1 3 2 0
+door D 1 7 1 1 0
+door D 2 5 2 8 10
+end
+level 126 time 95 par 19 proven 0 limit 23 score 736
+.i..e.
+cc.eee
+ccaaak
+ccaaak
+dbb..g
+djbhgg
+ddhhff
+....ff
+colors 14734408757
+door R 5 5 2 1 10
+door L 0 6 2 4 0
+door L 0 2 3 3 0
+door U 3 0 2 8 8
+door D 1 7 2 0 0
+door U 0 0 1 5 6
+door R 5 2 3 7 0
+end
+level 127 time 80 par 18 proven 0 limit 22 score 681
+c.aaall
+ccaaall
+ciibbb.
+kkkb...
+kd...jj
+.dfffjj
+dd.gf..
+hhhg.ee
+hhhgg..
+colors 048710750881
+door L 0 5 3 8 0
+door D 5 8 2 1 0
+door U 5 0 2 7 0
+door R 6 0 2 4 0
+door D 2 8 3 5 6
+door L 0 3 2 0 0
+end
+level 128 time 80 par 22 proven 0 limit 26 score 590
+p....g
+pe.imm
+eeei.m
+baaij.
+bbajjj
+khh.cf
+k.hncl
+dddocc
+dddo..
+colors 6275758625036767
+door L 0 3 3 7 0
+door R 5 4 1 3 13
+door D 0 8 1 0 0
+door U 4 0 2 6 0
+door D 1 8 3 5 0
+door U 1 0 2 2 0
+door L 0 2 1 8 0
+end
+level 129 time 90 par 17 proven 1 limit 20 score 704
+ff....
+ff.iii
+ffgggi
+hd.cgc
+hddccc
+h.bb.e
+.abaee
+.aaa..
+colors 704017329
+door L 0 0 2 9 0
+door R 5 1 3 7 0
+door L 0 6 2 4 0
+door R 5 4 2 1 0
+door D 2 7 1 2 0
+door L 0 3 2 3 0
+door D 0 7 2 0 0
+end
+level 130 time 110 par 25 proven 0 limit 30 score 785
+ollff.
+ll.ffj
+.kk.bj
+#k.bb#
+#.aa.#
+naammm
+ngggdd
+ie.h.c
+ieehcc
+colors 167093297039297
+door R 5 0 2 1 13
+door L 1 3 2 7 0
+door L 0 0 2 9 0
+door D 4 8 2 6 8
+door U 4 0 2 0 0
+door R 5 6 1 2 0
+door D 0 8 2 3 0
+end
+level 131 time 80 par 21 proven 0 limit 25 score 589
+mgo.###
+eggd###
+ekkd###
+ejdd###
+.jbb..h
+.bb.afh
+cccaafl
+..i.nnl
+colors 204298454250955
+door U 0 0 3 4 0
+door R 3 1 3 9 0
+door L 0 2 3 2 0
+door R 6 5 2 0 0
+door U 4 4 1 8 0
+door L 0 5 2 5 0
+end
+level 132 time 90 par 19 proven 1 limit 23 score 706
+##.aa##
+##aa.##
+.bb.ddd
+.bbeeed
+kkiiie.
+.ffcc..
+##fcj##
+##gh.##
+colors 79064613634
+door R 6 2 2 7 9
+door R 4 1 1 1 0
+door D 2 7 2 9 7
+door D 5 5 2 0 8
+door D 0 5 1 3 0
+door L 0 4 2 6 0
+door L 2 6 2 4 0
+end
+level 133 time 95 par 21 proven 0 limit 25 score 683
+#kkkb#
+#ddjb#
+#f.jb#
+#ffll#
+hhhiii
+..ggei
+m.g.ee
+mccaae
+m.ca..
+colors 6637091098438
+door D 4 8 2 6 0
+door L 1 0 2 3 0
+door R 5 5 2 9 0
+door U 2 0 3 0 0
+door D 1 8 2 1 0
+door L 0 5 3 8 0
+door R 4 1 1 4 0
+door L 1 2 1 7 0
+end
+level 134 time 90 par 22 proven 0 limit 26 score 692
+ggg#d.m
+g..#ddm
+gbbb.fm
+ibbb.fk
+iicaafk
+.icca.k
+jj.c.ee
+jj.#neh
+.ll#n.h
+colors 07733454367361
+door D 4 8 3 7 0
+door R 6 6 2 1 0
+door L 0 7 2 0 10
+door D 1 8 2 3 0
+door L 0 1 3 5 0
+door D 3 6 1 4 0
+door R 6 2 3 6 0
+end
+level 135 time 90 par 21 proven 0 limit 25 score 701
+.dm..#
+dddkk#
+fd.ccc
+f.bc.g
+ffbllg
+ejb.hg
+ee.hhh
+#iii.a
+#.i..a
+colors 6413127338222
+door U 1 0 1 8 11
+door L 0 4 2 1 0
+door D 2 8 1 4 0
+door U 3 0 1 7 10
+door L 0 2 2 6 0
+door R 5 5 3 2 0
+door D 3 8 3 3 0
+end
+level 136 time 80 par 15 proven 0 limit 18 score 684
+##.ibb
+##iibb
+aaa.bb
+aaa...
+.gd.e.
+hfd.ee
+hffc##
+h.cc##
+colors 294465180
+door D 2 7 2 0 0
+door R 3 6 2 5 5
+door R 5 0 3 9 6
+door U 2 0 2 6 0
+door R 5 4 2 2 0
+door L 0 4 3 8 0
+door L 2 0 2 4 0
+door U 5 0 1 1 0
+end
+level 137 time 85 par 19 proven 0 limit 23 score 677
+##.cc.
+##.cc.
+##hbkg
+aaab.g
+af.bb.
+affiii
+jed.##
+.edd##
+.ee.##
+colors 78412956117
+door R 5 1 3 7 0
+door L 0 4 3 2 0
+door L 0 7 2 4 0
+door U 1 3 1 5 0
+door D 0 8 2 9 0
+door R 5 4 2 1 0
+door U 4 0 2 8 0
+door D 4 5 1 6 0
+end
+level 138 time 105 par 25 proven 0 limit 30 score 726
+oimmjjb
+oii...b
+pgig.bb
+pgggnnn
+f.d#dhh
+ffdddhe
+....c.e
+aaaccce
+..alkkk
+colors 5498520144680584
+door U 1 0 2 4 0
+door R 6 4 2 1 0
+door L 0 1 1 6 13
+door R 6 6 3 5 0
+door L 0 6 2 0 0
+door L 0 2 2 8 0
+door D 3 8 3 9 13
+door L 0 4 2 2 7
+end
+level 139 time 85 par 20 proven 0 limit 24 score 621
+.d.bh.
+cddbbg
+c.dibg
+ccaaag
+#.aaa#
+#..f.#
+..jff.
+eej.fl
+eej.kk
+colors 905422862578
+door U 2 0 2 4 0
+door U 4 0 1 8 0
+door R 5 2 2 9 10
+door D 3 8 2 2 0
+door D 1 8 2 0 8
+door L 0 0 3 5 0
+door R 4 4 1 6 0
+door R 5 6 1 7 0
+end
+level 140 time 120 par 29 proven 0 limit 35 score 836
+m...il.
+cccdiif
+cccddff
+kkkdbbb
+kkkh.bj
+..aha.j
+nnaaa..
+ngggpoe
+..qqpee
+colors 66690392500170325
+door R 6 0 3 9 0
+door D 4 8 1 7 8
+door U 3 0 3 6 0
+door L 0 6 1 1 0
+door L 0 2 2 5 0
+door R 6 4 2 3 0
+door D 3 8 1 2 0
+door L 0 7 2 0 0
+end
+level 141 time 70 par 16 proven 1 limit 19 score 541
+#h.ff#
+.hffbb
+.c.cbb
+.cccbb
+daaa..
+d.aggj
+..eeej
+iiie.j
+#kkk.#
+colors 26802073751
+door L 0 6 2 2 0
+door U 1 0 2 6 0
+door U 0 1 1 5 0
+door L 0 4 2 8 0
+door R 5 5 2 0 0
+door L 1 8 1 7 0
+door D 1 8 3 1 0
+door L 0 1 2 3 0
+end
+level 142 time 85 par 19 proven 0 limit 23 score 684
+.hha..
+kkaaab
+kkda.b
+ffddjb
+f.di..
+ccgi.#
+ccgi##
+eee###
+colors 72104686138
+door L 0 2 2 8 0
+door D 0 7 3 7 0
+door L 0 5 3 0 7
+door U 3 0 2 6 0
+door R 5 2 1 3 0
+door U 5 0 1 2 5
+door U 1 0 2 1 0
+door R 2 7 1 4 0
+end
+level 143 time 80 par 18 proven 0 limit 22 score 650
+#lee..#
+#.e.g.#
+dhhhgaa
+dfffgga
+dfff.jj
+cc...jj
+ccii.kk
+#ii.kk#
+#bb...#
+colors 693801330732
+door L 1 7 2 0 0
+door L 0 3 2 6 0
+door D 3 8 1 2 0
+door R 6 3 3 3 0
+door R 5 7 2 1 0
+door U 3 0 2 7 8
+door D 2 8 1 8 0
+door R 6 6 1 9 8
+end
+level 144 time 75 par 16 proven 1 limit 19 score 619
+j..aii
+ddeaa.
+d.ea..
+ggg.h.
+#ccch#
+#fc.h#
+#ffbb#
+#fbb.#
+colors 4231852119
+door L 1 4 1 9 0
+door U 0 0 2 4 6
+door U 5 0 1 8 0
+door U 3 0 2 1 0
+door R 5 2 2 2 0
+door L 0 2 2 3 0
+door D 2 7 2 5 7
+end
+level 145 time 95 par 22 proven 0 limit 26 score 673
+ll...aa
+.lhhha.
+.fhjj..
+fffdddg
+..b.edg
+kbbeeig
+k..#.im
+ccc#.im
+ccc#.nn
+colors 82624104094566
+door L 0 6 2 1 0
+door R 6 6 2 2 0
+door U 2 0 2 8 0
+door R 6 4 1 9 0
+door L 0 1 2 4 0
+door D 1 8 2 5 0
+door R 6 2 2 6 0
+door D 6 8 1 0 0
+end
+level 146 time 85 par 21 proven 0 limit 25 score 683
+aailll
+kaiih.
+nnf.b.
+meffbb
+meefc.
+meggcc
+..g...
+dddjj.
+colors 98616035984595
+door L 0 6 1 5 0
+door R 5 0 3 6 0
+door U 3 0 2 0 0
+door R 5 5 1 4 0
+door D 3 7 3 1 0
+door U 1 0 2 3 0
+door D 0 7 2 9 0
+door L 0 2 2 8 0
+end
+level 147 time 90 par 21 proven 0 limit 25 score 695
+l.didkk
+l.ddd..
+l..cgge
+hf.ccge
+hff.cee
+h.fabbb
+jj.aamb
+.j.amm.
+colors 1289374461767
+door R 6 3 3 3 0
+door D 1 7 2 7 0
+door U 4 0 2 1 0
+door L 0 1 2 2 0
+door R 6 0 3 4 0
+door U 1 0 1 6 0
+door L 0 5 2 9 0
+door D 3 7 2 8 0
+end
+level 148 time 80 par 17 proven 0 limit 20 score 689
+##.a.##
+##aaa##
+##.ad##
+##ccd##
+ffccdhh
+ffcc.h.
+...g..b
+ee.gibb
+colors 712880569
+door L 2 2 2 5 0
+door D 2 7 3 7 6
+door R 6 4 3 8 0
+door U 0 4 2 1 6
+door U 2 0 2 6 0
+door L 0 5 2 0 0
+door R 6 7 1 9 0
+door U 5 4 2 2 6
+end
+level 149 time 90 par 21 proven 0 limit 25 score 656
+g.ddmf
+ccdd.f
+ccddff
+ekk...
+eeabbb
+eaaah.
+#.alhh
+##nnnj
+###ii.
+colors 53790461144401
+door L 0 0 3 4 0
+door U 2 0 3 5 12
+door D 3 8 2 9 0
+door R 5 6 2 1 0
+door U 0 0 2 0 0
+door L 0 4 2 7 0
+door D 2 7 1 6 0
+door R 5 1 1 3 0
+end
+level 150 time 110 par 26 proven 0 limit 31 score 779
+##okk.a
+.qlll.a
+.qlfppa
+ii.ffrr
+mnnfchh
+ddbbcc.
+ddb..ee
+ddjgg.e
+..jj.##
+colors 050232761670763307
+door R 6 4 1 7 0
+door L 0 6 2 5 12
+door R 6 2 1 1 9
+door L 0 1 3 0 0
+door R 6 5 2 3 0
+door D 3 8 2 2 0
+door D 5 7 2 6 0
+end
+level 151 time 70 par 20 proven 0 limit 24 score 545
+#mnll..
+.mml..g
+amffkkg
+aa.fi.g
+.cdbie.
+.cdbieh
+.ddbbee
+jj.oo.#
+colors 190188737484151
+door R 6 1 1 5 10
+door L 0 5 2 4 0
+door U 1 0 2 1 0
+door L 0 7 1 3 0
+door D 1 7 2 8 0
+door R 6 3 3 9 13
+door U 6 0 1 0 7
+door U 5 0 1 7 0
+end
+level 152 time 80 par 20 proven 0 limit 24 score 659
+m...hh
+mgg.hh
+ggkkjj
+#aac.#
+#aacc#
+eeidcd
+eeiddd
+.bllff
+.bb.ff
+colors 2374820705409
+door L 0 7 2 3 9
+door U 3 0 2 7 0
+door D 2 8 3 4 0
+door L 0 0 2 8 9
+door R 5 6 1 5 0
+door D 0 8 1 9 5
+door U 0 0 2 2 0
+door R 5 1 2 0 0
+end
+level 153 time 95 par 27 proven 0 limit 32 score 693
+.aakkko
+d.a..mm
+ddgg.fm
+#d.gbf#
+#.eebn#
+jhhebn.
+jshqqll
+psrq.cc
+p.r.iic
+colors 7482952299792097799
+door D 2 8 1 5 0
+door L 0 1 2 0 14
+door D 0 8 2 9 0
+door L 0 5 3 4 17
+door D 4 8 2 2 0
+door R 6 0 2 7 0
+door R 6 7 2 8 15
+end
+level 154 time 90 par 22 proven 0 limit 26 score 691
+nnffah.
+nneaahh
+.iee.bh
+ki..bbb
+kk...jj
+g.cdjj.
+ggcdd.#
+mgccd##
+mml.###
+colors 70215032263907
+door L 0 0 3 2 0
+door L 0 4 3 3 0
+door U 3 0 2 5 0
+door L 0 7 2 7 0
+door L 0 3 1 9 0
+door R 6 2 2 0 0
+door D 1 8 3 6 0
+door U 5 0 2 1 10
+end
+level 155 time 105 par 25 proven 0 limit 30 score 744
+nnnkkk
+lggghk
+llighh
+.iic..
+bbbc.e
+pa.ooe
+maa.d.
+mfjddd
+ffj...
+colors 9839921697493789
+door R 5 1 1 8 0
+door U 4 0 2 6 8
+door R 5 6 2 7 0
+door L 0 0 2 3 0
+door U 0 0 3 1 0
+door D 4 8 2 2 0
+door L 0 7 2 4 9
+door L 0 3 2 9 0
+end
+level 156 time 95 par 20 proven 0 limit 24 score 695
+.iig.g
+..iggg
+ccc..e
+aachhe
+aabbbe
+aabbbd
+.jjj.d
+.fffdd
+colors 3270960317
+door R 5 2 2 1 8
+door D 0 7 3 2 8
+door L 0 5 2 7 0
+door L 0 0 3 3 0
+door R 5 5 3 9 4
+door D 3 7 3 6 0
+door U 0 0 3 0 0
+end
+level 157 time 90 par 23 proven 0 limit 28 score 619
+...b###
+..bbb##
+hhjjd.#
+ha.jlll
+aaaoook
+.am.ffk
+.cccgfg
+.iieggg
+.neee..
+colors 782389318680333
+door L 0 7 2 8 0
+door R 6 6 3 7 13
+door U 1 0 2 6 10
+door L 0 4 1 2 6
+door L 0 5 1 0 0
+door D 0 8 2 9 0
+door D 5 8 2 1 0
+door R 6 4 2 3 0
+end
+level 158 time 90 par 19 proven 0 limit 23 score 705
+gg..bb
+a..ebb
+aa.ee.
+laie.h
+liiijh
+..kff.
+c.##fd
+cc##dd
+colors 019558377076
+door R 5 4 2 7 0
+door D 2 5 2 8 0
+door U 4 0 1 6 0
+door L 0 4 3 5 0
+door D 0 7 2 9 7
+door U 1 0 2 0 0
+door R 5 0 2 1 10
+door L 0 0 1 3 9
+end
+level 159 time 85 par 17 proven 1 limit 20 score 700
+##aaa##
+##aaa##
+##ee.##
+fccehh.
+fcc.hi.
+f.d.gii
+##ddg##
+##.bg##
+##bb.##
+colors 805009317
+door D 5 5 2 0 0
+door R 4 6 2 8 7
+door R 6 3 2 1 0
+door U 5 3 2 5 6
+door D 4 8 1 3 0
+door U 1 3 1 9 0
+door D 0 5 2 7 0
+end
+level 160 time 95 par 21 proven 0 limit 25 score 740
+##.bmmm
+##bbjjj
+.aaajjj
+ea...ii
+eafh.ii
+eefccc.
+k.f.lc.
+kgdd.##
+kggd.##
+colors 7006892440436
+door L 0 4 3 7 0
+door D 0 8 3 6 0
+door R 6 4 1 3 0
+door D 5 6 2 4 0
+door U 2 0 2 2 0
+door R 6 2 2 0 0
+door U 5 0 2 8 0
+door U 0 2 1 9 0
+end
+level 161 time 65 par 18 proven 0 limit 22 score 536
+khhee.
+kkheel
+.mmggd
+.ai.gd
+.af.dd
+aaf...
+bb.jjj
+bccc..
+colors 1509328299338
+door L 0 3 3 1 12
+door U 3 0 3 9 0
+door U 1 0 2 5 8
+door R 5 1 2 8 0
+door R 5 4 2 2 0
+door D 0 7 3 0 6
+door L 0 1 2 3 0
+end
+level 162 time 90 par 19 proven 0 limit 23 score 729
+.kkk.j.
+.kggjj.
+aaagbbl
+aaabb.l
+ddd.cc.
+#ii.cc#
+#.ifcc#
+#h.fe.#
+#hhfee#
+colors 892125437795
+door U 5 0 2 2 0
+door R 5 8 1 1 0
+door L 1 6 2 4 0
+door D 6 4 1 5 0
+door R 5 5 2 3 0
+door D 1 8 2 7 0
+door U 2 0 3 9 0
+door D 3 8 3 8 0
+end
+level 163 time 95 par 28 proven 0 limit 34 score 622
+.bb#mq.
+.n.#.kr
+p.lodkg
+.aaaddg
+jjasegg
+j..hhi.
+fffcci.
+.f.c.it
+colors 37778285488000778072
+door D 2 7 3 3 11
+door D 5 7 1 4 12
+door L 0 4 2 7 0
+door R 6 4 2 2 0
+door R 6 1 3 8 0
+door R 6 6 1 5 10
+door U 5 0 1 0 0
+end
+level 164 time 90 par 22 proven 0 limit 26 score 698
+.hmb.aa
+ggmbbaa
+g.oobaa
+iiddfff
+.nd.ccc
+kkk.c..
+llkeee.
+..jje..
+colors 508482372543886
+door R 6 4 3 5 0
+door D 0 7 3 4 0
+door R 6 0 1 6 0
+door D 3 7 2 0 0
+door L 0 1 2 8 0
+door U 2 0 2 3 0
+door D 5 7 1 7 0
+door L 0 7 1 2 0
+end
+level 165 time 90 par 22 proven 0 limit 26 score 710
+cc.bbbg
+cc.bddg
+nm..ddg
+nmk.lll
+nmm.ffl
+.a.ffjj
+aaaejj.
+.a.eiih
+...eihh
+colors 57287742764420
+door L 0 6 3 0 7
+door R 6 5 3 4 0
+door R 6 2 3 7 0
+door U 2 0 3 5 7
+door U 0 0 2 8 0
+door D 3 8 3 6 7
+door L 0 3 3 2 0
+end
+level 166 time 90 par 24 proven 0 limit 29 score 699
+#qlmmk#
+fjj.mkk
+ffbee.o
+.fb.e.o
+..bbppo
+.dhh...
+addnccc
+aadn.gc
+#aiigg#
+colors 29566786463899844
+door R 6 5 1 4 0
+door D 2 8 2 8 0
+door U 1 0 2 9 0
+door L 0 3 2 3 0
+door L 0 6 2 5 0
+door U 4 0 2 6 0
+door D 4 8 2 7 10
+door R 6 1 3 2 9
+end
+level 167 time 95 par 20 proven 0 limit 24 score 706
+dddaia
+d..aaa
+ghh.cc
+g.hcc.
+fffll.
+fffbb.
+.j.bee
+kkk.e.
+colors 377017082673
+door L 0 0 1 6 0
+door U 1 0 3 0 0
+door R 5 3 2 8 0
+door D 2 7 3 7 0
+door L 0 1 2 1 0
+door L 0 3 2 3 0
+door D 5 7 1 2 0
+end
+level 168 time 85 par 18 proven 1 limit 22 score 673
+jjjkii
+fj.iib
+fgggbb
+hgggcc
+haacc.
+haa...
+ee.dd.
+eedd..
+colors 78594033556
+door R 5 5 2 0 0
+door L 0 0 2 5 0
+door R 5 1 2 9 0
+door D 2 7 2 4 0
+door L 0 2 2 7 0
+door L 0 6 1 6 0
+door R 5 3 2 8 8
+door U 1 0 3 3 0
+end
+level 169 time 90 par 21 proven 0 limit 25 score 681
+##a.bbc
+##abbcc
+.aa.k.e
+.hhh..e
+iii.gee
+.id.ggl
+jddd..l
+jjfff##
+.mfff##
+colors 6655329517759
+door L 0 5 2 5 0
+door D 5 6 2 9 0
+door L 2 0 2 2 0
+door R 6 3 3 3 0
+door L 0 7 2 7 0
+door U 4 0 3 1 0
+door R 6 0 3 6 0
+end
+level 170 time 100 par 26 proven 0 limit 31 score 742
+q...eee
+qqp.jj.
+qaffgjk
+#aafgg#
+#.adg.#
+icdddo.
+icc.hbb
+ncmllbb
+colors 69075809747728809
+door R 5 3 2 8 0
+door L 0 1 1 2 0
+door U 0 0 2 9 0
+door D 0 7 2 6 9
+door L 0 6 2 7 0
+door D 3 7 2 4 11
+door R 6 0 3 0 0
+door L 0 5 1 5 0
+end
+level 171 time 65 par 18 proven 1 limit 22 score 541
+ell.hgg
+ed..hgg
+edd..gg
+bbbkkka
+bmm.caa
+.m.ccc.
+...fcii
+jjjffi.
+colors 8541085462318
+door R 6 3 1 2 0
+door U 1 0 1 0 0
+door D 0 7 2 8 0
+door L 0 3 1 3 0
+door D 5 7 2 1 0
+door L 0 5 3 5 0
+door D 2 7 3 4 0
+door U 5 0 2 6 0
+end
+level 172 time 85 par 22 proven 0 limit 26 score 609
+ccfff..
+cc.dnkk
+ccdddk.
+biiimmm
+bbhhho.
+.b..gg.
+lllaaa.
+...eeaj
+colors 764203943078306
+door L 0 4 3 4 0
+door U 5 0 2 6 0
+door D 4 7 3 8 0
+door R 6 4 1 3 0
+door U 2 0 3 7 0
+door L 0 1 2 2 0
+door R 6 6 1 0 0
+door L 0 0 1 9 0
+end
+level 173 time 90 par 19 proven 0 limit 23 score 671
+.kkeell
+hhgggai
+h.ddaai
+..dcc.i
+###ccb.
+###ccbb
+###jjbf
+###.j..
+colors 015196495314
+door U 5 0 2 1 0
+door U 3 0 2 0 7
+door L 0 2 2 3 0
+door U 0 0 3 4 0
+door D 4 7 2 9 0
+door R 6 2 3 5 0
+door L 3 4 1 6 0
+end
+level 174 time 90 par 22 proven 0 limit 26 score 696
+nnbbb##
+nnhb.##
+.lleemm
+.jjjemk
+..aaidk
+fffcidd
+##.cig.
+##cc.g.
+colors 78520711619017
+door U 3 0 2 5 13
+door L 0 2 2 1 0
+door R 6 4 2 7 0
+door D 5 7 2 0 0
+door D 3 7 1 6 0
+door R 6 2 2 8 8
+door R 6 6 2 2 0
+door R 4 0 2 9 0
+end
+level 175 time 95 par 24 proven 0 limit 29 score 713
+m.l#kkk
+mll#ddn
+mmiiidn
+eebbcgn
+eebccgg
+.j.fffg
+.aa.hhh
+o..#hhh
+pp.#...
+colors 2839041814479120
+door U 5 0 2 0 0
+door L 0 6 2 3 0
+door L 0 1 2 7 0
+door R 6 7 2 8 0
+door U 0 0 2 9 0
+door L 0 8 1 4 0
+door D 0 8 2 2 0
+door R 6 0 3 1 0
+end
+level 176 time 95 par 23 proven 0 limit 28 score 706
+hh.#d..
+hll#dda
+.oobbda
+gggbbaa
+cc.kkk.
+cc.f.i.
+nnff.ij
+mee#iij
+..e#..j
+colors 010860730676775
+door L 0 5 3 8 14
+door D 1 8 2 5 0
+door U 4 0 2 1 8
+door R 6 1 2 3 6
+door R 6 5 3 6 0
+door L 0 1 3 0 0
+door L 0 4 1 7 0
+end
+level 177 time 60 par 15 proven 0 limit 18 score 559
+gggk.k
+bigkkk
+bb.ccc
+be.c..
+.eecaj
+.fffa.
+df##a.
+df##hh
+colors 54145968383
+door U 3 0 3 1 0
+door D 2 5 2 8 0
+door R 5 5 3 4 0
+door L 0 1 2 6 6
+door R 5 0 2 3 0
+door R 5 2 3 9 7
+door L 0 5 3 5 0
+end
+level 178 time 75 par 19 proven 0 limit 23 score 659
+kkkccc
+.k.caa
+.jjja.
+.gg...
+.deeem
+bbblmm
+b.##ii
+fh##ii
+ff##..
+colors 2265297164663
+door R 5 4 2 6 0
+door L 0 6 2 9 0
+door U 0 0 3 2 0
+door R 5 6 1 5 0
+door U 4 0 1 1 0
+door R 5 7 2 3 11
+door L 0 3 1 4 9
+door R 5 0 1 7 0
+end
+level 179 time 90 par 22 proven 0 limit 26 score 703
+...fffj
+b.n.f.j
+bbngkkj
+eeeggkl
+ecddmmm
+ecdd..m
+.cc.hhh
+aaaiiih
+colors 25872921271422
+door R 6 0 2 1 0
+door D 1 7 3 9 13
+door R 6 4 3 2 0
+door U 2 0 2 7 0
+door U 0 0 2 8 12
+door L 0 4 1 4 0
+door L 0 0 2 5 10
+end
+level 180 time 110 par 21 proven 0 limit 25 score 859
+.jj.ig
+hkkbf.
+hccbff
+hcbb..
+..d.ll
+.dddal
+#.d.aa
+##..ea
+###eee
+colors 846568026073
+door L 0 3 2 3 0
+door R 5 3 2 6 0
+door U 3 0 2 4 0
+door R 5 5 3 5 0
+door U 0 0 2 8 0
+door L 0 2 1 0 0
+door D 3 8 2 7 0
+door U 2 0 1 2 0
+end
+level 181 time 70 par 16 proven 0 limit 19 score 568
+.cchh.
+fcddgg
+ffed.g
+#eee.#
+#bbb.#
+.bbb..
+.aaji.
+.aajii
+colors 9207062328
+door L 0 6 2 9 6
+door D 2 7 3 2 0
+door R 5 6 2 8 6
+door U 2 0 3 0 0
+door L 1 3 1 3 6
+door R 4 3 2 6 0
+door R 5 0 2 7 0
+end
+level 182 time 90 par 19 proven 0 limit 23 score 718
+##cj##
+##cc##
+##cd##
+##.d##
+aadd.i
+gbb..i
+gbb..i
+geefhh
+.e.f..
+colors 6702064351
+door D 2 8 2 3 7
+door L 2 0 2 7 7
+door L 0 6 3 2 7
+door R 5 4 1 1 0
+door U 1 4 1 5 0
+door D 1 8 1 4 0
+door U 4 4 2 6 0
+door R 3 0 3 0 0
+end
+level 183 time 100 par 23 proven 0 limit 28 score 722
+#g.kk.
+bgiik.
+bbiie.
+jjjeee
+llffdd
+l.cccd
+hhccc.
+mh.aa.
+mm..a#
+colors 0642097233556
+door D 2 8 3 4 0
+door R 5 1 2 0 0
+door D 0 8 2 5 0
+door U 2 0 2 2 0
+door L 0 5 2 6 0
+door D 5 7 1 7 0
+door R 4 8 1 9 0
+door R 5 3 2 3 0
+end
+level 184 time 100 par 26 proven 0 limit 31 score 676
+fff#.aa
+fj.#aan
+fj....n
+de.bbkk
+deebbik
+qeohhi.
+qcll.ii
+pcc#.gm
+.c.#.g.
+colors 94286380426645080
+door L 0 2 2 5 0
+door R 6 6 3 6 0
+door R 6 0 3 3 0
+door D 4 8 2 4 0
+door U 5 0 2 2 0
+door R 6 4 2 9 12
+door L 0 6 2 0 0
+door D 3 6 1 8 0
+end
+level 185 time 95 par 26 proven 0 limit 31 score 702
+amm.fff
+aaebbb.
+.he.bq.
+..illl.
+..ii.ld
+np.j.dd
+nppj.kk
+gggcrok
+gggcroo
+colors 988704369332308879
+door L 0 3 2 7 0
+door D 3 8 3 3 0
+door R 6 7 2 2 0
+door R 6 3 2 8 0
+door U 5 0 1 0 0
+door L 0 0 1 4 0
+door L 0 1 1 6 0
+door L 0 7 2 9 0
+end
+level 186 time 100 par 24 proven 0 limit 29 score 739
+hcc#bbb
+hc.#aab
+neeaajo
+nee.jjo
+lll....
+lddii.k
+..diikk
+f.f#ggg
+fff#mmm
+colors 269004419897777
+door L 0 7 2 2 14
+door R 6 2 2 9 0
+door R 6 6 2 6 13
+door L 0 2 2 0 0
+door R 6 4 2 7 0
+door U 5 0 1 1 10
+door L 0 4 2 4 0
+door D 0 8 2 8 0
+end
+level 187 time 100 par 23 proven 0 limit 28 score 744
+#mmmg#
+#ccbg#
+#icb.#
+#.aba#
+k.aaae
+kjj.ee
+f.j.hh
+fdddl.
+ffdll.
+colors 0956823622025
+door R 5 4 2 3 0
+door L 0 4 3 2 0
+door D 3 8 3 5 0
+door D 1 8 1 9 0
+door L 1 2 2 6 0
+door L 0 7 2 8 0
+door L 1 0 2 0 0
+end
+level 188 time 95 par 22 proven 0 limit 26 score 693
+kkiicc
+..i.c.
+.jjaaf
+eeeaaf
+he.aaf
+h.gbbb
+h.ggbl
+mmgddl
+nn.ddl
+colors 02236547217527
+door R 5 4 3 5 0
+door R 5 1 3 0 0
+door D 1 8 2 7 0
+door U 2 0 2 4 0
+door L 0 5 2 6 0
+door U 0 0 2 3 0
+door L 0 0 2 2 0
+door D 3 8 2 1 0
+end
+level 189 time 75 par 16 proven 0 limit 19 score 653
+###h.f
+###hhf
+###h.f
+###.bb
+.cc.bb
+.iiee.
+iiee.g
+d.da.a
+dddaaa
+colors 165877394
+door U 3 0 2 6 7
+door L 0 5 3 7 0
+door L 3 1 3 9 0
+door R 5 0 2 4 0
+door R 5 7 2 8 0
+door D 1 8 3 1 7
+door U 2 4 1 3 0
+door L 3 0 1 5 3
+end
+level 190 time 125 par 27 proven 0 limit 32 score 899
+.cff.gd
+ccffggd
+.hh.#ld
+mmbbbll
+im.baaa
+ii..aaa
+oo#..nn
+.ejj.n.
+eejjkkk
+colors 859401044602402
+door U 5 0 2 6 0
+door U 1 0 2 1 0
+door D 4 8 3 8 8
+door L 0 6 3 4 0
+door R 6 1 2 5 9
+door L 0 3 2 0 0
+door R 6 6 2 2 0
+door D 0 8 2 9 0
+end
+level 191 time 70 par 17 proven 0 limit 20 score 574
+...ccc
+.eecdd
+gggdd.
+g..b..
+#ibbb#
+#ifff#
+jifff.
+j.ak.h
+jaak.h
+colors 87269138444
+door D 2 8 3 1 0
+door R 5 1 2 3 9
+door D 1 8 1 4 0
+door L 0 2 2 7 0
+door R 5 6 1 9 7
+door U 3 0 3 6 0
+door R 4 4 2 2 0
+door U 0 0 2 8 0
+end
+level 192 time 90 par 20 proven 0 limit 24 score 687
+aa##ii
+aa##il
+aakkff
+.j.kef
+jj.eee
+gcc.eh
+gcc...
+gd##bb
+dd##..
+colors 388257932343
+door R 5 5 2 8 0
+door D 2 6 2 4 11
+door U 4 0 2 7 7
+door L 0 1 3 5 0
+door D 0 8 1 9 6
+door R 5 0 2 2 0
+door U 2 2 2 3 0
+end
+level 193 time 100 par 27 proven 0 limit 32 score 698
+kebbbj.
+kedbjjj
+eed..m.
+.dd.cmm
+ooo#cii
+.ffllih
+a.allnn
+aaaggnp
+r..qg.p
+colors 119296540363204201
+door R 6 1 2 3 0
+door R 6 3 3 2 0
+door L 0 5 1 4 0
+door L 0 3 2 5 9
+door U 4 0 2 9 0
+door D 1 8 3 1 0
+door U 2 0 2 6 0
+door R 6 7 2 0 0
+end
+level 194 time 90 par 20 proven 0 limit 24 score 710
+ii##a.
+.j##a.
+ejeggg
+eee.gh
+ffbbbh
+.f.kbh
+.cccdd
+..cdd.
+colors 01504237792
+door R 5 3 2 3 0
+door D 1 7 3 1 0
+door R 5 5 3 7 0
+door L 0 4 2 5 0
+door R 5 0 2 9 9
+door L 0 2 2 4 0
+door L 0 6 2 0 0
+door L 0 0 2 2 0
+end
+level 195 time 90 par 21 proven 0 limit 25 score 724
+aabbb.e
+af.fbee
+.fff.n.
+#kkhhh#
+#jjh..#
+jjcc..l
+ii.cmdl
+igggddl
+.ggg...
+colors 67698590042246
+door L 1 3 2 4 0
+door R 5 3 2 5 0
+door L 0 7 2 8 7
+door L 0 5 2 9 0
+door L 0 1 2 0 0
+door R 6 7 2 6 0
+door R 6 0 2 7 11
+door D 5 8 2 2 0
+end
+level 196 time 85 par 17 proven 0 limit 20 score 662
+ff##j.
+f.##ii
+e.gddi
+eeg.d.
+.a.a.b
+.aaabb
+.c##hh
+cc##hh
+colors 5343172619
+door R 5 2 2 3 0
+door L 0 3 2 5 5
+door D 0 7 1 9 0
+door R 5 5 2 6 0
+door L 0 1 2 4 0
+door R 5 0 2 1 0
+door D 2 5 2 7 6
+door U 0 0 1 2 0
+end
+level 197 time 90 par 21 proven 0 limit 25 score 649
+eeea..
+.bea.i
+gb.aai
+gb##ii
+d.##ff
+ddhhhf
+kcc.j.
+.cllmm
+colors 1872731386653
+door L 0 5 2 2 0
+door R 5 5 2 3 0
+door R 5 1 2 7 0
+door U 3 0 2 8 0
+door U 0 0 2 5 0
+door D 3 7 2 1 0
+door L 0 3 1 6 0
+end
+level 198 time 100 par 27 proven 0 limit 32 score 702
+bbqq..r
+dbpf.cm
+ddfffcl
+d.hhccl
+kkh#e..
+ao.jeeg
+aajjj.g
+iiin..g
+..nn...
+colors 679738227833223582
+door L 0 2 2 3 0
+door L 0 4 2 6 14
+door D 0 8 3 7 0
+door R 6 2 3 2 0
+door U 5 0 2 9 15
+door D 5 8 1 5 14
+door R 6 0 2 8 0
+end
+level 199 time 95 par 21 proven 0 limit 25 score 687
+..ccc.
+..cddd
+.hcddd
+#hjje#
+#h.je#
+aaafii
+labgg.
+.kbb..
+colors 450340966348
+door R 4 3 2 3 0
+door L 0 5 2 5 0
+door L 0 0 2 4 0
+door D 0 7 3 0 0
+door R 5 0 1 8 0
+door D 3 7 2 9 0
+door U 1 0 2 6 0
+end
+level 200 time 90 par 17 proven 0 limit 20 score 761
+h.b.b.
+hhbbb.
+.acccg
+.acccg
+.aafid
+###f.d
+###fdd
+###.e.
+###.ee
+colors 765104980
+door L 3 6 2 9 0
+door R 5 4 2 0 0
+door L 0 0 3 4 0
+door R 5 0 2 5 0
+door U 4 0 2 7 0
+door D 4 8 2 1 0
+door R 5 6 2 8 0
+door U 1 0 3 6 0
+end
+level 201 time 70 par 19 proven 0 limit 23 score 512
+.igg..n
+iig.een
+hh.bbe.
+hhcbb.j
+.ccbbjj
+...ddaa
+llddaaf
+lkk..mf
+colors 45082716605015
+door U 1 0 3 8 0
+door R 6 2 2 4 9
+door L 0 1 2 6 0
+door D 1 7 2 2 8
+door L 0 6 2 0 0
+door U 5 0 2 1 0
+door D 4 7 2 5 0
+door R 6 5 2 7 9
+end
+level 202 time 90 par 22 proven 0 limit 26 score 716
+h.ddc.c
+hhddccc
+h.ddee.
+.iggee.
+#ijgee#
+#jjj.l#
+.ff..aa
+.kkkbaa
+mmm.baa
+colors 3598624155995
+door L 1 4 2 9 0
+door L 0 1 3 6 0
+door U 1 0 2 3 6
+door D 1 8 3 5 0
+door R 6 0 2 4 0
+door D 5 8 2 1 0
+door U 3 0 2 2 0
+door R 6 6 3 8 10
+end
+level 203 time 95 par 22 proven 0 limit 26 score 648
+###.mm.
+##k..m.
+#.kl.aa
+b....aa
+bccc.aa
+bbfcd.d
+gfffddd
+i.feejj
+iieehhj
+colors 4418649875487
+door D 5 8 2 5 0
+door L 0 5 1 9 0
+door R 6 7 2 8 0
+door L 0 6 2 7 0
+door D 1 8 3 6 0
+door L 0 3 2 1 0
+door U 4 0 3 4 0
+end
+level 204 time 95 par 22 proven 0 limit 26 score 731
+###.fff
+##..faa
+#ggnfaa
+ee.nhaa
+ed.hhkj
+.ddcclj
+m.d.ilj
+.bbiill
+colors 93835893962493
+door R 6 3 3 4 13
+door L 0 3 3 3 0
+door U 3 0 3 8 0
+door R 6 2 1 2 0
+door D 3 7 1 6 10
+door D 5 7 2 9 0
+door L 0 6 2 5 8
+end
+level 205 time 110 par 24 proven 0 limit 29 score 817
+mmj.kk
+dmj.gg
+dd.hgg
+aaahhl
+a..eee
+afffe.
+bb.fcc
+biicc.
+colors 2530981666508
+door U 0 0 2 6 0
+door L 0 2 2 1 0
+door L 0 6 2 8 0
+door D 0 7 3 2 7
+door R 5 0 2 9 0
+door R 5 3 2 0 0
+door R 5 5 2 3 0
+door U 2 0 2 5 0
+end
+level 206 time 85 par 20 proven 0 limit 24 score 660
+kkhhmc.
+k.himcc
+dddi.ff
+ddd#.f.
+a..#.jj
+aaeglbj
+a.eglbb
+..ee.b.
+colors 3974428952754
+door D 6 7 1 8 0
+door L 0 0 2 2 0
+door D 0 7 2 3 12
+door R 6 1 3 9 0
+door U 2 0 1 5 0
+door U 0 0 2 7 0
+door D 3 7 3 4 0
+end
+level 207 time 95 par 25 proven 0 limit 30 score 715
+.hh.cfe
+.h.#cqe
+bbjjcqe
+bjjiii.
+.#lld.m
+ggg.ddm
+pppodmm
+k..aann
+kk..ann
+colors 23655120252217181
+door U 2 0 2 0 0
+door L 0 6 3 5 0
+door R 6 4 2 3 11
+door L 0 0 1 8 8
+door D 2 8 2 7 0
+door L 0 2 2 2 0
+door D 4 8 2 1 0
+door D 1 8 1 6 8
+end
+level 208 time 95 par 22 proven 0 limit 26 score 708
+.ii#bbb
+.ee#...
+ke...jj
+kk.l.dj
+.g..ddm
+gggccmm
+nff#aah
+ff.#aah
+colors 07166149944593
+door U 5 0 2 0 7
+door L 0 6 2 1 0
+door D 0 7 3 7 12
+door R 6 3 2 4 0
+door D 4 7 2 6 0
+door L 0 2 2 9 0
+door L 0 1 1 3 9
+door U 0 0 1 5 0
+end
+level 209 time 90 par 23 proven 0 limit 28 score 623
+##.ggh
+n..ggo
+aaaddo
+.ba.dm
+bbf.c.
+.kf.c.
+iklcce
+ikj.ee
+i.jj##
+colors 689078118810225
+door U 3 0 2 0 0
+door L 0 7 2 6 7
+door R 5 1 3 1 0
+door D 1 8 2 8 0
+door D 4 7 2 7 12
+door R 5 5 3 9 6
+door R 5 4 1 2 0
+door L 0 2 2 5 0
+end
+level 210 time 125 par 26 proven 0 limit 31 score 909
+.m.bbb
+lggbcc
+lggbcc
+.gg.cc
+iiieee
+.njje.
+ddjaff
+dkha.f
+kk.a..
+colors 39821669597757
+door L 0 0 3 6 0
+door L 0 3 3 9 0
+door U 3 0 3 1 0
+door R 5 6 3 8 8
+door R 5 3 2 2 0
+door L 0 6 1 5 0
+door D 1 8 2 7 0
+door U 2 0 1 3 0
+end
+level 211 time 75 par 20 proven 0 limit 24 score 574
+#gikkkl
+#giicll
+#ggcccn
+.fff.nn
+bfffmm.
+b....jj
+a.deeh#
+aadeeh#
+.dd.hh#
+colors 98149107483169
+door L 0 5 2 8 0
+door R 6 1 3 7 0
+door U 4 0 3 1 0
+door D 0 8 3 3 0
+door U 1 0 2 4 0
+door R 6 4 2 9 0
+door R 5 6 3 0 0
+door D 4 8 2 6 0
+end
+level 212 time 90 par 20 proven 0 limit 24 score 747
+..jjf.
+.cjjff
+ccc.hh
+.c..hh
+e.gaaa
+eegak.
+deg.kk
+dd.bbi
+dl..bi
+colors 986366246413
+door R 5 2 3 3 0
+door R 5 5 3 6 0
+door L 0 2 3 2 0
+door U 1 0 2 4 0
+door L 0 5 2 8 0
+door U 4 0 2 1 0
+door R 5 0 2 9 6
+end
+level 213 time 85 par 20 proven 0 limit 24 score 706
+ffeee#
+fbel..
+.bjjjd
+k..iid
+kk..dd
+haaccg
+haaccg
+#aa..g
+colors 603432412382
+door D 4 7 2 6 8
+door R 5 2 2 1 0
+door L 0 5 2 8 0
+door L 0 3 2 3 0
+door L 0 1 2 2 0
+door D 0 6 1 0 6
+door D 1 7 2 4 0
+end
+level 214 time 95 par 22 proven 0 limit 26 score 731
+ggg.mm.
+gh..aa.
+hhiiaa.
+lllie.e
+kk#jeee
+k.fj#.c
+..fddbc
+..ffdbc
+colors 9031686763308
+door U 2 0 3 6 0
+door L 0 2 3 3 0
+door D 3 7 2 9 7
+door R 6 0 2 1 11
+door L 0 0 2 0 0
+door D 1 7 2 7 10
+door R 6 4 3 8 0
+end
+level 215 time 105 par 24 proven 0 limit 29 score 809
+doog.ee
+ddng.ee
+.dfggee
+.kfiim.
+kkfi.m.
+.hh.jjj
+hhlll..
+...aaac
+.bbb.cc
+colors 854350911091150
+door L 0 3 2 1 0
+door U 0 0 3 5 0
+door R 6 2 3 3 0
+door R 6 6 3 0 0
+door D 5 8 2 9 0
+door D 1 8 3 8 13
+door L 0 7 2 4 0
+end
+level 216 time 100 par 25 proven 0 limit 30 score 709
+m.nj.a.
+.enjjaa
+.eehhha
+..lll.f
+gggbbbf
+diiib.f
+ddk.cc#
+o.kcc##
+.pkk###
+colors 1100748682797190
+door L 0 2 2 0 0
+door U 1 0 2 7 0
+door L 0 5 2 2 12
+door R 6 2 3 4 0
+door U 4 0 3 9 0
+door R 6 5 1 8 0
+door L 0 1 1 6 0
+door D 1 8 3 1 0
+end
+level 217 time 100 par 24 proven 0 limit 29 score 692
+j.iiddd
+jhnnddd
+hhbbbc.
+#.f.cc#
+#ffee.#
+mlgg..k
+ml.gakk
+mm.aa..
+colors 02474825297743
+door D 4 7 2 8 0
+door R 6 1 2 9 0
+door R 6 6 2 7 0
+door L 1 3 2 0 12
+door R 6 0 1 3 0
+door U 2 0 2 5 0
+door L 0 0 2 2 0
+door D 1 7 2 4 0
+end
+level 218 time 100 par 26 proven 0 limit 31 score 712
+l.aa###
+laa.h##
+bbbqhm#
+bbb.hm.
+.o.ee.g
+ddeeicp
+dd.iicc
+ddjjkkc
+.fj.knn
+colors 49824561255060040
+door L 0 3 2 0 0
+door U 1 0 2 8 0
+door R 6 3 3 2 0
+door L 0 7 2 9 0
+door U 4 1 1 6 0
+door D 4 8 2 5 0
+door R 6 7 2 4 0
+door D 6 8 1 1 0
+end
+level 219 time 95 par 23 proven 0 limit 28 score 730
+bbbl###
+fbal###
+faaa###
+f...###
+.ciiiee
+cccknee
+....n.j
+ggh.ddj
+..hmddj
+colors 76329931942424
+door D 3 8 1 4 0
+door D 0 8 3 9 0
+door L 0 5 2 1 0
+door R 3 0 2 7 11
+door U 1 0 3 3 0
+door L 0 2 2 6 12
+door R 3 2 2 2 0
+end
+level 220 time 125 par 24 proven 1 limit 29 score 917
+gdd.c.
+gd..c.
+lbbbcc
+#.ebh#
+#.eeh#
+.iiejj
+aaffkk
+a..f.m
+colors 4197904445884
+door R 5 1 2 0 10
+door D 3 7 2 4 0
+door U 3 0 2 7 6
+door L 0 0 1 5 5
+door R 5 5 1 8 0
+door L 1 3 2 1 0
+door D 1 7 2 9 0
+end
+level 221 time 75 par 19 proven 0 limit 23 score 581
+dgggaa
+ddgaa.
+.bbiff
+ccbif.
+c.h.kk
+.jhhkk
+jj##ee
+.l##.e
+.l##..
+colors 665128423732
+door L 0 7 2 2 0
+door U 1 0 2 1 0
+door L 0 3 2 6 0
+door L 0 5 2 7 6
+door R 5 0 2 4 7
+door R 5 5 2 3 0
+door U 4 0 2 5 6
+door L 0 0 2 8 0
+end
+level 222 time 95 par 22 proven 0 limit 26 score 729
+#ffjjc.
+.f.j.cc
+...hi..
+aaahiid
+aggkkdd
+mgbkkne
+mlb..ee
+.lbb..#
+colors 70093483055589
+door U 2 0 2 5 0
+door D 1 7 2 3 0
+door R 6 1 2 4 0
+door L 0 5 2 7 0
+door D 3 7 2 8 0
+door L 0 1 3 0 0
+door U 4 0 2 9 0
+end
+level 223 time 85 par 25 proven 0 limit 30 score 633
+pc.hbmm
+ccchbbm
+.dohb..
+ddoe.f.
+.j.effi
+.jjr..i
+aaarlli
+..akllg
+q.kkkng
+colors 720705600558586848
+door U 3 0 1 4 0
+door L 0 6 2 5 0
+door R 6 2 2 7 0
+door D 1 8 2 8 0
+door L 0 3 2 6 0
+door R 6 4 3 2 0
+door U 4 0 3 0 0
+end
+level 224 time 75 par 16 proven 0 limit 19 score 671
+.ghh..
+eggh.d
+egaaad
+eeaaad
+.c.fff
+cc.fff
+iii...
+..bbb.
+colors 172550460
+door D 3 7 3 1 0
+door R 5 2 3 5 0
+door R 5 5 2 6 5
+door U 1 0 2 4 0
+door R 5 0 1 7 7
+door L 0 3 2 2 5
+door U 3 0 3 0 0
+end
+level 225 time 105 par 20 proven 0 limit 24 score 839
+..b.cc
+a.bcch
+aaeddh
+.aeddi
+.eeddi
+.gg###
+..g###
+ff.###
+ff.###
+colors 287153965
+door L 0 5 3 2 8
+door D 0 8 3 7 0
+door U 1 0 2 1 0
+door R 2 6 2 3 0
+door R 5 2 2 6 0
+door L 0 1 2 8 6
+door L 0 3 2 9 0
+door D 3 4 2 5 0
+end
+level 226 time 95 par 21 proven 0 limit 25 score 744
+.lllf.
+.d.ff.
+.ddecc
+iide.c
+.j.e.b
+aj..bb
+aa##hh
+.k##gg
+kk##gg
+colors 358267870433
+door R 5 3 3 6 0
+door U 1 0 2 5 0
+door R 5 7 2 4 0
+door L 0 6 2 7 0
+door D 0 8 2 8 0
+door R 5 1 2 3 0
+door L 0 1 3 2 0
+door R 5 6 1 0 0
+end
+level 227 time 85 par 17 proven 0 limit 20 score 714
+#aaa.b#
+#aaa.b#
+#ff.gb#
+#ffggg#
+.ff.gcc
+d.ee.cc
+d.ee.hh
+ddii.hh
+colors 543986783
+door L 1 0 3 6 0
+door R 6 4 2 5 4
+door U 4 0 2 8 0
+door L 0 6 2 3 0
+door R 5 1 3 7 0
+door U 0 4 1 4 6
+door D 2 7 2 9 0
+end
+level 228 time 90 par 20 proven 0 limit 24 score 747
+hhjccc.
+hhjbcb.
+...bbb.
+iii.f.f
+.eeefff
+ddd.lll
+ggdkaaa
+gg.kk.a
+colors 324037808846
+door U 4 0 3 8 0
+door D 0 7 3 6 0
+door R 6 2 2 0 0
+door R 6 6 2 2 0
+door D 4 7 3 4 0
+door L 0 4 2 3 0
+door U 1 0 3 7 0
+end
+level 229 time 100 par 27 proven 0 limit 32 score 706
+#..cccp
+#llccc.
+#...orr
+iighhee
+qidahae
+.ddaaa.
+bbbjjn#
+k.ffnn#
+kff..m#
+colors 943900569666901167
+door R 5 6 2 3 0
+door D 0 8 1 1 0
+door L 0 3 2 9 0
+door U 3 0 2 6 0
+door D 2 8 1 5 0
+door D 3 8 3 0 0
+door R 6 5 1 7 14
+door R 6 2 1 4 16
+end
+level 230 time 105 par 22 proven 1 limit 26 score 802
+#fffggg
+#fff...
+#jja.kk
+cccaakk
+ccc.bbb
+.lllb..
+eee.i.#
+.hedii#
+hh.dd.#
+colors 290067131964
+door U 2 0 2 3 0
+door R 6 4 1 4 0
+door L 1 1 2 6 0
+door R 6 2 2 9 0
+door L 0 5 2 0 0
+door L 0 7 2 2 0
+door L 0 3 2 7 0
+door R 5 7 2 1 0
+end
+level 231 time 75 par 19 proven 0 limit 23 score 590
+.mmmdk.
+l.iddaa
+liiiaaf
+cchhggf
+cc.hg..
+#eeej.b
+##.jjjb
+###...b
+colors 3941502005552
+door D 4 7 3 5 0
+door R 6 6 2 3 0
+door R 6 3 2 2 0
+door R 6 1 2 1 10
+door U 1 0 1 9 9
+door L 0 2 2 0 0
+door L 0 0 2 4 10
+end
+level 232 time 100 par 27 proven 0 limit 32 score 746
+..iikk#
+.hlllk#
+.hhqqrr
+..mmm.f
+ggg.bff
+jjjbbee
+pc.daaa
+#ccdna.
+#.ddnoo
+colors 413564055020440546
+door L 0 1 2 2 14
+door D 5 8 2 1 14
+door R 6 2 2 4 0
+door D 3 8 2 6 0
+door L 1 7 2 3 12
+door U 3 0 2 5 0
+door L 0 6 1 0 0
+end
+level 233 time 90 par 20 proven 0 limit 24 score 707
+.hjbb..
+dhj.ll.
+ddj.lcc
+.ee#cc.
+fee#k..
+ffa.kgg
+iaaa.gg
+iia..gg
+colors 241107831136
+door D 3 7 2 4 0
+door L 0 6 2 7 0
+door U 3 0 3 1 0
+door D 0 7 2 8 0
+door L 0 4 2 3 0
+door R 6 4 3 2 6
+door L 0 2 2 6 0
+door U 1 0 2 0 0
+end
+level 234 time 90 par 21 proven 0 limit 25 score 696
+iiimm.
+.eaa.l
+ee.all
+#.kkk#
+#ggg.#
+dddjj.
+bdfjjh
+bcfjj.
+bcf...
+colors 9781033639392
+door D 2 8 2 0 0
+door L 0 1 1 6 0
+door L 0 2 1 2 0
+door R 5 0 3 3 0
+door L 1 3 2 8 0
+door U 4 0 1 7 7
+door R 5 6 3 9 0
+door L 0 6 2 1 0
+end
+level 235 time 105 par 21 proven 0 limit 25 score 839
+.ff.dkk
+.ffddkk
+.a...l.
+aag.ill
+hhgii.c
+.hgbbbc
+#.ebecc
+##eeejj
+###.jj.
+colors 017880200995
+door L 0 3 2 9 0
+door R 6 6 3 7 0
+door R 6 2 2 0 0
+door U 3 0 3 1 0
+door R 6 0 2 5 0
+door D 3 8 3 8 0
+door D 0 5 1 2 0
+end
+level 236 time 90 par 20 proven 0 limit 24 score 728
+..##gg
+kk##gg
+k...gg
+dbbicc
+dhhj.c
+e.hja.
+ef##a.
+ff##a.
+colors 26899010758
+door L 0 5 2 8 0
+door R 5 6 2 5 0
+door R 5 1 1 7 0
+door D 0 7 2 6 8
+door U 4 0 1 2 5
+door D 2 5 2 0 0
+door D 5 7 1 9 0
+door L 0 2 3 1 0
+end
+level 237 time 110 par 23 proven 0 limit 28 score 819
+j.iib.
+jmmib.
+.m....
+.aaaff
+eegggf
+ec.cdd
+kcccd.
+kkhhhl
+colors 9060364123810
+door D 1 7 2 8 0
+door L 0 2 1 1 0
+door R 5 5 2 6 0
+door U 1 0 2 3 0
+door D 4 7 2 2 0
+door L 0 5 1 9 0
+door L 0 1 1 4 0
+door L 0 6 2 0 0
+end
+level 238 time 95 par 20 proven 0 limit 24 score 755
+l....bb
+llddebg
+..dde.g
+c.ddeeg
+cciiff.
+kciffjj
+khhha.a
+.h..aaa
+colors 282194333853
+door D 5 7 1 5 0
+door L 0 4 3 3 0
+door U 4 0 2 9 0
+door D 0 7 3 4 0
+door R 6 4 3 2 0
+door U 0 0 2 8 0
+door D 3 7 2 1 0
+end
+level 239 time 95 par 21 proven 0 limit 25 score 767
+#.hhh.#
+jjh.gll
+iihgggl
+...ccaa
+bbbceaa
+bkkkee.
+.d.f.f.
+#ddfff#
+colors 007204206871
+door U 4 0 2 8 6
+door U 1 0 3 0 0
+door R 6 3 2 4 7
+door D 2 7 2 6 0
+door R 6 1 2 2 0
+door L 0 4 2 7 0
+door R 6 5 2 1 8
+end
+level 240 time 105 par 24 proven 0 limit 29 score 809
+.cddde.
+.caadee
+ccaamm.
+bbhh.m.
+bb.jjj.
+#kkggg#
+#k....#
+#niiff#
+#niilf#
+colors 32073059624223
+door U 1 0 3 7 12
+door R 5 6 2 6 0
+door L 0 1 2 4 7
+door L 1 5 3 0 0
+door R 6 2 2 3 0
+door R 6 0 1 5 0
+door D 1 8 3 2 0
+door R 5 5 1 9 0
+end
+level 241 time 90 par 24 proven 0 limit 29 score 611
+ooaad..
+og.addl
+.ggjm.l
+.hh#.bl
+fffibbp
+fe#i#cp
+eeeiicp
+.en..cc
+..n.kk.
+colors 9801188206248031
+door L 0 2 1 2 0
+door R 6 5 3 1 0
+door L 0 6 2 3 15
+door D 4 8 2 0 0
+door L 0 4 2 9 0
+door U 0 0 3 8 0
+door R 6 2 3 4 0
+door L 0 0 1 6 0
+end
+level 242 time 95 par 18 proven 0 limit 22 score 769
+#.a.f#
+#aaa.#
+..acdd
+iicccd
+.geebj
+.geebj
+#ghbb#
+#hhh.#
+colors 5721693873
+door L 0 2 3 5 6
+door L 1 6 2 2 0
+door D 0 5 1 3 0
+door R 5 3 2 1 5
+door D 1 7 3 8 0
+door U 3 0 2 7 0
+door L 1 0 2 6 6
+door R 5 2 1 9 0
+end
+level 243 time 90 par 22 proven 0 limit 26 score 668
+..cc.l.
+.mccbl.
+mmccbb.
+..ddfff
+g.nn#fk
+giii.kk
+gghhhje
+aaah.je
+aaa..j.
+colors 63829635313688
+door D 2 8 2 2 0
+door R 6 1 2 9 0
+door L 0 6 2 5 0
+door R 6 4 3 1 0
+door R 6 7 2 6 0
+door L 0 2 3 3 0
+door U 5 0 2 8 0
+end
+level 244 time 80 par 19 proven 0 limit 23 score 615
+gggbbb
+..fbee
+.ff.de
+..##dd
+.j##d.
+jj.ia.
+cccaaa
+kkchhh
+colors 40428915868
+door L 0 1 2 8 0
+door L 0 4 2 6 10
+door R 5 1 2 0 7
+door D 2 7 3 5 0
+door L 0 6 2 4 0
+door U 1 0 2 9 0
+door U 3 0 2 2 0
+door R 5 0 1 1 0
+end
+level 245 time 115 par 23 proven 0 limit 28 score 869
+.iecc..
+liecc..
+lkemmm.
+kkk.g.g
+fff.ggg
+jddaaa.
+jhdhab.
+jhhhbbb
+colors 0195374305818
+door L 0 3 3 3 0
+door L 0 1 2 9 0
+door U 4 0 2 5 0
+door R 6 5 2 4 0
+door U 1 0 3 1 0
+door D 0 7 3 0 0
+door R 6 0 1 7 0
+door R 6 1 2 8 0
+end
+level 246 time 95 par 26 proven 0 limit 31 score 709
+.g..eee
+c...lle
+cc..lff
+oo.bbb.
+hnnkpb.
+hnkk.am
+hdddaam
+rrd.jjj
+qriijjj
+colors 740351605355535153
+door D 0 8 2 7 9
+door U 0 0 3 4 11
+door L 0 1 2 5 0
+door L 0 7 2 3 0
+door D 4 8 1 6 0
+door D 2 8 2 0 6
+door R 6 4 1 1 0
+end
+level 247 time 95 par 21 proven 0 limit 25 score 691
+aaa###
+fa..##
+fgg.b#
+f..hbb
+kk.ijb
+kcdddm
+.c.dee
+cc.lee
+colors 2715046548505
+door D 3 7 3 2 6
+door R 5 5 2 0 0
+door D 0 7 2 7 9
+door L 0 6 2 5 0
+door L 0 2 3 4 0
+door U 1 0 2 1 5
+door R 5 4 1 8 0
+door R 5 3 1 6 0
+end
+level 248 time 95 par 21 proven 0 limit 25 score 723
+e..cc##
+eeccdd.
+me..dd.
+ml.aaaj
+lllggjj
+..ggiif
+k.hiiff
+k.hh.b.
+##.hbbb
+colors 9246880804481
+door L 0 2 3 8 0
+door R 6 1 2 4 0
+door U 0 0 2 6 0
+door L 0 1 1 9 0
+door U 2 0 3 2 0
+door D 4 8 1 1 0
+door R 6 4 2 0 0
+end
+level 249 time 105 par 26 proven 0 limit 31 score 777
+p.k#jcm
+plk#ncm
+pl.icc.
+hb.iaaa
+.bddaaa
+bbed.go
+ffe#ggo
+fee#..o
+colors 2409100535338531
+door L 0 6 2 8 9
+door R 6 6 2 2 0
+door D 1 7 2 4 13
+door L 0 5 1 5 0
+door R 6 3 2 9 9
+door D 5 7 2 0 0
+door L 0 2 3 3 0
+door U 1 0 2 1 0
+end
+level 250 time 120 par 27 proven 0 limit 32 score 868
+dmjii.f
+d.ji..f
+c.eeeaf
+ccehkaa
+pp.hkal
+pgghh.l
+gg.obbb
+nnn.b..
+colors 6427784234270338
+door U 4 0 2 2 0
+door R 6 1 1 0 0
+door R 6 5 2 7 0
+door L 0 0 2 4 0
+door L 0 2 3 8 0
+door L 0 6 2 3 0
+door D 2 7 2 6 12
+end
+level 251 time 70 par 22 proven 0 limit 26 score 583
+nccmhhh
+ncc#.hb
+aaafffb
+addd.fb
+apiikkk
+ppgjk..
+eeej.oo
+lejj...
+ll.qqq.
+colors 61011059393934449
+door R 6 2 3 6 14
+door D 0 8 3 3 0
+door L 0 1 3 1 0
+door D 4 8 3 9 0
+door U 3 0 3 0 0
+door R 6 8 1 5 0
+door L 0 5 2 4 0
+end
+level 252 time 95 par 26 proven 0 limit 31 score 690
+.h..ppd
+.hh.kkd
+ohggqii
+#llgee#
+#.jjem#
+f.j..mm
+fcccaaa
+ff.bnna
+colors 67122237387882537
+door U 4 0 2 2 0
+door L 1 3 2 3 0
+door U 2 0 2 7 0
+door D 2 7 3 6 13
+door D 5 7 2 8 0
+door D 1 7 1 5 9
+door R 6 1 1 1 8
+end
+level 253 time 100 par 24 proven 0 limit 29 score 728
+.mf.l.e
+mmfccce
+nnfd.ce
+a.ddboo
+aakkb.o
+##k.b##
+##gj.##
+##gji##
+##.hi##
+colors 305165283866353
+door R 6 1 2 1 0
+door L 2 5 3 6 0
+door R 4 5 3 5 0
+door U 6 0 1 8 0
+door L 0 1 2 3 0
+door D 1 4 1 2 0
+door U 5 0 1 0 0
+end
+level 254 time 100 par 26 proven 0 limit 31 score 747
+o.jnqq
+a.jiih
+aa.ihh
+calm.k
+ccl.g.
+.clggg
+eeebgp
+eddbf.
+dd.bff
+colors 60773874373843722
+door R 5 0 3 8 0
+door L 0 0 2 4 0
+door R 5 4 1 2 0
+door U 0 0 3 3 0
+door D 1 8 2 6 11
+door U 3 0 3 7 0
+door D 0 8 1 0 11
+end
+level 255 time 110 par 21 proven 0 limit 25 score 855
+hhf.###
+hfff###
+.cf.###
+ccc.###
+.dddgg.
+b.ade..
+bbaaeii
+bj.a.ii
+colors 6582764087
+door L 0 1 3 5 0
+door L 0 5 2 0 0
+door U 0 0 3 6 0
+door D 2 7 1 7 0
+door R 3 1 1 4 0
+door D 3 7 3 8 0
+door R 6 6 2 2 0
+end
+level 256 time 105 par 25 proven 0 limit 30 score 737
+mpp.###
+m.ggg##
+dddccc#
+k.ffcjj
+k..fhhn
+lbbbhh.
+ll.bhh.
+.li.aaa
+ooiieea
+colors 4741096247884871
+door R 6 3 3 2 0
+door D 3 8 3 7 0
+door U 0 0 2 9 0
+door R 6 8 1 0 0
+door L 0 3 2 4 0
+door D 0 8 2 8 0
+door R 4 1 1 1 0
+door R 5 2 1 6 0
+end
+level 257 time 100 par 22 proven 0 limit 26 score 772
+...ihhk
+fliih.k
+ffaadkk
+#.addd#
+#.eed.#
+..eeb.j
+mmmcbbj
+g.cccbj
+colors 9379571549589
+door U 5 0 2 5 0
+door U 2 0 2 3 8
+door L 0 5 2 4 10
+door R 5 3 2 7 0
+door D 3 7 1 8 5
+door R 6 5 1 1 0
+door L 0 0 3 9 0
+end
+level 258 time 100 par 23 proven 0 limit 28 score 749
+.eeii.
+eem.ij
+acmcl.
+acccl.
+ag....
+gg.ddd
+h.bddd
+hbbbf.
+hhkfff
+colors 5842390700285
+door U 2 0 2 0 0
+door L 0 6 2 4 0
+door D 0 8 2 7 0
+door R 5 2 3 5 0
+door D 2 8 3 9 0
+door L 0 2 2 8 0
+door R 5 7 2 3 0
+door R 5 0 2 2 0
+end
+level 259 time 85 par 25 proven 0 limit 30 score 658
+sppa.ff
+sjoaaff
+hjoaeq.
+hbbmeel
+hb.mmel
+r...m.n
+cc.kkkn
+ccgd.in
+ccddii.
+colors 2689795889923824868
+door L 0 1 3 2 0
+door L 0 5 2 9 0
+door D 5 8 2 8 0
+door R 6 5 3 7 9
+door D 2 8 2 3 0
+door U 2 0 2 6 0
+door L 0 7 1 4 10
+door U 5 0 1 5 0
+end
+level 260 time 115 par 23 proven 0 limit 28 score 869
+###b.e
+##abee
+#aaakk
+fjhhhc
+ff.ldc
+f..ldc
+iiggdd
+igg...
+colors 829553753730
+door D 3 7 3 8 8
+door R 5 3 3 5 0
+door L 0 6 2 7 0
+door L 0 3 3 9 0
+door U 3 0 2 3 0
+door D 0 7 1 0 0
+door U 1 2 1 2 10
+end
+level 261 time 75 par 18 proven 1 limit 22 score 612
+h.hdff
+hhhd.f
+eb.dd.
+ebbccc
+ii.ccc
+.illl.
+.gg.mm
+.g.akm
+jjaak.
+colors 4168986603174
+door R 5 3 2 0 0
+door D 2 8 2 1 0
+door U 0 0 3 7 0
+door L 0 2 1 3 0
+door R 5 6 2 6 0
+door R 5 1 2 9 0
+door D 4 8 2 8 0
+door D 0 8 2 4 0
+end
+level 262 time 105 par 21 proven 0 limit 25 score 764
+fff.a.
+ddeeaa
+.d.e..
+#lkhh#
+#lkhb#
+jjjii.
+c.cggg
+ccc.g.
+colors 609443445448
+door U 0 0 1 0 0
+door D 0 7 2 6 11
+door R 5 6 2 8 9
+door L 0 7 1 5 6
+door U 2 0 3 9 0
+door R 5 0 1 3 0
+door L 1 3 2 4 0
+end
+level 263 time 95 par 20 proven 0 limit 24 score 755
+##fee##
+##eeh##
+.giih.k
+j.bb..k
+j.a.ddd
+.aaaddd
+##.cc##
+##.cc##
+colors 56417824847
+door R 4 6 2 5 9
+door D 2 7 1 2 0
+door U 0 2 2 6 9
+door L 0 2 2 7 0
+door U 5 2 2 4 0
+door U 2 0 3 1 0
+door L 0 5 1 8 0
+end
+level 264 time 80 par 20 proven 0 limit 24 score 578
+dddc..
+d.hcb.
+dmhcb.
+llhbb.
+nnneee
+nk.aaa
+.....a
+iiifff
+i.gggj
+colors 65274331210217
+door U 2 0 3 7 0
+door L 0 4 3 2 0
+door L 0 1 3 1 0
+door D 3 8 3 6 12
+door R 5 7 1 4 0
+door R 5 2 1 0 12
+door D 0 8 2 5 0
+door L 0 8 1 3 0
+end
+level 265 time 110 par 22 proven 0 limit 26 score 869
+ddkk.ii
+ddk.bii
+fhhhbii
+f.hgb..
+e.jgg.l
+eejj.ll
+eaaa.cc
+.a....c
+colors 213390417124
+door D 2 7 1 0 0
+door U 3 0 2 9 0
+door U 0 0 3 1 0
+door R 6 3 2 2 0
+door L 0 2 2 4 0
+door L 0 4 3 7 0
+door U 5 0 2 3 0
+end
+level 266 time 105 par 25 proven 0 limit 30 score 764
+aaa.jj
+ah.egd
+.heegd
+.hmmdd
+..##ik
+..f.ik
+..ffic
+lnfbbc
+llbbcc
+colors 78306432240440
+door L 0 5 3 4 0
+door L 0 1 2 6 0
+door U 4 0 1 2 0
+door R 5 6 3 0 0
+door R 5 0 2 7 13
+door U 0 0 2 3 0
+door D 1 8 3 8 12
+end
+level 267 time 90 par 23 proven 0 limit 28 score 706
+ll.kk..
+.eejkii
+hhejn.i
+cc.jn..
+ccm#ddd
+ccmaddd
+..maa..
+fog.ab.
+ffggbb.
+colors 902218842566811
+door U 1 0 2 8 0
+door D 0 8 2 1 0
+door L 0 0 3 5 14
+door D 5 8 2 9 9
+door L 0 5 2 0 6
+door U 4 0 3 2 0
+door L 0 3 1 4 0
+door R 6 5 2 6 0
+end
+level 268 time 100 par 24 proven 0 limit 29 score 747
+m..hhj.
+bb.hhja
+.bchh.a
+oncggaa
+occ.ddd
+eee.ddd
+ff..iil
+ff.kiil
+..kkk.l
+colors 520012381556928
+door U 0 0 3 0 0
+door R 6 0 2 2 0
+door D 1 8 2 8 0
+door L 0 2 3 5 0
+door R 6 5 1 3 0
+door R 6 6 2 1 0
+door U 5 0 1 6 0
+door R 6 3 1 9 0
+end
+level 269 time 80 par 20 proven 0 limit 24 score 610
+.feecc
+ffe.cd
+.hhldd
+ih##nn
+i.##kk
+bbbaaa
+bbbjga
+...jgm
+colors 37468684062326
+door D 0 7 3 7 0
+door U 3 0 1 0 0
+door R 5 6 2 4 0
+door U 1 0 2 6 0
+door L 0 6 2 8 0
+door D 3 7 3 3 0
+door L 0 3 1 2 0
+end
+level 270 time 105 par 19 proven 0 limit 23 score 867
+.jjj##
+eebj##
+.ebbaf
+..cccf
+i.cg.f
+i.hgg.
+##hddd
+##.d..
+colors 9874353645
+door U 2 0 2 8 0
+door L 0 1 3 5 0
+door R 3 0 2 4 0
+door R 5 7 1 9 5
+door D 3 7 3 7 0
+door U 4 2 2 3 0
+door L 2 6 2 6 0
+end
+level 271 time 70 par 19 proven 0 limit 23 score 539
+e.hhlll
+eeaalll
+.eaakii
+.baak.j
+bbb#k.j
+.bfd..j
+..fdccc
+nnfdcg.
+n.mmcgg
+colors 22275806055513
+door R 6 0 3 5 0
+door L 0 2 2 3 0
+door L 0 5 3 2 0
+door D 1 8 1 7 0
+door R 6 6 2 0 0
+door D 4 8 2 1 0
+door U 1 0 1 8 0
+door L 0 1 1 6 0
+end
+level 272 time 90 par 19 proven 0 limit 23 score 745
+##eed##
+##eed##
+jjcdd..
+.cciib.
+haa.ibk
+aa..gkk
+##.ff##
+##.ff##
+colors 14901372541
+door R 6 4 2 1 0
+door U 5 2 2 5 0
+door U 3 0 2 0 0
+door L 0 4 2 4 0
+door D 0 5 2 3 0
+door D 3 7 1 7 0
+door R 6 3 1 2 0
+door R 4 6 2 9 8
+end
+level 273 time 95 par 23 proven 0 limit 28 score 729
+c.##nf
+ch##jf
+caajj.
+aad.mm
+.ddi.b
+l.leeb
+lll.ob
+..##gg
+kk##gg
+colors 739326424004240
+door R 5 2 2 0 0
+door L 0 5 2 7 13
+door U 0 0 1 6 0
+door D 2 6 2 2 0
+door U 2 2 2 3 0
+door U 1 0 1 9 9
+door R 5 5 2 4 0
+end
+level 274 time 75 par 21 proven 0 limit 25 score 621
+#.j..mm
+#lhkgee
+nahk.ee
+naho.d.
+aa.c.d.
+iiicdd.
+ifccb.#
+iffbbb#
+colors 690594344083344
+door D 1 7 1 8 0
+door L 0 5 3 0 0
+door U 2 0 3 4 0
+door L 0 2 2 9 0
+door R 6 2 3 6 11
+door D 3 7 2 5 9
+door L 0 4 1 3 0
+end
+level 275 time 115 par 27 proven 0 limit 32 score 828
+#....#
+#ddjj#
+bbdjl.
+b..fff
+.cccn.
+ggacmk
+ogaaee
+#ihae#
+#hh..#
+colors 761064612421812
+door L 1 7 1 8 0
+door L 0 5 1 2 0
+door U 1 0 2 7 9
+door R 4 0 2 6 0
+door D 1 8 3 4 0
+door R 5 5 2 1 0
+door L 0 3 2 0 0
+end
+level 276 time 95 par 19 proven 0 limit 23 score 765
+..jjf.f
+.eeefff
+gccekkk
+cc.hhhi
+##.aa##
+##daa##
+##db.##
+##bb.##
+colors 92458222096
+door R 4 4 1 6 0
+door U 1 0 1 5 6
+door L 0 2 2 8 0
+door L 2 4 1 0 5
+door U 2 0 3 4 5
+door L 0 0 2 9 0
+door R 6 1 2 2 0
+end
+level 277 time 85 par 19 proven 0 limit 23 score 699
+ki##cc
+ki##cc
+bi##cc
+bbaa.j
+.aa.jj
+eee.gg
+e.ddg.
+e.dd.f
+..hhff
+colors 63258299254
+door L 0 1 3 2 0
+door R 5 7 2 6 10
+door R 5 1 2 3 5
+door L 0 4 2 4 0
+door R 5 4 2 5 0
+door D 3 8 3 8 0
+door D 1 8 2 9 0
+end
+level 278 time 105 par 23 proven 0 limit 28 score 755
+i..emcg
+ii.emcg
+i.eecch
+aaa#jkk
+aaa#j.k
+.f.dbbb
+.ffdllb
+..ddll.
+colors 5493821534196
+door U 0 0 2 9 0
+door U 4 0 2 8 0
+door D 3 7 3 5 0
+door R 6 2 2 1 0
+door D 1 7 2 2 0
+door R 6 0 2 4 0
+door L 0 4 3 3 0
+door U 2 0 1 6 0
+end
+level 279 time 90 par 19 proven 0 limit 23 score 741
+#aa.l#
+aaeee.
+fceh..
+fc.hh.
+ffihbb
+jd.g.b
+jddg..
+#dkg.#
+colors 920861780721
+door L 0 3 2 6 0
+door D 1 7 2 1 0
+door R 5 5 2 9 0
+door U 2 0 2 2 0
+door R 5 1 3 7 0
+door D 0 6 1 0 0
+door D 3 7 2 8 0
+end
+level 280 time 115 par 23 proven 0 limit 28 score 899
+..mmc.
+ll.ccc
+e...bb
+eei.bb
+#gif.#
+#ghff#
+gghhd.
+jja.dd
+jaakkd
+colors 0828479758978
+door U 3 0 2 0 0
+door U 1 0 2 8 0
+door D 3 8 2 7 0
+door L 0 6 3 9 0
+door D 0 8 2 4 0
+door L 1 4 2 5 0
+door R 4 4 2 2 0
+end
+level 281 time 80 par 20 proven 0 limit 24 score 616
+j.gggim
+j.g.li.
+jff.l.e
+..fhlee
+#bbhdd#
+#kaaac#
+#ka..c#
+#ka.cc#
+colors 9043569147313
+door U 0 0 2 3 0
+door R 5 6 2 6 0
+door L 0 1 2 5 0
+door L 1 5 3 7 12
+door R 6 1 3 9 0
+door R 5 5 1 0 11
+door D 1 7 2 4 0
+door U 4 0 1 1 0
+end
+level 282 time 100 par 21 proven 0 limit 25 score 764
+###jii
+##hh.a
+#..h.a
+.bbbaa
+f.bdee
+ff.dde
+kkcd..
+k.cg.g
+.ccggg
+colors 86371888299
+door L 0 7 2 9 0
+door D 3 8 2 3 0
+door R 5 2 3 7 9
+door R 5 7 2 6 7
+door U 3 0 3 8 0
+door R 5 5 2 1 0
+door L 0 3 1 2 8
+end
+level 283 time 105 par 25 proven 0 limit 30 score 759
+d.##ff
+de##fo
+dee...
+.e.ggl
+acc..j
+aa.khh
+pa.khh
+ii##bb
+ni##.m
+colors 2010857108355508
+door R 5 3 3 2 8
+door R 5 6 2 5 0
+door R 5 1 2 1 0
+door D 2 6 2 0 0
+door L 0 7 1 7 0
+door D 0 8 2 8 0
+door L 0 2 2 3 14
+end
+level 284 time 90 par 19 proven 0 limit 23 score 735
+#..ii#
+aaakkj
+a.gggj
+hh..gj
+lllbbb
+f.deeb
+f.dcc.
+ffdcc.
+#..cc#
+colors 962952724270
+door R 5 4 2 6 9
+door L 0 4 3 9 0
+door R 5 2 1 0 0
+door D 2 8 2 5 5
+door U 1 0 2 4 0
+door U 3 0 2 2 0
+door L 0 1 2 7 0
+end
+level 285 time 100 par 19 proven 0 limit 23 score 801
+###.e.
+###eee
+###...
+###ii.
+ggghh.
+a.chh.
+acc.dd
+abbbdf
+.bjjff
+colors 4051366233
+door D 2 8 3 6 0
+door R 5 5 3 4 8
+door L 3 1 2 5 0
+door L 0 5 2 0 7
+door R 5 3 2 3 0
+door L 0 7 2 2 0
+door U 0 4 2 1 0
+end
+level 286 time 95 par 19 proven 0 limit 23 score 745
+...gjj
+iffhjj
+ief.jj
+eeeaaa
+.e.aaa
+.cbbd.
+.cbbdd
+ccbb.d
+colors 0152078392
+door U 0 0 2 5 0
+door L 0 4 3 0 0
+door D 2 7 1 9 0
+door R 5 4 2 7 0
+door R 5 0 3 1 0
+door L 0 3 1 8 0
+door U 3 0 2 2 0
+door L 0 2 1 3 0
+end
+level 287 time 95 par 24 proven 0 limit 29 score 746
+.ccddd.
+cc.ddd.
+.mmn.o.
+..jjjok
+.bbbjgk
+.efb.ak
+hef#aaa
+hef#.a.
+hpl#iii
+colors 6795543839413999
+door L 0 6 3 4 0
+door U 4 0 3 6 0
+door R 6 0 1 1 0
+door D 4 8 3 5 0
+door L 0 2 1 3 0
+door R 6 4 2 9 0
+door R 6 7 2 7 0
+door U 3 0 1 8 0
+end
+level 288 time 95 par 20 proven 1 limit 24 score 759
+ccc.ee
+cccee.
+.bbggg
+..bg..
+ffahhh
+faaahj
+..a.ij
+dddkii
+dddkk.
+colors 70681569699
+door U 3 0 3 8 0
+door L 0 4 3 7 10
+door R 5 4 2 9 0
+door R 5 0 2 0 0
+door D 3 8 3 6 0
+door R 5 2 2 5 0
+door L 0 0 2 1 0
+end
+level 289 time 100 par 23 proven 0 limit 28 score 764
+b.ia..l
+bbaaanc
+jhh.ecc
+jhh.eek
+.hhddgk
+###fdgk
+###ffgg
+###mf..
+###mm..
+colors 91392477666731
+door D 5 8 2 4 0
+door U 1 0 2 7 0
+door L 0 2 2 2 0
+door D 0 4 2 3 0
+door L 3 6 2 9 0
+door R 6 4 3 6 0
+door U 4 0 2 1 0
+end
+level 290 time 100 par 24 proven 0 limit 29 score 742
+eddd.l.
+eefffii
+..fffmi
+#hgggm#
+#h..gm#
+khjjjaa
+k.jccca
+...c.bb
+ooonnb.
+colors 883402804098965
+door L 0 1 2 2 0
+door U 5 0 2 6 0
+door U 0 0 1 9 0
+door L 0 0 1 5 0
+door D 1 8 3 8 0
+door R 6 0 2 4 0
+door R 6 5 2 3 0
+door L 0 5 3 0 0
+end
+level 291 time 85 par 24 proven 0 limit 29 score 596
+gggfmd.
+jjjfddd
+j#.p.cc
+b..p.cc
+bb#p.cc
+hiin...
+ai.nlee
+a.koooe
+akkoqqq
+colors 19084358488345848
+door L 0 6 3 4 0
+door R 6 5 3 1 12
+door U 1 0 3 5 0
+door D 4 8 3 8 0
+door U 5 0 2 0 10
+door R 6 2 2 9 14
+door L 0 1 2 3 0
+end
+level 292 time 100 par 22 proven 0 limit 26 score 763
+..m.###
+kkmb###
+.kmb###
+fffb###
+.f.e.aa
+dddeega
+dddehgg
+.ljihcc
+lljjhhc
+colors 0708338931586
+door L 0 6 2 0 0
+door U 4 4 2 1 0
+door D 0 8 3 8 0
+door D 5 8 1 6 0
+door L 0 3 2 5 0
+door D 3 8 2 9 0
+door R 6 5 3 7 0
+door U 1 0 3 3 0
+end
+level 293 time 100 par 24 proven 0 limit 29 score 713
+#lll...
+b.bd.gg
+bbbdcg.
+.jedeff
+jjeeef.
+ommn.a.
+om.n.aa
+oikn.a.
+iikhh.#
+colors 018935271999917
+door U 5 0 2 5 0
+door R 6 4 2 2 0
+door L 0 5 3 9 0
+door L 0 2 3 7 0
+door D 3 8 3 1 0
+door R 6 0 3 0 8
+door U 2 0 3 3 8
+door R 6 7 1 8 6
+end
+level 294 time 105 par 25 proven 0 limit 30 score 767
+pk...hh
+kkiiah.
+dd.ia.m
+.dg#aam
+.gg#cee
+b.fjcce
+b.fjnc.
+bbffoll
+colors 4392660930064686
+door U 5 0 2 9 0
+door R 6 4 3 4 0
+door L 0 0 2 0 0
+door U 1 0 2 3 0
+door D 2 7 2 2 0
+door L 0 5 1 8 0
+door D 4 7 2 6 0
+end
+level 295 time 110 par 22 proven 0 limit 26 score 868
+eea.ii
+eaaaji
+fffjj.
+fkhh..
+.khhg.
+bb.ggc
+b.##cc
+..##dd
+..##dd
+colors 19605325200
+door L 0 6 2 2 0
+door U 0 0 3 1 9
+door R 5 4 2 3 0
+door L 0 0 2 9 9
+door D 2 5 2 5 0
+door R 5 1 2 0 0
+door D 4 8 2 6 0
+end
+level 296 time 110 par 22 proven 0 limit 26 score 768
+#.c...#
+#ccchh#
+#.cjj.#
+#...j.#
+bbbiiff
+bbb.ddf
+a.addkk
+aaaggee
+colors 41917057778
+door D 4 7 2 8 5
+door D 2 7 2 5 0
+door R 6 5 2 1 0
+door D 0 7 2 0 0
+door U 2 0 2 7 0
+door L 1 2 2 4 9
+door R 5 1 3 9 8
+end
+level 297 time 100 par 22 proven 0 limit 26 score 708
+gggc...
+g..ccf.
+g.becfh
+.bbeffh
+jjje.hh
+j.liikk
+aadd.kn
+aaddmm.
+colors 36768117547722
+door U 4 0 2 3 9
+door D 5 7 2 7 0
+door L 0 5 2 6 0
+door R 6 4 3 1 0
+door L 0 0 3 8 0
+door U 1 0 2 5 0
+door D 3 7 2 2 0
+door R 6 1 2 4 0
+end
+level 298 time 90 par 18 proven 0 limit 22 score 725
+hh....
+ddjjj.
+ddfff.
+bbg.ee
+bbggce
+bbg.cc
+..##ac
+i.##aa
+ii##.a
+colors 6724594905
+door L 0 3 3 2 9
+door R 5 4 2 0 8
+door R 5 2 2 5 0
+door L 0 1 1 9 0
+door D 0 8 2 4 0
+door U 3 0 2 6 0
+door U 0 0 2 7 6
+end
+level 299 time 95 par 19 proven 0 limit 23 score 743
+eeeff.
+.geff.
+.gdffb
+cgdd.b
+cc.dbb
+.aahhh
+.aa.ij
+.aaii.
+colors 2395871998
+door U 3 0 2 2 7
+door L 0 4 3 7 0
+door D 1 7 2 5 8
+door U 1 0 2 3 0
+door R 5 4 2 8 0
+door D 3 7 1 1 0
+door R 5 6 2 9 0
+end
+level 300 time 105 par 23 proven 0 limit 28 score 786
+.c.cdb
+.cccdb
+m...dd
+maaggk
+liagg.
+.i.jjj
+#iffe.
+##.eee
+###hhh
+colors 1314039301957
+door L 0 4 2 1 0
+door D 3 8 1 5 0
+door R 5 0 3 4 0
+door R 5 7 2 9 0
+door U 4 0 1 7 0
+door L 0 0 3 0 0
+door U 0 0 3 3 0
+end
+level 301 time 85 par 23 proven 0 limit 28 score 593
+nccme.
+nc..ei
+n..eei
+ggfffi
+g.ddbb
+.dd.bb
+ka.abb
+kaaaoj
+hhl.jj
+colors 748913450443965
+door L 0 0 2 7 9
+door U 0 0 2 4 0
+door D 2 8 2 5 0
+door L 0 4 2 9 0
+door R 5 1 3 1 0
+door R 5 6 3 0 0
+door U 2 0 1 6 9
+door L 0 3 1 3 0
+door L 0 7 2 8 7
+end
+level 302 time 105 par 24 proven 0 limit 29 score 766
+..n.kkk
+aand.jj
+.adddjj
+#..llf#
+#.llff#
+.g..iee
+gggccbe
+.mmchbb
+.mmhhhb
+colors 35263189071766
+door L 0 1 2 9 11
+door U 0 0 3 1 0
+door L 0 6 2 6 0
+door D 5 8 2 5 8
+door R 6 0 2 7 0
+door R 5 3 2 3 0
+door R 6 6 2 2 0
+door U 3 0 3 8 0
+door D 2 8 1 0 0
+end
+level 303 time 90 par 23 proven 0 limit 28 score 690
+...aan.
+hhlla.i
+d..lffi
+dd.ffii
+edccc..
+egcccoo
+ggmmmoo
+...bbbj
+..kkkbj
+colors 616729104524508
+door L 0 0 2 8 0
+door U 3 0 3 5 0
+door R 6 0 3 4 0
+door R 6 4 2 1 0
+door U 0 0 3 6 0
+door R 6 6 1 0 0
+door L 0 6 3 7 0
+door R 6 7 2 2 0
+door L 0 3 2 9 0
+end
+level 304 time 100 par 24 proven 0 limit 29 score 779
+kkk#jj.
+.mm#d.d
+.ee#ddd
+..ea.a.
+hhhaaai
+hg....i
+bggl.ii
+bgfl.c.
+bbfnccc
+colors 62360314178361
+door U 4 0 2 7 11
+door R 6 0 2 3 0
+door L 0 7 2 0 0
+door D 4 8 3 8 9
+door L 0 0 2 6 0
+door D 0 8 2 2 8
+door R 6 3 2 4 0
+door R 6 5 3 1 0
+end
+level 305 time 110 par 21 proven 0 limit 25 score 854
+dd##..
+dd##f.
+dde.ff
+.eeg.f
+..agbb
+hia.bj
+hiaajj
+hhccc.
+colors 6218589534
+door R 5 0 3 5 0
+door L 0 3 2 2 0
+door U 2 2 1 9 0
+door L 0 0 2 3 0
+door R 5 5 3 8 0
+door U 0 0 2 6 0
+door R 5 3 2 4 0
+door L 0 6 1 1 0
+end
+level 306 time 90 par 18 proven 1 limit 22 score 674
+.cc.i.f
+h.cii.f
+heaaaff
+eeab.d.
+###bbdd
+###b.dj
+###.ggj
+###ggjj
+colors 2390571488
+door L 3 5 2 5 0
+door L 0 0 2 9 0
+door U 3 0 2 7 0
+door U 1 0 1 4 0
+door R 6 3 2 2 0
+door D 5 7 2 8 0
+door R 6 5 2 1 0
+door D 3 7 2 0 0
+door D 0 3 2 3 0
+end
+level 307 time 100 par 23 proven 0 limit 28 score 728
+jn...#
+jjldd#
+gghd..
+i.ha..
+ifha.k
+if.aak
+ffccmk
+#.cbbb
+#.eeeb
+colors 54821975539035
+door U 1 0 2 8 0
+door D 4 8 2 2 0
+door L 0 5 2 4 0
+door L 1 8 1 1 0
+door R 5 2 2 3 0
+door R 5 7 1 7 0
+door U 3 0 2 9 0
+door D 0 6 1 0 0
+door L 0 0 3 5 0
+end
+level 308 time 90 par 17 proven 0 limit 20 score 760
+#ee..#
+#aec.#
+aaacjj
+dhbcij
+ddbiii
+.gb...
+#ggff#
+#...f#
+colors 2792314562
+door U 5 2 1 9 0
+door R 5 4 2 3 0
+door L 0 4 1 5 0
+door L 1 0 2 4 6
+door L 0 2 2 6 0
+door U 3 0 2 1 0
+door D 4 7 1 7 6
+door R 5 2 2 2 0
+end
+level 309 time 100 par 24 proven 0 limit 29 score 779
+lllggg.
+eenggg.
+e.ncbbb
+...ccbj
+mmm#h.j
+maahhjj
+.aafff.
+ki..dd.
+k..dd..
+colors 74320826943122
+door L 0 6 1 8 0
+door D 3 8 2 6 0
+door L 0 3 3 4 0
+door U 2 0 2 7 9
+door L 0 1 2 2 0
+door D 0 8 3 1 9
+door D 5 8 2 3 0
+door R 6 7 2 0 0
+door L 0 7 1 9 0
+end
+level 310 time 110 par 26 proven 0 limit 31 score 799
+......l
+..gg.bl
+.dgg.b.
+cdckkbb
+ccckkmo
+iiifnm.
+eei.aaa
+ee.hhha
+eejjjh.
+colors 984971613720136
+door D 3 8 3 3 0
+door L 0 6 2 2 0
+door L 0 0 2 6 0
+door D 0 8 2 8 0
+door R 6 7 2 9 0
+door R 6 5 2 4 0
+door U 3 0 3 7 0
+door L 0 4 2 0 0
+door R 6 1 2 1 0
+end
+level 311 time 85 par 20 proven 0 limit 24 score 654
+##.cc##
+....cff
+ggkkief
+gma.iee
+.laa.eb
+.laj..b
+.hhjddb
+##hdd##
+colors 5951426336718
+door R 6 4 2 2 0
+door L 0 2 2 3 0
+door R 6 1 2 1 0
+door L 0 4 1 8 0
+door U 0 1 2 5 0
+door U 5 1 2 4 12
+door U 3 0 2 6 0
+door D 2 7 2 7 0
+door D 5 6 1 9 0
+end
+level 312 time 95 par 21 proven 0 limit 25 score 720
+cc.gkk
+ccbggk
+ebbbgj
+eehhhj
+e.a..j
+llaad.
+fiiid#
+f...##
+f..###
+colors 250839647350
+door U 0 0 1 9 0
+door R 5 2 3 6 8
+door U 4 0 2 3 0
+door D 0 8 3 5 0
+door R 5 0 2 0 0
+door L 0 5 2 2 0
+door L 0 2 2 8 0
+door R 3 7 1 7 0
+door R 5 5 1 4 0
+end
+level 313 time 80 par 22 proven 0 limit 26 score 600
+.eefff.
+be.fff.
+bcc.h..
+bcgghh.
+..g#hjj
+oiii..j
+oik..ll
+.dkallm
+ddnaamm
+colors 051467325721769
+door R 6 1 2 6 0
+door D 2 8 2 2 0
+door R 6 5 2 7 0
+door L 0 4 3 5 0
+door L 0 1 2 4 0
+door U 3 0 2 3 0
+door R 6 3 2 0 7
+door L 0 7 2 1 0
+door D 1 8 1 9 10
+end
+level 314 time 95 par 21 proven 0 limit 25 score 739
+kkgll..
+k.ghhi.
+eeeh.ii
+e.daaai
+eddd.a.
+fff.bbb
+f.ccc.b
+f..mcjj
+colors 6558602313954
+door L 0 0 1 4 0
+door L 0 3 2 9 0
+door D 3 7 3 8 0
+door R 6 4 3 0 0
+door R 6 0 3 1 0
+door D 0 7 3 6 0
+door U 5 0 1 2 0
+door U 3 0 2 3 0
+door U 0 0 3 5 0
+end
+level 315 time 125 par 21 proven 0 limit 25 score 951
+..##..
+dd##jg
+dd.jjg
+f.bb.h
+ffbbah
+febbai
+ee.aai
+..##ci
+..##cc
+colors 7128941305
+door L 0 7 2 8 0
+door L 0 3 3 7 0
+door R 5 5 2 2 0
+door L 0 0 3 1 0
+door D 2 6 1 3 0
+door R 5 7 2 5 0
+door R 5 2 2 9 0
+door U 0 0 2 4 0
+door U 2 2 1 0 0
+end
+level 316 time 105 par 21 proven 0 limit 25 score 763
+#dddee
+#..dee
+..fffg
+..f.bg
+i.hbbg
+iihha.
+ic.ja#
+.ccaa#
+colors 3869041720
+door D 4 7 1 1 0
+door L 0 5 3 3 0
+door D 2 7 2 0 0
+door L 0 3 2 4 0
+door U 1 0 2 2 6
+door R 5 4 2 7 0
+door D 0 7 2 6 4
+door L 1 0 2 8 6
+door U 3 0 3 9 0
+end
+level 317 time 85 par 20 proven 0 limit 24 score 674
+##cccl.
+##c.eee
+h.aagkj
+haa.gkj
+h.b.ggj
+f.bbii.
+f.dmm##
+.ddd.##
+colors 0172462283051
+door R 6 0 3 2 0
+door L 0 5 2 7 0
+door D 0 7 1 5 0
+door D 3 7 2 1 0
+door U 3 0 3 0 0
+door R 6 5 1 4 0
+door U 1 2 1 3 0
+door U 0 2 1 6 0
+door R 4 7 1 8 0
+end
+level 318 time 90 par 21 proven 0 limit 25 score 711
+##..jjj
+##gkkk.
+##gfff.
+iigg.hc
+ledd.hc
+llddahc
+..dda##
+.mmaa##
+bbb..##
+colors 9308146989151
+door D 0 8 2 8 0
+door R 4 6 1 4 12
+door L 0 5 3 9 0
+door L 2 0 3 6 0
+door R 6 1 1 1 0
+door U 4 0 2 5 8
+door R 6 3 1 3 0
+door U 3 0 1 0 0
+end
+level 319 time 100 par 22 proven 0 limit 26 score 726
+aaaekk
+ba.eek
+b.f.fl
+bbfffl
+.dddgg
+..id..
+h.##c.
+h.##cc
+hm##jc
+colors 4107235888129
+door R 5 0 3 1 0
+door L 0 2 2 3 0
+door R 5 3 2 2 0
+door R 5 5 2 7 0
+door D 4 8 1 9 0
+door L 0 4 2 4 11
+door U 4 0 2 0 9
+door D 1 8 1 8 0
+door L 0 7 1 5 0
+end
+level 320 time 120 par 22 proven 0 limit 26 score 929
+ee##..
+eg##.f
+gggddf
+bbbdff
+bbb.a.
+c.j.aa
+ccj.a.
+hc##ii
+h.##ii
+colors 2028651634
+door L 0 3 2 1 0
+door R 5 5 2 0 0
+door U 4 0 2 3 0
+door L 0 0 2 8 0
+door U 0 0 2 2 0
+door D 0 8 1 4 0
+door R 5 2 3 5 0
+door R 5 7 2 6 0
+end
+level 321 time 80 par 18 proven 1 limit 22 score 584
+..##..
+..##dd
+ee##dk
+ejjjkk
+.ffbc.
+.ffbcc
+iigbbc
+.iggaa
+hhhaa.
+colors 24566038954
+door L 0 4 2 3 0
+door L 0 1 3 4 0
+door R 5 6 2 2 0
+door R 5 0 2 0 0
+door L 0 6 2 6 0
+door U 4 0 2 9 0
+door R 5 3 3 5 0
+door D 2 8 3 8 0
+end
+level 322 time 95 par 19 proven 0 limit 23 score 776
+fbbbgg
+ffa.eg
+faaaee
+#.a.e#
+#kk.d#
+hhh.d.
+jjh.d.
+.iccc.
+colors 29218417061
+door L 0 5 3 2 0
+door U 2 0 1 0 0
+door R 5 1 1 6 0
+door U 0 0 2 8 10
+door D 0 7 2 1 0
+door D 3 7 3 7 8
+door R 5 7 1 9 7
+door L 0 0 3 4 0
+end
+level 323 time 105 par 21 proven 0 limit 25 score 796
+##.i##
+##.i##
+##di##
+##dd##
+ahhbff
+a..bbf
+aa.bcc
+jee.cc
+.eg.cc
+colors 8420035173
+door D 2 8 2 4 0
+door L 0 6 3 7 9
+door D 4 8 1 5 0
+door U 4 4 2 8 0
+door L 2 1 2 3 0
+door U 2 0 2 0 0
+door U 0 4 2 1 0
+door R 5 4 3 2 0
+end
+level 324 time 105 par 21 proven 1 limit 25 score 791
+#llddd#
+#..d..#
+#c.c.h#
+#ccc.h#
+iibbeee
+..bbegg
+fffaggk
+fjjaa..
+colors 165309240172
+door R 6 4 1 7 0
+door L 0 5 2 4 0
+door R 6 6 2 1 0
+door D 1 7 3 9 0
+door U 3 0 3 5 0
+door D 4 7 3 0 0
+door U 1 0 2 6 0
+door L 1 0 2 3 0
+door R 5 2 2 2 0
+end
+level 325 time 115 par 22 proven 0 limit 26 score 880
+a.e###
+a.e###
+aae###
+g..###
+gffhd.
+gfbhdd
+.ibbd.
+.ib.cj
+.iiccc
+colors 8283190764
+door R 2 1 3 3 0
+door L 0 1 3 2 7
+door L 0 5 3 6 0
+door D 1 8 1 7 0
+door D 3 8 1 4 0
+door R 5 5 3 8 0
+door U 3 4 1 0 0
+door U 1 0 2 9 0
+door U 0 0 1 1 0
+end
+level 326 time 100 par 20 proven 0 limit 24 score 782
+##.d##
+##dd##
+##ji##
+##jj##
+a.cce.
+aacc.g
+hhhkbb
+.fkk.b
+colors 11287059638
+door D 0 7 2 3 0
+door R 5 4 1 6 0
+door L 0 5 1 0 0
+door L 2 0 2 2 0
+door L 2 2 2 1 0
+door R 5 5 1 9 0
+door R 3 0 2 8 0
+door R 5 7 1 5 0
+door D 4 7 1 7 0
+end
+level 327 time 105 par 22 proven 0 limit 26 score 796
+##.l.##
+##.ll##
+##c.c##
+##ccc##
+.d...a.
+dd.ibaa
+.febbkk
+ffegghk
+jeeghh.
+colors 672704301899
+door D 1 8 2 4 0
+door L 2 1 2 6 0
+door R 6 6 3 0 0
+door U 5 4 2 3 0
+door R 4 1 2 9 0
+door R 6 4 2 2 0
+door U 2 0 2 7 0
+door D 3 8 1 8 0
+door R 4 0 1 1 0
+end
+level 328 time 110 par 23 proven 0 limit 28 score 811
+.jjb.#
+jjbbdd
+hggddi
+hag.ci
+aaa.ci
+.a.fcc
+lllfk.
+.eeff.
+#e....
+colors 187494593629
+door R 5 4 3 3 0
+door L 0 0 3 4 0
+door L 0 5 2 9 0
+door D 1 8 3 1 11
+door U 0 0 2 7 0
+door U 2 0 2 8 0
+door R 5 7 2 5 9
+door U 4 0 1 2 0
+door R 5 2 2 6 0
+end
+level 329 time 100 par 20 proven 0 limit 24 score 751
+ccceee
+ccc..a
+.j..ha
+.jj.ha
+.ggdhi
+gg.dbi
+ffkdbi
+ff..b.
+colors 15770384266
+door L 0 0 3 1 0
+door R 5 0 2 3 0
+door R 5 5 1 0 10
+door D 1 7 3 7 0
+door D 4 7 2 6 0
+door U 1 0 1 5 0
+door L 0 4 3 2 0
+door U 5 0 1 4 0
+door R 5 3 2 8 0
+end
+level 330 time 105 par 21 proven 0 limit 25 score 832
+.g..jjj
+.ffiiij
+.ffddd.
+..hhdc.
+bbaaacc
+bbakkc#
+bba..##
+.eee###
+colors 54168427809
+door L 0 4 2 6 0
+door R 6 0 3 4 0
+door U 1 0 2 1 0
+door D 1 7 2 7 0
+door L 0 1 3 5 0
+door U 6 0 1 2 0
+door R 4 6 1 9 0
+door U 3 0 3 0 0
+door R 6 4 1 8 0
+end
+level 331 time 75 par 16 proven 1 limit 19 score 603
+ff.idd
+fbba.d
+bb.aah
+..cgah
+##cc##
+##c.##
+##ee##
+##ee##
+colors 534716098
+door R 3 5 2 6 0
+door D 4 3 1 9 0
+door L 2 5 2 1 0
+door D 2 7 2 4 0
+door U 0 0 3 3 0
+door D 5 3 1 0 0
+door R 5 1 2 7 0
+door L 0 1 3 5 0
+door D 1 3 1 8 0
+end
+level 332 time 100 par 26 proven 0 limit 31 score 697
+g.od..l
+ghdddll
+.h#d#fj
+hh.bffj
+.qkbbaj
+cckb.aa
+c.k.eea
+.p.#emm
+i...mmn
+colors 60925193706691134
+door D 0 8 2 6 0
+door L 0 4 2 1 0
+door D 4 8 1 4 12
+door R 6 7 2 9 0
+door R 6 1 3 0 0
+door L 0 1 3 3 0
+door R 6 5 2 5 0
+door R 6 4 1 7 0
+door U 2 0 3 2 0
+end
+level 333 time 100 par 26 proven 0 limit 31 score 747
+.nie.g.
+.cmeggg
+.cce.gl
+.ddhk.l
+aadjkkq
+pajjb.q
+ppoobbr
+ffo.b.r
+colors 316220576358821885
+door D 4 7 2 6 0
+door D 2 7 2 1 0
+door U 0 0 3 5 0
+door R 6 5 2 8 0
+door L 0 2 1 0 0
+door U 3 0 2 3 0
+door L 0 5 3 2 0
+door R 6 2 1 7 0
+end
+level 334 time 95 par 19 proven 0 limit 23 score 750
+kbaaa.
+kbacff
+bb.cff
+...c..
+hhddjj
+#.ddei
+##.eei
+###gg.
+colors 58436630717
+door L 0 3 2 5 9
+door R 5 4 2 3 0
+door D 3 7 2 1 0
+door R 5 0 3 4 7
+door R 5 6 2 6 0
+door L 0 1 2 7 0
+door U 1 0 2 8 7
+door R 5 3 1 0 0
+end
+level 335 time 120 par 23 proven 0 limit 28 score 917
+.agg##
+.a.gl.
+aaiilk
+cccilk
+.jffkk
+..fdd.
+hb.bde
+hbbb.e
+##..ee
+colors 197841454037
+door L 0 5 2 5 0
+door R 5 1 3 1 0
+door D 3 8 2 3 11
+door R 5 5 2 8 0
+door U 4 1 2 4 0
+door U 1 0 3 7 0
+door L 0 3 2 9 10
+door R 5 7 1 0 5
+end
+level 336 time 95 par 24 proven 0 limit 29 score 729
+d..ccg.
+dkkkgge
+d.bb...
+l.bjjjo
+ll.j.pp
+nlaaii.
+haa#iim
+f..#iim
+ff.#..m
+colors 9401996512227274
+door U 2 0 2 1 0
+door R 6 4 2 9 0
+door L 0 6 2 6 0
+door L 0 2 3 2 0
+door D 4 8 2 4 0
+door R 6 6 1 0 0
+door U 1 0 1 7 0
+door U 5 0 1 5 0
+end
+level 337 time 100 par 27 proven 0 limit 32 score 696
+pjqqbbb
+jjjhhhb
+cjeeeaa
+cce.kka
+onnfffr
+.nn...r
+..dddgg
+lld.mmm
+lld.m.i
+colors 965201152276696437
+door L 0 5 2 9 0
+door R 6 4 2 5 0
+door U 1 0 1 4 0
+door L 0 0 3 2 0
+door U 2 0 3 1 0
+door D 3 8 3 6 0
+door D 0 8 3 0 14
+door R 6 2 2 7 0
+door R 6 1 1 3 0
+end
+level 338 time 95 par 21 proven 0 limit 25 score 770
+iii#bbb
+imm#bbb
+jjjccca
+g.kc.aa
+ghhh...
+g.ehffd
+l.e#fdd
+lle#...
+colors 5411267564789
+door L 0 4 1 9 0
+door R 6 1 2 4 0
+door R 6 6 2 1 0
+door L 0 6 2 6 0
+door U 0 0 2 8 0
+door L 0 0 2 5 0
+door D 0 7 1 2 8
+door D 1 7 1 7 0
+end
+level 339 time 95 par 23 proven 0 limit 28 score 721
+ggg.###
+a.af.##
+aaaf..#
+ie.fb.k
+.ee.bok
+lmehbbj
+l.hhddj
+lcccnd.
+colors 700144598343464
+door L 0 1 2 1 0
+door R 6 5 3 4 0
+door D 3 7 1 8 0
+door L 0 3 3 3 0
+door L 0 7 1 5 0
+door D 4 7 2 9 0
+door R 3 0 1 6 0
+door D 0 7 3 0 0
+door U 1 0 3 7 0
+end
+level 340 time 125 par 23 proven 0 limit 28 score 957
+.ccc..f
+lc..kdf
+hgggkdf
+hbee.dd
+hbeeaa.
+ibeea.#
+ij...##
+ii..###
+colors 157005694395
+door L 0 4 3 0 0
+door U 1 0 3 6 9
+door D 1 7 2 1 0
+door D 6 4 1 3 10
+door D 4 6 1 9 0
+door D 5 5 1 5 0
+door L 0 1 3 4 7
+door R 6 2 2 7 0
+end
+level 341 time 70 par 16 proven 1 limit 19 score 565
+jjjkk.
+ccd...
+ccdda.
+ccdaaa
+h...gg
+bbb.gg
+.b##gg
+ei##..
+ee##ff
+colors 21475650958
+door U 2 0 2 4 0
+door L 0 0 2 2 0
+door R 5 0 3 5 0
+door U 4 0 2 7 0
+door L 0 2 2 1 10
+door D 0 8 1 0 0
+door L 0 6 1 9 0
+door L 0 8 1 8 0
+door R 5 5 1 6 0
+end
+level 342 time 95 par 20 proven 0 limit 24 score 767
+bh##ee
+bb##e.
+db.aaa
+dd.aaa
+dgggkk
+c.g..j
+cc.fff
+.ii..f
+colors 86781193205
+door U 2 2 2 5 0
+door D 0 7 1 0 0
+door D 2 7 3 8 0
+door R 5 0 3 6 0
+door L 0 3 1 2 0
+door L 0 6 2 9 0
+door R 5 4 1 3 0
+door R 5 5 2 1 0
+door L 0 0 2 7 0
+end
+level 343 time 100 par 21 proven 0 limit 25 score 784
+jjjff.
+ghhhf.
+.hbbi.
+#.bb.#
+#.ccc#
+kkcddd
+..cddd
+.aaaee
+.aaaee
+colors 08975317732
+door R 5 7 2 0 10
+door U 1 0 3 3 0
+door D 4 8 2 5 6
+door R 4 4 1 1 0
+door L 1 3 1 2 0
+door L 0 0 2 8 4
+door L 0 6 2 7 0
+door D 0 8 3 9 0
+end
+level 344 time 100 par 22 proven 0 limit 26 score 737
+f.jjj.
+fl.ggg
+fl.bgk
+.l.bbk
+eeebch
+eee.ch
+aaacch
+aaaddd
+iiid..
+colors 089673455691
+door U 0 0 3 6 0
+door R 5 1 3 5 0
+door L 0 7 2 7 0
+door R 5 6 3 1 0
+door D 4 8 2 8 0
+door L 0 0 2 0 0
+door L 0 3 3 3 0
+door D 0 8 2 9 0
+door U 3 0 3 4 0
+end
+level 345 time 115 par 21 proven 0 limit 25 score 899
+hheeffa
+.hbefja
+i.bb.aa
+iibdd..
+##cdd##
+##cc.##
+##gc.##
+##g..##
+colors 4079523666
+door U 1 0 2 2 5
+door D 2 7 2 5 8
+door L 2 4 3 0 6
+door L 0 0 2 9 0
+door R 6 1 2 3 0
+door L 0 2 2 6 0
+door R 4 5 3 4 0
+door U 4 0 2 7 0
+end
+level 346 time 100 par 24 proven 0 limit 29 score 708
+###dda
+##mh.a
+#.ch.a
+g.ch..
+gcc.jk
+g..jjj
+bbbeee
+biiffn
+.iilfo
+colors 650490324451001
+door D 0 8 3 9 0
+door D 3 8 3 4 0
+door L 0 4 3 3 0
+door R 5 2 3 0 0
+door R 5 0 2 5 0
+door U 5 0 1 6 11
+door U 1 2 1 1 0
+door U 3 0 1 2 0
+end
+level 347 time 90 par 23 proven 0 limit 28 score 664
+kljjooe
+kcg..oe
+hcgg..e
+.ccgiii
+..bffaa
+#bbbfa.
+##.nddm
+###nd.m
+colors 938776452608834
+door L 0 1 3 8 0
+door D 3 7 3 3 0
+door R 6 4 3 7 0
+door U 1 0 2 9 10
+door R 6 1 2 0 0
+door U 5 0 2 6 0
+door U 3 0 2 4 0
+door L 0 4 1 2 0
+door L 0 0 1 5 0
+end
+level 348 time 85 par 21 proven 0 limit 25 score 641
+jj...gg
+jdd..c.
+.ddffcc
+lddefb.
+lmmeeb.
+.mhhhb.
+.ihhh.n
+iiiakko
+.iaaako
+colors 386709525902015
+door U 2 0 3 3 10
+door R 6 5 2 2 0
+door R 6 0 3 8 10
+door D 3 8 2 7 0
+door U 0 0 1 1 0
+door L 0 5 3 5 0
+door L 0 1 2 9 0
+door R 6 7 2 0 0
+door D 1 8 2 6 7
+end
+level 349 time 110 par 28 proven 0 limit 34 score 798
+lccjiii
+bccjji.
+bbaaa.k
+.g.nahk
+qg.fhhk
+qggf..p
+q.eeedd
+m...edo
+colors 96534127763183681
+door L 0 4 2 4 0
+door U 5 0 2 3 0
+door R 6 3 2 5 0
+door L 0 0 2 7 0
+door U 2 0 2 2 0
+door D 4 7 3 9 14
+door R 6 1 1 8 0
+door R 6 5 2 6 0
+door D 0 7 1 1 0
+end
+level 350 time 130 par 25 proven 0 limit 30 score 959
+#mmd.d#
+#a.ddd#
+#aabbb#
+#.a..e#
+.gggje.
+lgkccii
+..kcchh
+ffkcc..
+colors 4174756410891
+door D 4 7 3 6 0
+door D 0 7 3 4 0
+door U 2 0 1 8 0
+door R 5 0 1 9 0
+door L 0 7 1 0 0
+door L 1 0 3 7 0
+door R 6 7 1 5 0
+door R 6 6 1 1 0
+end
+level 351 time 90 par 23 proven 0 limit 28 score 627
+.heeii
+kheggg
+dddlll
+.fdccc
+.ffc#o
+..fcoo
+.bbb.m
+njb.a.
+.jjaa.
+colors 698129160593627
+door R 5 7 2 7 7
+door R 5 2 2 1 0
+door R 5 4 2 6 0
+door L 0 2 2 2 0
+door U 3 0 2 0 0
+door L 0 7 2 5 8
+door L 0 1 1 3 0
+door D 0 8 3 9 0
+door U 0 0 3 8 6
+end
+level 352 time 115 par 25 proven 0 limit 30 score 854
+neb.h.
+nebbhh
+gaab.i
+ggd.ii
+j.dd..
+jllfmf
+jccfff
+.cc.kk
+colors 94531963566872
+door R 5 3 2 2 0
+door U 0 0 2 3 0
+door D 4 7 2 8 12
+door L 0 3 2 5 0
+door L 0 0 3 4 12
+door R 5 6 2 1 0
+door D 0 7 2 6 0
+door L 0 6 1 7 0
+door R 5 0 2 9 0
+end
+level 353 time 110 par 23 proven 0 limit 28 score 768
+##fff##
+.aab.h.
+aa.bbhh
+..ejblh
+..ejjl.
+ieegj..
+icccmmm
+kcccd..
+##.dd##
+colors 3608997471996
+door U 0 1 2 8 0
+door R 6 5 3 9 0
+door D 1 7 1 7 0
+door L 0 2 3 4 0
+door L 0 5 2 0 0
+door D 2 8 3 6 0
+door U 2 0 2 1 0
+door R 6 2 2 3 10
+end
+level 354 time 105 par 26 proven 0 limit 31 score 741
+..e..nn
+.eee.n.
+..e.mm.
+kkk.dgj
+aob.ddj
+aabbdjj
+pali..h
+pflicch
+.ffcchh
+colors 5778206182007988
+door L 0 4 2 0 0
+door D 3 8 2 1 0
+door U 4 0 3 7 0
+door D 1 8 2 8 0
+door R 6 3 3 2 0
+door D 5 8 2 9 0
+door U 1 0 2 5 9
+door L 0 8 1 6 0
+end
+level 355 time 120 par 26 proven 0 limit 31 score 869
+g..llk
+ga.n.k
+aaanbb
+dajjbh
+dd##ih
+deeeih
+.eee..
+ff.ccc
+f.mmmc
+colors 59109348000740
+door R 5 1 3 5 11
+door D 2 8 3 9 0
+door L 0 6 2 1 0
+door U 3 0 2 0 0
+door D 5 8 1 8 0
+door R 5 0 1 7 8
+door L 0 4 2 3 0
+door R 5 7 2 4 0
+end
+level 356 time 110 par 23 proven 0 limit 28 score 804
+bbb....
+mbkddjj
+.ekdd.j
+.eeddll
+#e...l#
+#faaa.#
+hfaccci
+hffccci
+hhggg.i
+colors 7184667954336
+door D 1 8 2 9 0
+door R 6 1 2 3 0
+door U 4 0 3 7 0
+door L 0 1 3 6 0
+door L 0 6 2 8 0
+door D 3 8 1 5 0
+door R 5 4 2 1 0
+door R 6 6 3 4 0
+end
+level 357 time 100 par 25 proven 0 limit 30 score 748
+...fff.
+dl.b.f.
+dlpbb.i
+ddphbjo
+.ephhjj
+.eaaamm
+eeakkmg
+nnacccg
+...cccg
+colors 5435528913665333
+door U 4 0 2 4 11
+door R 6 3 3 5 0
+door R 6 0 2 6 0
+door L 0 0 3 8 0
+door U 0 0 3 3 0
+door L 0 6 2 9 0
+door D 0 8 3 2 11
+door R 6 7 1 1 12
+end
+level 358 time 95 par 19 proven 0 limit 23 score 777
+#gge..
+#ddeeh
+k.daah
+kkaabh
+.cccb.
+jjiibb
+f.ii.#
+ffii.#
+colors 45073985551
+door D 2 7 2 8 8
+door U 2 0 2 7 0
+door R 5 4 2 4 0
+door L 0 4 2 9 9
+door D 0 7 2 5 0
+door U 4 0 2 3 0
+door L 0 7 1 0 8
+door R 5 0 2 1 0
+end
+level 359 time 115 par 23 proven 0 limit 28 score 777
+aaiiij
+bbb.jj
+llbeee
+.hke.f
+ggge.f
+#..ddf
+##.ddc
+###.cc
+colors 708543925099
+door R 5 3 1 2 0
+door U 0 0 3 0 0
+door D 5 7 1 3 0
+door L 0 3 1 9 0
+door R 5 5 3 4 0
+door R 5 0 2 5 0
+door L 0 4 1 7 0
+door L 0 1 2 8 0
+end
+level 360 time 135 par 29 proven 0 limit 35 score 959
+llkkkgg
+oocccgm
+odceeem
+.dj...h
+ddj.nn.
+qqjnn..
+.qiiif.
+bbbiafa
+.p..aaa
+colors 41294136848817731
+door L 0 2 2 3 0
+door R 6 3 2 1 0
+door R 6 6 2 2 0
+door D 1 8 2 9 0
+door U 3 0 3 7 0
+door R 6 1 1 6 0
+door U 0 0 3 4 0
+door L 0 5 2 8 0
+end
+level 361 time 85 par 20 proven 0 limit 24 score 645
+##.k##
+feeaa.
+gieaa.
+gi.dhh
+ccddjh
+cc.jjj
+ccbb..
+##l.##
+colors 714759820988
+door U 0 1 2 4 11
+door L 2 0 1 1 8
+door R 5 2 2 2 0
+door L 0 1 2 7 0
+door R 5 5 2 9 0
+door U 4 1 2 5 0
+door D 3 7 1 8 0
+door L 0 4 2 0 8
+end
+level 362 time 75 par 16 proven 0 limit 19 score 601
+ff##gg
+ff##gc
+ff..ac
+ddd.ac
+jjj...
+ijbb.h
+iee..h
+ee..hh
+colors 6741520982
+door D 2 7 3 1 0
+door L 0 3 3 2 0
+door R 5 5 2 5 0
+door R 5 2 3 9 0
+door L 0 1 2 6 9
+door R 5 7 1 7 7
+door U 1 0 1 4 5
+door L 0 6 2 0 0
+door U 3 2 1 8 0
+end
+level 363 time 105 par 23 proven 0 limit 28 score 745
+cg.###
+cddd##
+ccdkk#
+ii....
+.ibbb.
+hhbe.e
+ffbeee
+ammm.l
+aamjjj
+colors 5049326816604
+door L 0 5 2 1 0
+door L 0 2 3 0 0
+door U 0 0 3 9 0
+door R 4 2 1 6 0
+door R 5 3 2 3 0
+door D 2 8 2 5 6
+door R 5 6 3 4 0
+door L 0 7 1 2 0
+door L 0 8 1 8 0
+end
+level 364 time 100 par 22 proven 0 limit 26 score 756
+#kkddi#
+#.kddi#
+..gccc.
+.gge...
+b.eeeff
+..lhhaf
+#llhha#
+#jjhha#
+colors 423270891188
+door D 3 7 2 0 0
+door U 1 0 3 7 0
+door L 1 6 2 8 0
+door U 4 0 1 4 11
+door L 0 2 2 1 0
+door D 1 7 2 9 10
+door R 5 0 2 2 0
+door R 5 6 1 3 9
+end
+level 365 time 95 par 18 proven 0 limit 22 score 733
+#iiccc#
+#ddc..#
+bd..aaa
+ffggaaa
+ffeejjj
+ffee..j
+#.ee..#
+#hhh..#
+colors 7195205836
+door U 2 0 3 7 7
+door L 0 2 3 0 0
+door L 1 0 2 6 0
+door R 6 4 2 5 0
+door R 5 1 1 8 0
+door U 5 0 1 1 0
+door D 1 7 2 2 0
+door D 3 7 3 9 0
+door R 5 7 1 3 0
+end
+level 366 time 90 par 22 proven 0 limit 26 score 669
+bggoo..
+bbhhjj.
+.hhfjcc
+.e.fkcc
+eeeffai
+.nn..ai
+ln.#mdd
+ll.#mdd
+colors 358251299343837
+door U 2 0 1 4 0
+door U 5 0 2 1 0
+door L 0 1 1 7 0
+door L 0 5 2 3 0
+door R 6 0 2 8 0
+door R 6 6 2 9 0
+door U 0 0 2 2 0
+door D 4 7 3 5 0
+end
+level 367 time 100 par 23 proven 0 limit 28 score 763
+.d..bbn
+ddmbbg.
+.emf.g.
+ieefaaa
+..effa.
+ccchhhj
+.c..llj
+.kkkllj
+colors 82909311232705
+door U 1 0 3 1 0
+door R 6 2 2 0 0
+door L 0 4 2 8 7
+door D 0 7 1 5 12
+door U 4 0 2 7 11
+door L 0 6 2 2 0
+door R 6 4 3 9 0
+door D 4 7 2 3 0
+end
+level 368 time 105 par 20 proven 0 limit 24 score 789
+hbbbe.
+hh..ee
+dddii.
+#diij#
+#affj#
+.afcc.
+.aackk
+.gggk.
+colors 02459187421
+door D 0 7 3 2 0
+door U 0 0 2 7 0
+door D 4 7 2 1 0
+door L 1 3 2 5 0
+door L 0 0 2 9 0
+door R 4 3 2 4 0
+door L 0 6 1 8 0
+door U 3 0 2 0 0
+end
+level 369 time 100 par 22 proven 0 limit 26 score 760
+...bbb#
+.ii.lll
+.eaa..l
+.e.accc
+eedd.mm
+..dd.jn
+k.ddhjn
+kkg.hjf
+#kghhff
+colors 63429007822299
+door R 6 5 3 7 0
+door R 6 2 3 2 0
+door U 2 0 2 6 9
+door L 0 0 2 0 0
+door D 1 8 2 9 0
+door L 1 8 1 3 10
+door D 3 8 2 8 0
+door L 0 7 1 4 6
+end
+level 370 time 115 par 22 proven 0 limit 26 score 888
+.ddbb.
+.dbbee
+.iijje
+.kij.a
+fffhaa
+fffhh.
+.cchgg
+.cc.g.
+colors 26315446807
+door L 0 5 1 7 0
+door R 5 3 2 5 0
+door D 2 7 2 8 7
+door U 1 0 3 6 0
+door R 5 0 2 3 0
+door L 0 3 2 4 0
+door L 0 1 2 0 5
+door D 0 7 2 1 5
+door U 4 0 2 2 0
+end
+level 371 time 90 par 24 proven 0 limit 29 score 652
+mmg#ee.
+ppd#ae.
+piddaao
+li..aj.
+lnccfjk
+lnccf.k
+bbb#fh.
+.bq#.hh
+colors 81867297375238942
+door U 5 0 1 9 0
+door L 0 1 3 8 0
+door U 1 0 2 3 0
+door R 6 4 2 7 0
+door R 6 1 2 6 0
+door R 6 6 2 1 0
+door D 1 7 2 4 0
+door D 5 7 1 5 0
+door L 0 5 3 2 0
+end
+level 372 time 90 par 25 proven 0 limit 30 score 625
+#didh..
+odddhh.
+o..rrh.
+en.kfff
+enn.jjj
+ee.qmaa
+llb.bpa
+llbbb..
+gggccc#
+colors 036794251399433246
+door L 0 1 2 3 0
+door L 0 4 2 7 0
+door U 1 0 1 1 0
+door U 2 0 2 0 0
+door R 5 8 1 4 0
+door R 6 5 1 6 0
+door D 0 8 2 9 0
+door R 6 6 1 2 0
+door R 6 1 3 5 0
+end
+level 373 time 105 par 20 proven 0 limit 24 score 822
+###fe.
+###fee
+###.ae
+###hab
+..ghbb
+iiggc.
+.djdcc
+.ddd.c
+colors 0356149731
+door U 3 0 2 1 0
+door D 0 7 1 4 0
+door L 0 4 2 3 0
+door D 3 7 3 6 0
+door R 5 3 3 5 9
+door U 0 4 1 0 7
+door L 3 1 2 7 7
+door L 0 6 2 9 0
+end
+level 374 time 90 par 23 proven 0 limit 28 score 696
+.n.ddda
+nnn..da
+.nbiil.
+.cbb.ll
+.c.b.ho
+ccjjjhm
+e.kkjhh
+egkgfff
+eggg...
+colors 547076387977471
+door R 6 0 3 8 0
+door D 1 8 3 0 0
+door L 0 0 3 4 0
+door L 0 4 2 3 0
+door R 6 6 1 1 0
+door L 0 8 1 6 0
+door U 3 0 1 5 7
+door D 4 8 3 9 0
+door R 6 3 3 7 0
+end
+level 375 time 115 par 23 proven 0 limit 28 score 863
+##gjj.b
+##gfj.b
+##gffbb
+d.cflle
+ddcc.ee
+i.ac..m
+iaa..##
+ih..k##
+hhhkk##
+colors 2268947509466
+door R 6 2 3 6 0
+door L 0 3 3 4 0
+door D 0 8 2 8 0
+door U 1 3 1 7 0
+door L 0 6 2 5 0
+door R 4 6 2 9 0
+door L 2 0 3 0 0
+door U 4 0 2 2 0
+end
+level 376 time 100 par 19 proven 0 limit 23 score 789
+#ccaa#
+#i.aa#
+#jjaa#
+#ffg.#
+..fgg.
+b.hhdd
+bbhhed
+b...e.
+colors 3460752178
+door D 1 7 2 3 5
+door U 2 0 2 0 0
+door L 0 4 3 4 4
+door R 4 2 2 5 0
+door L 1 1 1 8 0
+door R 5 5 1 6 6
+door R 5 6 2 2 0
+door L 1 2 2 7 0
+door R 4 0 2 1 0
+end
+level 377 time 90 par 23 proven 0 limit 28 score 687
+###fffn
+##ieedd
+#...edd
+mmmbbdd
+jjl.bkc
+j.l...c
+gooahcc
+g.aahh.
+colors 706254989245455
+door R 6 4 2 8 0
+door U 5 0 2 2 0
+door L 0 4 2 7 13
+door L 2 1 1 4 0
+door L 0 6 2 5 0
+door U 1 2 1 9 0
+door D 0 7 2 0 0
+door D 3 7 2 6 0
+end
+level 378 time 95 par 20 proven 0 limit 24 score 757
+ib.c.g
+ibbccg
+ib.c.g
+#.kkd#
+#jjdd#
+..je..
+.aee.h
+aaaffh
+..ffhh
+colors 42469983709
+door U 2 0 2 2 9
+door U 0 0 1 7 8
+door D 0 8 2 0 0
+door R 5 5 2 6 0
+door L 0 0 3 4 0
+door U 4 0 1 8 0
+door L 1 3 2 9 0
+door D 2 8 2 3 0
+end
+level 379 time 105 par 23 proven 0 limit 28 score 808
+hhhmmg
+f...mg
+ffii.g
+fjjcc.
+#.acc#
+#.aa.#
+ekk.bb
+eed.bb
+l.ddbb
+colors 4789360692617
+door D 1 8 2 9 0
+door U 1 0 2 3 0
+door L 0 0 2 4 0
+door R 5 0 2 8 0
+door U 3 0 3 6 0
+door R 5 2 1 2 0
+door L 0 6 3 7 0
+door D 0 8 1 0 0
+door D 3 8 1 1 0
+end
+level 380 time 100 par 20 proven 0 limit 24 score 809
+aak#..c
+aak#f.c
+...#ffc
+ggg.f..
+d.iii..
+dd.ieee
+jdhhebb
+j.hh.bb
+jjhh.bb
+colors 47510372486
+door L 0 4 2 0 0
+door R 6 4 3 8 7
+door R 6 1 3 2 5
+door D 1 8 1 5 5
+door U 4 0 2 3 0
+door D 3 8 2 1 0
+door U 0 0 3 7 0
+door R 6 7 2 6 0
+door L 0 6 2 4 0
+end
+level 381 time 80 par 23 proven 0 limit 28 score 625
+ccgmm..
+cggim.p
+nniiaqp
+lll.aah
+eeebakh
+.e.bbjh
+.d.b.j.
+.ddf.jj
+..df.o.
+colors 53492831619341436
+door D 2 8 2 5 0
+door R 6 6 3 9 0
+door U 4 0 3 3 0
+door D 4 8 2 1 0
+door L 0 7 2 6 0
+door R 6 0 2 2 0
+door L 0 2 2 4 0
+door U 3 0 1 8 0
+end
+level 382 time 100 par 19 proven 0 limit 23 score 799
+.dd.ii
+dd.bi.
+k..b.g
+kceaag
+cce.ag
+.fe###
+fff###
+.fh###
+jjj###
+colors 30029118546
+door L 0 0 2 0 0
+door L 0 2 3 1 0
+door L 0 7 2 2 0
+door R 2 5 2 6 0
+door R 5 2 3 9 0
+door D 4 4 2 3 9
+door D 0 8 1 8 0
+door L 0 5 1 4 0
+door U 4 0 2 5 0
+end
+level 383 time 110 par 28 proven 0 limit 34 score 786
+lkkqne.
+llkqnee
+f.jjaa.
+ffg.aih
+f.g#iih
+pcgb..h
+cc.bbrr
+...b.dd
+oommmdd
+colors 238151414333473556
+door D 3 8 2 2 15
+door R 6 1 2 7 0
+door U 3 0 2 1 0
+door R 6 5 3 4 0
+door L 0 2 1 6 16
+door D 1 8 2 5 0
+door L 0 0 2 8 8
+door U 0 0 2 3 0
+end
+level 384 time 105 par 25 proven 0 limit 30 score 772
+a.a#.i.
+aaa#iim
+.ee#gdk
+.ee.gd.
+.eeggdn
+cc.l.j.
+oc.f.jh
+oobffjh
+.bbbfhh
+colors 865731629899186
+door L 0 3 2 5 0
+door D 3 8 3 8 0
+door R 6 0 3 6 0
+door L 0 0 3 2 0
+door L 0 6 3 1 0
+door D 6 8 1 7 0
+door R 6 5 2 9 0
+door D 1 8 2 3 0
+end
+level 385 time 125 par 24 proven 0 limit 29 score 922
+hhhjf.
+hk.jf.
+.k.ffl
+aaaeel
+dddccl
+#d..c#
+#giii#
+#g..b#
+#g..b#
+colors 845974490128
+door U 1 0 2 4 0
+door U 0 0 1 2 0
+door R 5 4 1 0 0
+door D 2 8 1 1 11
+door U 4 0 2 7 5
+door R 4 5 2 9 0
+door L 0 2 2 5 0
+door R 5 1 3 8 0
+end
+level 386 time 105 par 27 proven 0 limit 32 score 766
+k.##d.
+k.##dd
+a.jjjf
+aacgff
+aqcgb.
+l.igbh
+.mipbh
+o.##ee
+on##ee
+colors 56743313312391929
+door R 5 5 3 5 8
+door R 5 3 2 9 0
+door L 0 2 2 2 0
+door R 5 1 2 4 0
+door D 0 8 2 3 0
+door L 0 6 3 1 0
+door D 2 6 1 6 10
+door U 2 2 1 7 7
+end
+level 387 time 105 par 22 proven 1 limit 26 score 761
+aaaiimm
+a..himm
+ggghh..
+geehj.c
+.edfjjc
+bddffcc
+bb.kk.l
+b..k..l
+colors 1920658303111
+door D 1 7 2 6 0
+door U 0 0 3 8 0
+door R 6 5 2 1 0
+door D 4 7 2 2 0
+door L 0 3 2 5 0
+door R 6 0 2 0 0
+door U 5 0 2 3 0
+door R 6 2 3 9 11
+end
+level 388 time 105 par 25 proven 0 limit 30 score 803
+llajjhh
+kladddc
+kaad.cc
+ko.dbnn
+.o.bbbn
+e.....p
+eggmmmf
+egg.iif
+colors 3142414034354786
+door R 6 1 2 8 0
+door D 1 7 2 7 11
+door U 3 0 3 1 0
+door L 0 2 3 2 0
+door L 0 1 1 0 0
+door D 3 7 1 6 0
+door U 0 0 2 3 0
+door R 6 5 3 4 0
+door L 0 6 2 5 0
+end
+level 389 time 105 par 23 proven 0 limit 28 score 741
+###bjj
+##bbbj
+#hgg..
+.hg.l.
+icccdf
+.ck.df
+aaaeff
+aaaee.
+colors 871037762979
+door L 0 6 2 8 7
+door R 5 4 2 0 0
+door U 3 0 3 1 10
+door R 5 0 3 7 0
+door U 1 2 1 6 0
+door L 0 4 2 9 0
+door D 4 7 2 3 0
+door D 0 7 1 2 0
+end
+level 390 time 120 par 28 proven 0 limit 34 score 869
+nooohhh
+noooha.
+l.gg.a.
+llgg.ai
+l.gg..j
+emff.jj
+effbdc.
+ekkbdc.
+.k.bdcc
+colors 157216568107094
+door R 6 3 2 4 0
+door R 6 0 3 1 0
+door L 0 6 3 7 0
+door U 1 0 3 6 0
+door R 6 7 2 0 0
+door D 4 8 1 2 13
+door D 1 8 1 8 0
+door L 0 0 3 5 0
+door D 5 8 1 9 0
+end
+level 391 time 80 par 21 proven 0 limit 25 score 621
+###b..
+##.bb.
+#.eeb.
+lfee..
+ffiiig
+aaaddg
+aaahdj
+mmmccc
+kkk.nc
+colors 56477012835177
+door D 1 8 3 4 0
+door R 5 5 1 3 0
+door U 2 1 1 1 0
+door R 5 0 2 0 10
+door R 5 2 2 5 0
+door R 5 6 1 2 0
+door R 5 4 1 8 0
+door L 0 6 2 7 0
+door L 0 3 3 6 11
+end
+level 392 time 100 par 24 proven 0 limit 29 score 740
+knmog..
+..aog.d
+jjaaidd
+.blaiee
+bbb.ie.
+##f.h##
+##ffh##
+##f.h##
+##ccc##
+colors 391795264196999
+door U 0 0 1 6 0
+door R 4 5 1 1 0
+door D 5 4 1 2 0
+door U 4 0 3 9 0
+door L 0 2 3 4 8
+door R 6 1 2 7 7
+door L 2 5 3 3 0
+door D 2 8 2 5 7
+end
+level 393 time 90 par 21 proven 0 limit 25 score 713
+jj.iic
+.j.gic
+ddgg.c
+deee..
+he##lk
+haaalk
+.ammmb
+.af.bb
+.ff...
+colors 9830167632103
+door L 0 6 2 2 0
+door R 5 6 3 3 0
+door R 5 2 2 0 0
+door U 1 0 3 1 0
+door D 2 8 3 9 0
+door L 0 0 2 8 0
+door L 0 3 2 7 0
+door U 4 0 2 6 0
+end
+level 394 time 90 par 21 proven 0 limit 25 score 655
+dnllhhh
+dd.....
+d.bjmm.
+kkbjmm.
+.bbj.ff
+aaa..ff
+a.geee#
+ccgie##
+cc.i###
+colors 49269580151593
+door R 6 0 3 9 0
+door L 0 2 2 4 11
+door L 0 5 2 2 0
+door U 4 0 2 1 0
+door L 0 1 1 0 0
+door D 4 7 1 8 0
+door D 3 8 1 3 0
+door R 6 3 3 6 0
+door U 0 0 2 5 0
+end
+level 395 time 100 par 22 proven 0 limit 26 score 750
+fffbbb.
+fg.bccd
+.gabccd
+..a#jdd
+.aa#.mm
+kl.ee..
+kl.ieh.
+kll.hh.
+colors 7789532046085
+door U 3 0 3 3 0
+door U 1 0 1 4 0
+door D 2 7 2 0 0
+door D 0 7 2 8 0
+door R 6 5 3 7 0
+door L 0 6 1 6 0
+door L 0 1 2 5 0
+door R 6 3 2 2 0
+door L 0 3 3 9 0
+end
+level 396 time 85 par 23 proven 0 limit 28 score 672
+...kpp.
+iiikk..
+b.ghhh.
+bbgooo.
+b.gllo.
+e.fffdn
+eecccdd
+e.cmmda
+jjcmmaa
+colors 8524993518996061
+door U 3 0 3 9 0
+door L 0 3 3 2 0
+door L 0 6 3 4 0
+door D 4 8 2 8 0
+door R 6 4 2 6 0
+door R 6 0 1 0 0
+door D 0 8 3 5 0
+door L 0 2 1 1 0
+door U 6 0 1 3 0
+end
+level 397 time 110 par 24 proven 0 limit 29 score 821
+cc.n..
+acnn..
+aa.mll
+affmll
+#fkk.#
+#hhdd#
+jhbbo.
+j.eeii
+jeegg.
+colors 469139590778093
+door D 2 8 2 7 0
+door U 2 0 2 4 14
+door R 4 4 2 9 0
+door U 4 0 2 5 0
+door R 5 7 2 3 0
+door L 0 7 1 1 0
+door L 1 4 2 0 0
+door D 4 8 2 8 0
+door L 0 0 1 6 13
+end
+level 398 time 80 par 18 proven 0 limit 22 score 686
+...aaa
+....ha
+gggjjj
+#.g.j#
+#bbee#
+.bbeei
+ccc.fi
+cdddff
+colors 3920134863
+door R 5 6 2 4 7
+door D 0 7 3 2 4
+door U 0 0 3 3 0
+door U 4 0 2 9 0
+door R 4 4 1 8 0
+door D 3 7 2 1 7
+door R 5 1 1 0 0
+door L 0 0 2 6 0
+end
+level 399 time 100 par 19 proven 0 limit 23 score 763
+##..##
+##d.##
+hdddb.
+haaab.
+ha..b.
+.aci.e
+ggccee
+##ff##
+##ff##
+colors 943027548
+door L 0 2 2 0 0
+door R 5 4 3 9 0
+door L 2 0 2 7 0
+door D 2 8 2 2 0
+door L 0 4 3 4 0
+door R 3 7 2 3 0
+door R 3 0 1 8 0
+door L 2 7 1 5 0
+end
+level 400 time 105 par 21 proven 0 limit 25 score 835
+#hddd.
+#hd...
+hhdjjj
+iif...
+ikfbbb
+c.ggee
+cagge#
+.aa..#
+colors 72418029876
+door L 1 0 1 6 5
+door U 1 0 3 1 0
+door L 0 2 2 7 0
+door R 5 1 2 8 0
+door D 1 7 1 4 7
+door L 0 6 2 2 0
+door D 0 7 1 0 0
+door U 4 0 2 9 7
+end
+level 401 time 75 par 19 proven 0 limit 23 score 625
+.bbbjj
+.cbdjj
+.c.daa
+.cdd.a
+heegll
+heegff
+h.ggff
+iikk..
+colors 035287565815
+door L 0 1 2 0 0
+door D 1 7 1 6 11
+door R 5 5 3 5 0
+door L 0 5 2 7 0
+door R 5 0 2 3 9
+door U 1 0 2 1 5
+door U 4 0 2 8 0
+door D 4 7 2 2 0
+end
+level 402 time 100 par 22 proven 0 limit 26 score 765
+gfff..
+.fdd.i
+..hhhi
+.ll.he
+llkaae
+.kkab.
+cc##bb
+cn##bj
+.m##jj
+colors 01955683298253
+door L 0 7 2 5 0
+door L 0 2 2 6 0
+door L 0 4 2 3 0
+door U 0 0 3 2 0
+door D 2 5 2 0 11
+door U 4 0 2 1 11
+door R 5 6 2 9 0
+door R 5 4 2 8 0
+end
+level 403 time 100 par 25 proven 0 limit 30 score 713
+kklg.n
+..jgc.
+bbjjc.
+fbjcc.
+ffaahh
+ieeao.
+i.eoom
+i.p.dd
+..p.dd
+colors 3759646155854568
+door R 5 5 2 6 0
+door L 0 1 2 9 0
+door R 5 1 2 3 11
+door U 0 0 2 5 0
+door U 3 0 2 4 0
+door R 5 8 1 1 0
+door R 5 3 2 8 0
+door D 3 8 2 7 7
+end
+level 404 time 105 par 22 proven 0 limit 26 score 766
+#fffj#
+#..fj#
+#ccc.#
+#k.cg#
+...egg
+bbbed.
+hbiedd
+h.iadl
+h.aaa.
+colors 859471166332
+door L 1 2 1 2 0
+door U 2 0 3 1 0
+door L 0 5 3 7 0
+door R 5 6 3 4 0
+door D 3 8 3 5 0
+door R 4 2 2 3 0
+door R 5 4 2 9 0
+door L 1 0 2 8 11
+door U 0 4 1 6 0
+end
+level 405 time 110 par 22 proven 0 limit 26 score 863
+#aaa.g#
+#aaagg#
+#je.c.#
+#ke.cc#
+.khhc..
+f.hbbbi
+ffdddbi
+.f.d..i
+colors 29574591683
+door L 1 0 2 1 0
+door R 5 0 3 5 0
+door U 2 0 1 8 0
+door R 6 6 2 7 0
+door D 2 7 3 2 0
+door L 0 5 2 3 6
+door U 6 4 1 6 0
+door L 1 2 2 9 0
+door D 5 7 1 4 0
+end
+level 406 time 95 par 19 proven 0 limit 23 score 770
+.eee##
+ggge##
+iiib##
+i..bbd
+h.kkkd
+h.ccff
+##...f
+##aajj
+##.a.j
+colors 30153486374
+door R 5 6 1 1 0
+door L 0 4 2 3 0
+door L 0 1 2 7 6
+door R 3 1 2 5 0
+door U 1 0 2 0 7
+door D 3 8 1 6 7
+door L 2 6 2 4 0
+door R 5 5 1 8 0
+end
+level 407 time 90 par 20 proven 0 limit 24 score 713
+#hd.d#
+#hddd#
+#hbbb#
+#eeeb#
+.eee..
+.aaakk
+cai.kk
+ciijjf
+cc.jgf
+colors 26287159367
+door U 2 0 2 3 0
+door R 5 7 2 7 0
+door D 3 8 3 6 0
+door L 0 6 2 8 0
+door R 5 4 3 2 0
+door R 4 0 2 1 0
+door R 4 3 1 5 0
+door L 1 1 3 9 0
+end
+level 408 time 110 par 21 proven 0 limit 25 score 824
+ggghhh
+giccbb
+g#.#bb
+a.jjj.
+aa....
+add.ee
+fdd.ee
+fdd.ee
+colors 6585312937
+door R 5 0 3 6 0
+door D 3 7 1 1 9
+door R 5 3 3 5 0
+door L 0 1 3 2 0
+door D 0 7 2 3 0
+door R 5 6 1 7 7
+door U 4 0 2 8 4
+door U 0 0 3 9 0
+end
+level 409 time 90 par 18 proven 0 limit 22 score 717
+.a##..
+aa##..
+jjjddd
+jjjdgg
+hhk.i.
+h.kkf.
+cc.fff
+cb##fe
+bb##ee
+colors 42063784115
+door L 0 5 2 2 0
+door R 5 0 2 4 0
+door R 5 2 3 7 0
+door L 0 0 2 0 5
+door L 0 7 1 8 0
+door R 5 7 2 5 0
+door U 4 0 2 3 0
+door R 5 5 2 6 0
+door L 0 2 2 1 0
+end
+level 410 time 110 par 24 proven 0 limit 29 score 839
+##..g##
+daaagg.
+ddbbeee
+dii.eee
+.i.kccm
+.hhk.cm
+..lkjjm
+##.ff##
+colors 4552102760802
+door L 0 5 2 1 0
+door U 0 1 2 6 0
+door U 5 1 2 2 0
+door R 6 2 3 8 0
+door L 0 3 1 0 0
+door R 6 5 1 4 0
+door L 0 2 1 7 8
+door U 2 0 2 5 0
+end
+level 411 time 75 par 19 proven 0 limit 23 score 636
+f.##h.
+fk##h.
+fkk.hd
+iigg.d
+lijg.d
+lejj..
+leebc.
+ae##cc
+aa##.c
+colors 865259732550
+door L 0 6 3 9 0
+door R 5 6 2 8 6
+door U 3 2 1 3 9
+door D 4 8 1 6 0
+door L 0 2 3 0 8
+door U 0 0 2 5 0
+door R 5 0 2 7 0
+door R 5 2 3 2 0
+end
+level 412 time 90 par 21 proven 0 limit 25 score 709
+dddjjj.
+dbh..ii
+bbeffii
+mmefaaa
+#ee..l#
+#.gg..#
+#kg.cc#
+#k.cc.#
+colors 2074245897069
+door R 6 0 2 7 0
+door L 1 4 1 6 8
+door U 5 0 2 0 0
+door L 0 1 3 2 0
+door R 5 5 2 4 0
+door L 1 5 2 9 0
+door D 3 7 2 5 0
+door L 1 7 1 8 0
+end
+level 413 time 100 par 20 proven 0 limit 24 score 787
+jjccc##
+jjchhh.
+ikk.haa
+ikbb.a.
+ffbbddd
+.fbb.d.
+.eeggg.
+##.ggg.
+colors 73481726079
+door D 4 7 2 1 0
+door L 0 4 2 6 0
+door D 2 7 1 0 0
+door D 0 6 2 3 0
+door U 1 0 3 8 0
+door L 0 2 2 7 0
+door R 6 2 2 2 0
+door R 6 4 2 4 0
+door R 6 6 2 9 0
+end
+level 414 time 110 par 25 proven 0 limit 30 score 784
+cc.#.g.
+cc.#.gg
+cc.#.f.
+n.dddff
+.id.bfo
+iii.blo
+hi.bbmo
+heekaaa
+jee.aaa
+colors 820443732115497
+door R 6 4 2 4 0
+door D 5 8 1 5 0
+door L 0 4 3 2 0
+door L 0 2 2 8 10
+door R 6 6 1 9 13
+door U 1 0 2 0 10
+door L 0 7 1 1 0
+door D 3 8 2 3 0
+door U 4 0 2 7 0
+end
+level 415 time 115 par 24 proven 0 limit 29 score 869
+iii.aa
+bhhh.g
+bbhcc.
+llkkce
+.l.kfe
+###.fe
+###jjj
+###ddd
+###.d.
+colors 743931369725
+door D 4 8 2 2 9
+door R 5 0 2 4 0
+door R 5 7 2 6 5
+door L 0 2 3 3 0
+door R 5 3 2 5 0
+door R 5 5 1 7 0
+door U 5 0 1 1 0
+door U 2 0 3 9 0
+end
+level 416 time 95 par 21 proven 0 limit 25 score 695
+iggg.c.
+iigkcc.
+hmdaaa.
+h.daaa.
+h.ddbb.
+###.bb.
+###lee.
+###jjff
+###jff.
+colors 5029362832251
+door R 6 6 3 9 0
+door D 0 4 3 6 0
+door L 3 7 1 1 9
+door U 4 0 2 0 0
+door L 0 1 3 8 0
+door U 1 0 2 3 0
+door R 6 1 2 5 0
+door L 3 5 2 2 0
+end
+level 417 time 100 par 21 proven 1 limit 25 score 740
+.jjjggg
+fjjj..g
+f.i..ek
+fai#.ek
+laa#eeh
+la.bb.h
+c.cbbdh
+ccc.dd.
+colors 018895272267
+door R 6 5 2 1 0
+door L 0 0 2 2 0
+door R 6 1 2 6 0
+door D 2 7 2 0 0
+door U 5 0 1 7 0
+door L 0 2 2 8 0
+door U 2 0 1 5 0
+door U 0 0 2 9 0
+end
+level 418 time 95 par 24 proven 0 limit 29 score 694
+bbboaaa
+bbboffh
+.p...ii
+#pc.ii#
+#.cdg.#
+eccdggk
+enm.jjk
+.nljjkk
+colors 5980062794907737
+door U 2 0 1 7 0
+door L 1 4 1 5 10
+door L 0 0 2 3 0
+door R 6 0 3 8 13
+door D 2 7 3 4 0
+door D 1 7 1 0 0
+door R 5 3 1 6 0
+door L 0 6 2 2 0
+door R 6 5 3 9 0
+end
+level 419 time 95 par 23 proven 0 limit 28 score 748
+g.##mk
+gg##f.
+.g##ff
+.i.afn
+.i.aa.
+oheea.
+bbbddd
+ccbd.j
+cc.dlj
+colors 313592980870012
+door D 0 8 3 5 0
+door L 0 1 2 0 0
+door U 2 3 2 9 0
+door L 0 5 2 1 0
+door U 4 0 2 3 0
+door R 5 4 3 2 0
+door L 0 7 1 7 0
+door R 5 1 2 8 0
+end
+level 420 time 100 par 21 proven 0 limit 25 score 809
+gg##.j
+bg##jj
+b.##..
+cce.ff
+c.eeff
+ih.ea.
+idddaa
+idklll
+..klll
+colors 674701493523
+door L 0 5 2 5 0
+door R 5 7 2 7 0
+door R 5 1 1 9 0
+door D 0 8 1 2 8
+door U 2 3 2 6 0
+door U 0 0 2 0 0
+door L 0 1 2 1 0
+door D 3 8 3 3 0
+door U 4 0 2 4 0
+end
+level 421 time 85 par 22 proven 0 limit 26 score 641
+f.f.ggg
+fff.bbb
+.cca.b.
+ncaaa.l
+hhhddml
+eeeddm.
+e.iijjk
+e.ijj.k
+colors 12746957276187
+door R 6 2 2 2 0
+door D 3 7 1 8 13
+door R 6 4 2 9 0
+door L 0 1 2 1 0
+door L 0 0 1 5 0
+door D 0 7 3 6 0
+door U 5 0 2 4 0
+door R 6 6 2 7 0
+end
+level 422 time 110 par 24 proven 0 limit 29 score 830
+#.dbbi
+#ddbbi
+g.aka.
+ggaaa.
+gf.eee
+cf.ejm
+cch.j#
+lll.j#
+colors 3284201372863
+door U 2 0 1 7 9
+door R 5 3 2 8 0
+door D 1 7 3 2 0
+door R 5 1 2 3 0
+door L 0 4 3 1 0
+door L 1 1 1 6 0
+door D 4 7 1 0 0
+door R 4 6 2 4 6
+end
+level 423 time 110 par 25 proven 0 limit 30 score 831
+nj..iii
+njjgggi
+bbb.gl.
+fff..lm
+.ah.llm
+aaae..m
+.ooee.c
+kkkde.c
+k.dd.cc
+colors 320981571850854
+door D 4 8 2 9 0
+door L 0 6 2 5 0
+door L 0 0 3 0 0
+door D 1 8 3 3 13
+door R 6 0 3 8 0
+door U 3 0 2 4 0
+door U 0 0 3 1 0
+door R 6 6 1 2 11
+door D 0 8 1 7 0
+end
+level 424 time 105 par 20 proven 0 limit 24 score 832
+ddd.##
+hcd.##
+hc..j.
+hcc.jf
+eebaff
+eebaa.
+##bagg
+##.iii
+colors 5436572091
+door D 3 7 3 6 0
+door U 2 0 2 3 9
+door R 5 2 3 0 0
+door L 0 3 3 4 0
+door L 0 0 3 5 0
+door L 2 6 1 9 0
+door U 4 2 2 7 0
+door R 5 7 1 2 0
+door D 0 5 1 1 0
+end
+level 425 time 120 par 28 proven 0 limit 34 score 869
+hhhnnn.
+hhh.gn.
+..iggkk
+cocll.k
+cccf.bb
+..ff.bb
+ad.jpmm
+addjpee
+aajjpee
+colors 0865197832617655
+door U 2 0 2 5 0
+door L 0 3 3 2 13
+door D 4 8 3 6 0
+door R 6 4 2 7 0
+door R 6 0 2 8 0
+door L 0 7 1 3 0
+door R 6 6 3 0 0
+door U 0 0 2 9 0
+door R 6 2 2 1 0
+end
+level 426 time 100 par 27 proven 0 limit 32 score 716
+.kll###
+kklpa##
+.gnaaa#
+fgndjji
+q.ddjmi
+qqchmmm
+..ch..r
+occbeer
+o..bber
+colors 995356787400090041
+door L 0 4 2 9 0
+door R 6 4 3 5 0
+door L 0 1 2 0 0
+door D 3 8 1 6 0
+door U 4 1 1 1 0
+door D 1 8 2 3 0
+door L 0 7 2 4 0
+door D 6 8 1 7 0
+door U 5 2 1 8 0
+end
+level 427 time 100 par 20 proven 0 limit 24 score 782
+#b...#
+#bjjj#
+gg.cff
+..ccff
+ehhha.
+ekd.a.
+#kdaa#
+#.ddi#
+colors 49051239862
+door R 5 4 1 6 0
+door L 0 3 1 8 0
+door R 4 0 2 9 0
+door R 4 6 2 0 0
+door R 5 5 1 3 0
+door D 5 5 1 1 0
+door U 3 0 2 5 0
+door L 1 6 2 2 0
+door D 3 7 2 4 0
+end
+level 428 time 105 par 24 proven 0 limit 29 score 807
+.jjjll.
+beeeldd
+behhhdd
+b.fff..
+..fffi.
+#ma.aic
+##aaaic
+###.ggk
+colors 0591230486183
+door L 0 2 1 4 6
+door R 6 4 2 3 0
+door U 1 0 2 8 0
+door R 6 2 2 1 0
+door R 6 7 1 6 0
+door U 4 0 3 0 0
+door D 4 7 1 5 9
+door U 0 0 1 9 9
+door L 0 0 2 2 0
+end
+level 429 time 110 par 25 proven 0 limit 30 score 802
+aeeell
+aggg.n
+kkffmn
+k.bf..
+ccbid.
+ocbddd
+.j##.h
+.j##..
+colors 634008722727211
+door L 0 2 2 0 0
+door U 2 0 3 7 0
+door R 5 6 2 6 7
+door L 0 4 3 3 12
+door R 5 1 2 2 0
+door D 4 7 1 1 0
+door R 5 3 2 8 0
+door U 0 0 2 4 8
+end
+level 430 time 115 par 23 proven 0 limit 28 score 868
+...bgj
+e.hbgj
+effggj
+ff.ill
+.k.i..
+#cci.#
+#ccdd#
+#ccad#
+#.aaa#
+colors 699531404557
+door L 0 1 3 4 0
+door U 2 0 2 5 0
+door R 4 5 2 1 9
+door R 5 2 2 6 0
+door R 4 8 1 7 0
+door R 5 0 1 0 0
+door D 0 4 1 3 6
+door U 4 0 2 9 0
+end
+level 431 time 85 par 21 proven 0 limit 25 score 650
+bbbllf
+mb...f
+mkkk.f
+i.keee
+ig.ejd
+cghejd
+cg##aa
+c.##a.
+colors 0801616592030
+door R 5 6 2 2 10
+door R 5 3 2 8 11
+door U 1 0 3 6 0
+door L 0 2 3 0 0
+door R 5 0 1 3 10
+door R 5 5 1 5 0
+door D 4 7 1 9 0
+door D 3 5 1 1 0
+end
+level 432 time 90 par 20 proven 0 limit 24 score 687
+..##.g
+dd##f.
+ddafff
+ddaafb
+.c.ajb
+.c.hbb
+icchee
+.k##e.
+kk##..
+colors 48107565613
+door R 5 1 3 5 0
+door R 5 6 3 1 0
+door D 1 8 1 6 0
+door R 5 4 2 7 0
+door U 0 0 2 4 0
+door D 2 6 2 8 0
+door L 0 4 2 3 0
+door D 4 8 2 0 0
+end
+level 433 time 100 par 26 proven 0 limit 31 score 722
+..hhqdi
+kkaaadi
+kkajdd.
+kkajo..
+nngjff.
+ngggff.
+.mg.ffc
+.bb.ecc
+lpb.ee.
+colors 83765904007535115
+door U 4 0 2 7 0
+door L 0 6 3 8 8
+door U 0 0 2 3 0
+door R 6 4 3 9 0
+door L 0 2 1 4 0
+door D 4 8 2 6 0
+door D 0 8 3 0 0
+door L 0 3 2 5 0
+door R 6 1 1 1 0
+end
+level 434 time 105 par 23 proven 0 limit 28 score 801
+###hhh
+##fffe
+#.aaae
+....ae
+.g.gdd
+.ggg.d
+cccibj
+.kcibj
+kk.ibl
+colors 162974837514
+door R 5 7 2 1 0
+door D 1 8 3 4 0
+door L 0 5 3 6 11
+door U 3 0 3 2 0
+door R 5 2 2 8 0
+door R 5 5 2 9 0
+door D 5 8 1 5 9
+door L 2 1 1 3 0
+door D 4 8 1 7 0
+end
+level 435 time 100 par 21 proven 0 limit 25 score 808
+..iiidd
+h.fflld
+h.ffbbb
+hhff...
+ccg#ee.
+ccgee..
+ccgaajj
+..aa.jj
+.kkk.jj
+colors 406277872523
+door L 0 5 1 0 10
+door U 5 0 1 8 0
+door L 0 1 1 3 0
+door U 0 0 3 4 8
+door R 6 1 2 2 0
+door R 6 6 3 6 0
+door D 4 8 3 7 0
+door D 2 8 2 5 5
+end
+level 436 time 95 par 20 proven 0 limit 24 score 752
+.lllee
+..leea
+jjd..a
+..ddaa
+kkcdgg
+kfcc..
+ff##b.
+hh##bi
+..##bi
+colors 518222037396
+door U 1 0 1 1 0
+door R 5 1 1 0 0
+door D 2 5 2 5 0
+door U 3 0 3 6 0
+door R 5 3 2 8 0
+door U 2 0 1 7 0
+door D 0 8 2 9 0
+door L 0 8 1 3 0
+door L 0 0 3 2 0
+end
+level 437 time 105 par 20 proven 1 limit 24 score 809
+##ee##
+##e.##
+##ff##
+##ff##
+dd..b.
+icc.bh
+cc..ba
+ggg.aa
+colors 167328454
+door L 0 4 2 1 4
+door R 3 1 2 8 0
+door D 3 7 3 4 0
+door U 4 4 2 3 0
+door R 5 5 2 7 0
+door R 5 4 1 5 0
+door L 2 0 3 6 6
+door L 0 6 2 2 0
+end
+level 438 time 105 par 22 proven 0 limit 26 score 808
+kk.###
+e.l.##
+ehhh.#
+eb.iii
+bbbigg
+.bfffg
+cdd.f.
+cdaajj
+c.aajj
+colors 111657894094
+door L 0 1 2 0 0
+door L 0 5 2 8 10
+door L 0 3 2 6 0
+door D 2 8 3 7 8
+door U 4 2 1 5 0
+door R 5 5 3 1 0
+door R 5 3 2 4 0
+door R 4 2 1 9 0
+end
+level 439 time 115 par 25 proven 0 limit 30 score 819
+.kccnnh
+.kc.iii
+eeebbbi
+jdebbb.
+jdd.#aa
+g.dlaa.
+gmllfff
+gmm...f
+colors 92071439453049
+door L 0 5 2 0 0
+door R 6 3 3 7 0
+door L 0 3 2 1 0
+door D 6 7 1 5 0
+door R 6 1 2 2 0
+door L 0 0 3 3 0
+door D 1 7 3 9 0
+door U 4 0 3 4 0
+end
+level 440 time 120 par 24 proven 0 limit 29 score 899
+###.hhh
+##e.bb.
+#ee.bb.
+.ddcccj
+ddiggcj
+klil...
+klllaam
+.fffamm
+colors 2372642592061
+door D 3 7 3 2 0
+door U 3 0 3 7 0
+door R 6 5 2 3 0
+door U 2 1 1 0 0
+door L 0 6 2 6 0
+door R 6 0 1 4 0
+door L 0 3 2 1 0
+door R 6 3 2 9 0
+door R 6 7 1 5 0
+end
+level 441 time 90 par 19 proven 1 limit 23 score 637
+...bbb
+.kkfb.
+lekf..
+leefhh
+iieg..
+jjgggd
+jj..dd
+aaaccc
+colors 728049626952
+door U 3 0 3 8 0
+door R 5 5 1 7 0
+door R 5 3 2 6 0
+door U 0 0 3 2 0
+door D 2 7 2 4 11
+door L 0 0 2 0 0
+door R 5 1 2 5 0
+door L 0 2 3 9 0
+end
+level 442 time 105 par 21 proven 0 limit 25 score 801
+f.dd.b
+ffdccb
+.fecbb
+ihe.gg
+..eeg.
+##jj##
+##aa##
+##aa##
+##aa##
+colors 4871257037
+door L 0 1 3 5 0
+door U 3 0 2 8 9
+door L 2 6 3 2 6
+door R 5 1 1 0 0
+door R 3 5 2 1 7
+door D 0 4 2 7 0
+door R 5 4 1 3 0
+door D 4 4 2 4 0
+end
+level 443 time 100 par 24 proven 0 limit 29 score 767
+mffggh#
+m.f.gh#
+idddl.l
+idddlll
+bbbjja.
+b.eejac
+#eekkan
+#....nn
+colors 19203876202129
+door R 6 6 2 7 0
+door L 1 6 2 3 0
+door D 5 7 2 2 0
+door D 4 7 1 6 0
+door L 0 0 3 1 0
+door R 6 2 2 9 0
+door L 0 4 2 0 0
+door U 4 0 2 8 0
+end
+level 444 time 115 par 24 proven 0 limit 29 score 836
+#..g.ff
+...g.ff
+akcddff
+akcddmm
+aacc..m
+ieeelll
+ie.hl..
+njjhhb.
+n.j.bb#
+colors 08255735335346
+door R 6 1 2 4 0
+door L 0 5 2 6 0
+door U 1 0 2 7 0
+door U 5 0 2 0 12
+door U 3 0 2 8 7
+door R 6 3 2 5 0
+door L 0 7 2 3 0
+door L 0 1 3 2 0
+end
+level 445 time 130 par 25 proven 0 limit 30 score 957
+ff##g.
+ef##gg
+ee##..
+.e.ccc
+lllcii
+d..iih
+dd.m.h
+kbbaaj
+..baaj
+colors 3699085102066
+door D 2 8 2 8 0
+door L 0 2 2 6 0
+door L 0 7 2 1 0
+door R 5 3 2 9 0
+door D 0 8 2 5 0
+door L 0 4 2 3 6
+door U 0 0 1 2 0
+door R 5 6 3 0 0
+end
+level 446 time 85 par 20 proven 0 limit 24 score 677
+.eeec.
+de.ccc
+d...jh
+daajjh
+la..hh
+bb.fff
+bb#fff
+giik..
+gikkk.
+colors 648537937829
+door R 5 2 2 8 0
+door U 3 0 2 6 0
+door D 3 8 1 5 0
+door D 0 8 3 7 0
+door L 0 3 2 9 0
+door L 0 1 2 2 0
+door R 5 6 3 3 0
+door L 0 6 2 4 0
+end
+level 447 time 105 par 20 proven 0 limit 24 score 803
+..aggg
+.aaafd
+.ha.fd
+ih.efd
+#hee.#
+#bbcc#
+#.bcc#
+#..cc#
+colors 310586874
+door L 1 4 3 3 8
+door L 0 1 3 5 0
+door R 5 0 2 1 6
+door U 1 0 1 7 0
+door D 5 3 1 4 0
+door D 1 7 2 0 0
+door U 4 0 1 6 0
+door R 4 4 2 8 0
+end
+level 448 time 90 par 22 proven 0 limit 26 score 682
+llccc.
+lfcaaa
+ifcddd
+ifbddd
+.bbg..
+ee.ggh
+oe.mmh
+on..jh
+on.kk.
+colors 863192725921995
+door R 5 2 3 3 0
+door L 0 1 2 1 0
+door U 3 0 3 8 0
+door D 2 8 2 7 0
+door L 0 3 2 6 0
+door U 1 0 1 5 0
+door R 5 5 2 9 0
+door D 0 8 2 2 0
+end
+level 449 time 115 par 28 proven 0 limit 34 score 809
+....mmm
+pp.bbbh
+pn.b..h
+nnnbaah
+#cccag#
+#iiclg#
+kkffdge
+kff.dde
+.jjjd.o
+colors 6315627044448424
+door L 0 0 2 4 0
+door R 6 7 1 8 0
+door D 0 8 3 2 0
+door U 2 0 2 5 0
+door L 0 7 2 6 0
+door L 1 4 2 1 14
+door D 4 8 3 3 0
+door U 1 0 1 0 0
+door R 6 1 3 7 0
+end
+level 450 time 115 par 26 proven 0 limit 31 score 838
+#dddnol
+#hhd..l
+fff.am.
+fff.am.
+pgggac.
+pk.kecc
+.kkkejc
+bbieej#
+bbi..j#
+colors 9837638179275136
+door R 6 5 2 2 0
+door D 1 8 1 9 0
+door R 6 2 2 8 0
+door U 2 0 3 3 0
+door D 4 8 2 6 0
+door L 0 5 2 7 0
+door D 3 8 1 5 14
+door R 6 0 1 1 0
+end
+level 451 time 90 par 26 proven 0 limit 31 score 657
+nggrr.k
+ffq.bbk
+.fqmbi.
+aaa#.ip
+oa.#jdp
+.eehjdd
+leehjd.
+.eehccc
+colors 492364174144134863
+door D 2 7 1 7 0
+door R 6 3 2 4 0
+door U 1 0 2 6 0
+door L 0 2 3 3 0
+door R 6 0 2 8 15
+door U 3 0 2 1 0
+door D 4 7 2 9 8
+door L 0 0 1 2 9
+end
+level 452 time 110 par 24 proven 0 limit 29 score 815
+#.aabbb
+..ha...
+mmhdlll
+oodd...
+jjjeggg
+...e.gn
+cccee.n
+cffiikn
+cff.kk#
+colors 406051979299208
+door R 6 0 2 4 14
+door U 2 0 2 8 12
+door R 6 4 3 0 0
+door L 0 4 3 6 10
+door L 0 2 2 9 0
+door U 5 0 2 5 0
+door R 6 2 1 2 0
+door L 0 7 2 7 0
+door D 0 8 2 1 0
+end
+level 453 time 105 par 25 proven 0 limit 30 score 779
+ondddee
+k.dffee
+.id.fee
+ii.bbh.
+.aa.bh.
+jagm...
+jpmmcc.
+pppllc.
+colors 9150384636063636
+door U 3 0 2 9 10
+door U 1 0 2 8 0
+door D 4 7 2 3 0
+door R 6 1 3 0 0
+door D 0 7 2 1 10
+door R 6 6 2 5 12
+door L 0 2 2 6 0
+door U 6 0 1 4 0
+end
+level 454 time 105 par 20 proven 0 limit 24 score 787
+h.ecc.
+hheec.
+h.ebbb
+...bj.
+#faaa#
+#faaa#
+#.ddd#
+#.idg#
+colors 9860715452
+door R 4 4 2 8 0
+door R 4 6 2 0 0
+door U 2 0 3 9 0
+door D 0 3 1 1 0
+door L 0 0 3 7 0
+door U 0 0 2 6 0
+door R 5 3 1 5 0
+door D 2 7 2 4 0
+door L 1 6 1 2 0
+end
+level 455 time 100 par 24 proven 0 limit 29 score 770
+cc.g..
+ocgggk
+ppbbb.
+il.dnn
+iiddaa
+mm..aa
+.jjfff
+eej..f
+e..hh.
+colors 2308525072600945
+door U 0 0 1 6 13
+door D 2 8 2 8 12
+door L 0 2 2 0 0
+door R 5 2 1 4 0
+door L 0 5 2 2 0
+door L 0 7 1 3 0
+door R 5 4 2 5 0
+door U 2 0 2 7 0
+door R 5 0 1 9 12
+end
+level 456 time 110 par 24 proven 0 limit 29 score 825
+#kkkmmm
+nnnk..m
+ffgg.bb
+ffgghb.
+ia..hcc
+iaa.cc.
+ilajjj.
+.leed..
+..eedd#
+colors 45105963779261
+door L 0 4 2 0 0
+door D 4 8 1 2 0
+door R 6 1 2 5 0
+door U 3 0 3 9 0
+door R 6 6 2 1 0
+door U 1 0 2 4 0
+door D 1 8 3 7 0
+door D 0 8 1 3 0
+door L 0 1 2 6 0
+end
+level 457 time 85 par 18 proven 0 limit 22 score 668
+.jjf..
+..jffd
+.bb.fd
+eb##dd
+ee##.a
+.ccc.a
+hhc.aa
+iiiggg
+colors 1798014426
+door R 5 4 2 6 5
+door U 3 0 2 8 8
+door R 5 0 2 7 0
+door U 0 0 2 1 0
+door L 0 6 1 2 0
+door D 2 7 3 9 0
+door D 0 7 2 0 0
+door L 0 7 1 4 0
+end
+level 458 time 105 par 22 proven 0 limit 26 score 783
+#.ggg.#
+kkkaddd
+k..adf.
+e.aa.ff
+eccciil
+eccciil
+.hhh.bl
+..jjjbb
+#.jjj.#
+colors 418925364495
+door R 6 5 3 4 0
+door R 6 1 3 2 11
+door L 0 6 2 1 5
+door L 0 2 2 9 0
+door U 3 0 3 8 7
+door D 4 8 2 5 0
+door R 5 8 1 6 0
+door L 1 0 1 3 0
+end
+level 459 time 115 par 28 proven 0 limit 34 score 803
+#.eee.#
+c.c.kkk
+cccddbk
+fjjd.bb
+ffja.a.
+.miaaap
+hhhggg.
+#hn.lo#
+colors 5267606038796211
+door D 1 7 3 6 0
+door L 0 1 2 0 0
+door R 6 2 2 7 0
+door U 1 0 3 5 9
+door R 5 7 1 9 0
+door D 4 7 2 2 0
+door R 6 5 1 3 0
+door L 0 3 2 8 0
+door R 6 4 1 1 0
+end
+level 460 time 115 par 21 proven 0 limit 25 score 898
+#..hh#
+#.aaa#
+.i.jjj
+.b.d.e
+kbfdde
+bbffee
+#ccgg#
+#cc..#
+colors 07419652121
+door D 3 7 2 9 0
+door R 5 2 2 1 0
+door L 1 6 1 5 0
+door L 0 3 2 4 0
+door U 2 0 2 6 0
+door R 4 7 1 0 7
+door L 0 5 1 2 0
+door D 1 7 2 7 9
+end
+level 461 time 80 par 19 proven 0 limit 23 score 665
+kkhh##
+..haaa
+bgba..
+bbb.dj
+i.eddj
+iiee.j
+.ifec.
+llffc.
+##fcc.
+colors 052126030742
+door U 4 1 1 7 0
+door R 5 6 2 1 0
+door U 2 0 2 4 0
+door R 5 2 3 0 0
+door L 0 5 3 2 0
+door U 0 0 2 6 0
+door L 0 2 2 3 0
+door L 0 0 2 5 0
+end
+level 462 time 100 par 23 proven 0 limit 28 score 756
+hhc.ckm
+h.ccckm
+aaa...j
+.agg.jj
+..g.dll
+eeenddf
+bebndff
+bbbiii.
+colors 49637251811136
+door L 0 6 1 8 0
+door U 1 0 3 7 0
+door D 4 7 2 2 0
+door R 6 6 2 9 0
+door D 1 7 3 6 0
+door R 6 1 2 1 0
+door R 6 4 2 5 0
+door U 4 0 3 4 8
+door L 0 3 3 3 0
+end
+level 463 time 100 par 22 proven 0 limit 26 score 790
+##i..##
+.mmmaaa
+jjgggka
+eed.ckh
+neddcfh
+n.d.cfh
+...bll.
+##.b.##
+colors 58038264689904
+door R 6 3 3 3 0
+door L 0 2 3 0 0
+door U 3 0 1 4 0
+door L 0 1 1 6 0
+door U 0 1 2 9 0
+door D 5 6 2 8 0
+door L 0 5 2 5 0
+door D 2 7 1 2 0
+end
+level 464 time 110 par 28 proven 0 limit 34 score 720
+e...rnn
+e.oggkn
+eehjjj.
+mqhhbbb
+m..hbcc
+d.fffc.
+dda#iii
+.da#.ll
+.aa#pp.
+colors 915160521016453660
+door L 0 2 3 1 0
+door R 6 1 1 3 0
+door U 1 0 2 2 12
+door D 0 8 2 9 8
+door L 0 0 1 0 0
+door D 5 8 2 6 0
+door U 4 0 2 5 0
+door R 6 6 2 4 15
+end
+level 465 time 115 par 25 proven 0 limit 30 score 849
+ndhh..
+nddcii
+n.dc.i
+ke.fff
+ke##fg
+ee.a.g
+.m.aag
+jbball
+jbb.l.
+colors 29352728715656
+door L 0 6 3 2 0
+door L 0 1 3 6 0
+door D 1 8 2 5 0
+door D 3 8 1 3 0
+door L 0 0 1 8 0
+door U 2 0 3 7 0
+door R 5 3 2 9 0
+door R 5 5 2 1 0
+end
+level 466 time 85 par 18 proven 0 limit 22 score 698
+##dd.##
+##d.a##
+##lla##
+##.ee##
+.cceegg
+.cbbb.g
+i.kbhhh
+iik..ff
+jjkk..f
+colors 590807039104
+door R 6 7 1 1 0
+door D 2 8 2 0 0
+door L 0 7 1 3 0
+door L 0 4 2 8 0
+door U 0 4 2 7 0
+door R 6 4 2 5 0
+door L 2 2 2 9 0
+door R 6 6 1 4 0
+end
+level 467 time 100 par 20 proven 0 limit 24 score 798
+##.b##
+##bb##
+.cc.ii
+ggchi.
+dd.ff.
+ddaaa.
+ddaaae
+##jj##
+##.j##
+colors 1609358785
+door R 5 5 2 1 8
+door R 5 2 2 0 0
+door L 2 0 1 7 0
+door L 0 4 2 6 0
+door U 4 2 2 5 0
+door D 0 6 1 3 0
+door U 0 2 2 9 0
+door L 2 7 2 8 0
+end
+level 468 time 85 par 18 proven 0 limit 22 score 718
+###kkff
+###..ef
+###ieee
+###iieb
+dddaaab
+.gd..bb
+gggcc..
+.g.c.hh
+.jjjhh.
+colors 60918457187
+door L 3 2 2 1 0
+door R 6 0 2 7 0
+door R 6 3 2 4 0
+door U 3 0 2 9 0
+door D 0 8 3 5 0
+door R 6 6 1 6 7
+door D 4 8 3 8 0
+door L 0 6 3 0 6
+end
+level 469 time 105 par 23 proven 0 limit 28 score 755
+..mm.h.
+ddcmchh
+diccch.
+.nneee.
+aa.#e..
+aakbbbf
+aakbbbf
+..gglff
+.jgll..
+colors 93196258409495
+door D 4 8 2 2 0
+door L 0 7 2 3 0
+door R 6 4 3 9 0
+door U 1 0 3 1 0
+door R 6 1 3 8 0
+door R 6 7 2 6 0
+door D 0 8 2 5 0
+door L 0 3 2 4 0
+door U 5 0 1 0 7
+end
+level 470 time 110 par 26 proven 0 limit 31 score 801
+..fbbin
+efffbin
+eef.iin
+ec.aaa.
+kcc.ga.
+kphmgg.
+khh.ddd
+..qld..
+.olljjj
+colors 98651505599179302
+door D 3 8 2 8 0
+door R 6 2 3 5 0
+door U 4 0 2 0 0
+door D 0 8 2 1 0
+door L 0 2 1 3 0
+door U 0 0 2 6 12
+door R 6 5 1 7 15
+door R 6 7 1 2 8
+door L 0 6 3 9 0
+end
+level 471 time 85 par 21 proven 0 limit 25 score 668
+m...kk
+mciid.
+cciid.
+hbbbd.
+hge.ff
+hgee.f
+.g.lll
+aaal..
+aaajjj
+colors 0597617260041
+door D 3 8 2 9 0
+door U 2 0 1 7 0
+door R 5 5 2 0 0
+door L 0 3 2 1 0
+door L 0 5 3 2 9
+door L 0 0 2 4 0
+door R 5 1 2 6 0
+door R 5 0 1 5 7
+end
+level 472 time 80 par 20 proven 1 limit 24 score 591
+a..hhc#
+aa.hjcc
+dd..jcl
+ddff.kl
+dd.fkki
+bbgge.i
+.bggeei
+#.gg.mn
+colors 56247810343147
+door L 0 5 2 5 0
+door R 6 6 2 6 0
+door U 1 0 2 8 0
+door D 5 7 2 1 0
+door L 0 0 2 0 0
+door D 3 7 2 4 0
+door U 3 0 2 7 0
+door D 1 7 2 2 0
+door R 6 3 3 3 0
+end
+level 473 time 105 par 21 proven 0 limit 25 score 837
+##.ffj
+##iie.
+ggiae.
+gg.aee
+ggaacc
+h..bcc
+hdbb##
+dd..##
+colors 3896074266
+door U 0 2 1 2 0
+door R 5 1 1 7 7
+door R 5 4 2 8 8
+door U 4 0 2 3 0
+door D 0 7 2 0 0
+door D 4 5 2 4 0
+door L 0 6 2 9 4
+door U 2 0 2 6 0
+end
+level 474 time 105 par 23 proven 0 limit 28 score 797
+dddjjj
+d.aggl
+iiagel
+iaace.
+.f.c..
+#fkcc#
+#fhhh#
+#..bb#
+#...b#
+colors 490796752848
+door L 0 0 2 8 0
+door R 4 6 2 2 0
+door L 1 5 2 7 0
+door R 5 2 2 9 0
+door D 1 8 3 5 6
+door U 1 0 1 6 0
+door L 0 2 3 4 0
+door U 2 0 2 0 0
+end
+level 475 time 95 par 23 proven 0 limit 28 score 737
+ji##.g
+ji##.g
+ji##fg
+beefff
+bbeaaa
+boo.dd
+h...cd
+hkn.cc
+hkklm.
+colors 285954308481639
+door L 0 0 2 9 0
+door R 5 4 3 3 0
+door R 5 7 2 5 0
+door D 3 8 3 2 8
+door D 0 8 2 8 0
+door R 5 0 1 1 11
+door L 0 3 1 6 0
+door L 0 5 3 4 0
+door U 0 0 1 0 0
+end
+level 476 time 95 par 25 proven 0 limit 30 score 633
+k...ccc
+k.jjjbc
+k.jjjb.
+ppeebb.
+geedd.a
+ggoo.aa
+gmiiiqq
+.mm.hff
+l.nnnff
+colors 82573136433010100
+door L 0 4 1 0 0
+door R 6 5 2 1 0
+door D 0 8 2 8 13
+door D 2 8 2 2 14
+door L 0 1 3 3 0
+door R 6 2 2 5 8
+door D 4 8 1 6 0
+door L 0 0 1 4 0
+door U 1 0 2 7 0
+end
+level 477 time 110 par 26 proven 0 limit 31 score 787
+..jjjg
+oo.#jg
+efffgg
+ee.lll
+kaaldd
+k.aiid
+m.#hcc
+nn.h..
+bbbh..
+colors 384147094943566
+door U 3 0 3 8 0
+door R 5 3 2 3 0
+door R 5 0 3 9 0
+door L 0 6 1 6 0
+door D 4 8 2 0 12
+door R 5 8 1 7 0
+door L 0 7 2 4 0
+door D 2 8 2 1 0
+door L 0 4 1 5 0
+end
+level 478 time 110 par 23 proven 0 limit 28 score 839
+.e..hhh
+.eellh.
+.jj.fff
+.jbaacf
+#ibaac#
+#dbdcc#
+#ddd..#
+#k.ggg#
+colors 572536428919
+door L 1 5 2 6 0
+door U 3 0 2 3 0
+door D 2 7 3 5 0
+door L 0 1 2 9 0
+door U 0 0 3 2 0
+door L 0 0 1 8 0
+door R 6 1 1 4 11
+door U 6 0 1 7 6
+door R 5 6 1 1 0
+end
+level 479 time 120 par 29 proven 0 limit 35 score 847
+llojj.m
+.c.ffhm
+.ccffhm
+eeedddg
+e.qqigg
+eb.aiip
+bbaaak.
+...a.kn
+colors 93830744834057317
+door L 0 5 3 0 0
+door R 6 4 2 4 0
+door L 0 2 3 9 9
+door U 1 0 1 5 14
+door L 0 0 2 3 0
+door U 6 0 1 1 0
+door U 4 0 2 7 0
+door R 6 0 2 8 0
+end
+level 480 time 125 par 24 proven 0 limit 29 score 959
+##eee..
+.aead..
+.aaaddg
+iib..gg
+.ibb...
+jjjbkkk
+ffccllk
+fhcc.l.
+hhcc.##
+colors 961727209547
+door U 2 0 2 0 7
+door R 6 4 2 9 0
+door U 0 1 2 1 9
+door L 0 6 1 5 0
+door D 0 8 2 6 0
+door L 0 3 2 2 0
+door U 5 0 2 7 0
+door D 2 8 3 4 8
+end
+level 481 time 85 par 22 proven 0 limit 26 score 609
+#.hddd#
+#.ccd.#
+#.llii#
+#.ee.a#
+fffeaab
+fg.mmmb
+gg.jjbb
+.kk.n..
+colors 68671745704971
+door D 5 7 2 8 10
+door R 6 4 2 7 0
+door L 0 6 2 1 0
+door D 3 7 2 4 0
+door L 1 1 1 9 0
+door U 2 0 2 0 0
+door R 5 1 2 6 0
+door U 5 0 1 5 0
+end
+level 482 time 105 par 21 proven 0 limit 25 score 824
+#jjj.#
+#ff.h#
+.f.dh.
+.adddg
+.a.ccg
+aacc.g
+eeibbb
+#eiib#
+#kk..#
+colors 79343961428
+door U 2 0 2 7 7
+door L 0 2 1 2 9
+door D 5 6 1 6 0
+door R 4 7 2 3 0
+door L 0 4 1 8 0
+door L 1 0 2 9 0
+door D 2 8 3 4 0
+door U 4 0 1 1 0
+end
+level 483 time 105 par 23 proven 0 limit 28 score 773
+#clll..
+#cheee.
+ccgbaea
+k.ggaaa
+kjjg.ff
+kdj..ff
+.d.iim#
+dd.i.m#
+colors 0730160689959
+door D 1 7 2 9 0
+door L 0 2 2 1 0
+door L 0 4 3 0 0
+door U 4 0 2 3 0
+door R 6 0 2 6 0
+door D 4 7 2 8 0
+door R 6 3 1 5 0
+door U 1 0 1 7 0
+end
+level 484 time 100 par 18 proven 1 limit 22 score 807
+##gg##
+##.a##
+ccca..
+..cab.
+fiiib.
+fdddbb
+ffdhh.
+##ee##
+##ee##
+colors 501964276
+door D 4 6 2 7 0
+door L 0 2 2 6 0
+door R 5 3 2 1 0
+door R 5 5 2 9 0
+door U 2 0 2 4 8
+door R 3 7 1 2 0
+door D 2 8 2 0 5
+door U 4 2 1 5 0
+end
+level 485 time 120 par 23 proven 0 limit 28 score 928
+ggg..b
+..ffbb
+jjjcch
+ddcc.h
+ddeeeh
+.keee.
+#aaaii
+##a..i
+###...
+colors 92448703201
+door U 1 0 3 8 0
+door L 0 2 2 2 0
+door R 5 3 2 9 0
+door U 5 0 1 3 0
+door R 5 6 2 4 0
+door L 0 4 1 0 0
+door R 5 1 1 1 6
+door D 4 8 2 7 0
+end
+level 486 time 90 par 18 proven 0 limit 22 score 721
+ddd.j.
+.bbbjj
+.bhh.j
+gbhe.i
+g.ee.i
+gccc.i
+fcfaaa
+fffaaa
+colors 3957804462
+door D 2 7 3 9 5
+door U 4 0 2 4 0
+door U 1 0 3 7 0
+door L 0 1 3 2 4
+door R 5 2 3 6 0
+door R 5 5 2 0 0
+door L 0 5 2 3 0
+door D 0 7 2 8 0
+door R 5 0 2 5 0
+end
+level 487 time 110 par 26 proven 0 limit 31 score 767
+.kh....
+aahhd..
+.ahddco
+jeeeccc
+jeffgcp
+jjffggp
+llmigb.
+lnm..bb
+colors 2303489136936281
+door U 2 0 2 8 0
+door L 0 0 3 6 0
+door D 0 7 2 3 0
+door L 0 3 2 4 0
+door D 3 7 2 9 0
+door R 6 6 2 2 0
+door U 4 0 2 1 0
+door L 0 5 3 0 0
+end
+level 488 time 105 par 22 proven 0 limit 26 score 809
+edckfff
+eeckfmm
+.ecc.bb
+gg.h.bb
+g..hh.l
+###..ll
+###.jji
+###aaai
+###a...
+colors 4738649129451
+door U 0 0 1 8 0
+door R 6 3 2 1 0
+door R 6 1 2 9 0
+door D 0 4 2 5 0
+door R 6 5 2 4 0
+door L 0 2 3 3 0
+door R 6 7 2 7 8
+door D 5 8 2 6 0
+door U 2 0 1 2 0
+end
+level 489 time 100 par 21 proven 0 limit 25 score 781
+#cce.h#
+gcce.hj
+gcce.hj
+glbbbk.
+.l.bkk.
+flddda.
+ffdddaa
+#f..ia#
+colors 138872546080
+door D 5 7 1 4 0
+door U 2 0 2 1 0
+door L 0 2 3 2 0
+door D 1 7 1 6 0
+door U 1 0 1 5 0
+door R 6 1 2 3 0
+door R 6 3 3 8 0
+door U 4 0 1 0 0
+door D 3 7 1 7 0
+end
+level 490 time 125 par 22 proven 0 limit 26 score 942
+.eee.jj
+.ehhhjg
+..hfffg
+aa..ddd
+aac..d.
+kcccii#
+kkbii##
+kbbb###
+colors 40295871393
+door R 6 0 2 9 0
+door L 0 3 2 5 0
+door D 0 7 3 3 0
+door U 2 0 3 2 0
+door U 0 0 2 4 6
+door L 0 5 2 1 9
+door R 6 3 2 0 6
+door D 6 4 1 7 0
+door L 0 1 1 8 0
+end
+level 491 time 90 par 24 proven 0 limit 29 score 592
+.dmqqg
+ddm.qg
+.h.kkl
+hhhkkl
+ccaaal
+on.a..
+o.i...
+pbiiee
+bbffej
+colors 64447195497774372
+door D 4 8 2 1 0
+door R 5 1 2 5 0
+door U 3 0 2 7 0
+door R 5 5 2 9 0
+door R 5 3 2 2 0
+door L 0 2 2 3 0
+door L 0 6 2 4 0
+door D 1 8 3 6 0
+end
+level 492 time 115 par 28 proven 0 limit 34 score 823
+qqeef..
+qb.bfcj
+rbbbfcj
+ra..kcc
+.aokkkl
+ppddg.l
+ppd.ggl
+mi..h..
+minhhh.
+colors 960327533540903315
+door L 0 0 3 0 0
+door R 6 1 2 4 14
+door U 4 0 2 5 0
+door L 0 6 1 2 0
+door L 0 3 2 3 0
+door D 3 8 1 9 0
+door R 6 5 2 6 16
+door U 3 0 1 7 0
+door U 0 0 2 1 12
+end
+level 493 time 100 par 24 proven 0 limit 29 score 731
+bbbocl
+.fffcl
+.afccl
+#a.d.#
+#aadd#
+een.g.
+ekkig.
+jj.mhh
+colors 590236477773225
+door D 2 7 2 7 0
+door U 4 0 2 5 0
+door R 5 5 2 2 0
+door L 0 0 3 3 0
+door R 5 7 1 9 0
+door U 1 0 2 0 0
+door U 0 0 1 4 0
+door L 0 6 2 6 0
+end
+level 494 time 110 par 27 proven 0 limit 32 score 752
+....llp
+aaa.lgp
+fa.ccgg
+f..#jmg
+eeb#kkk
+ebbbhdd
+.ib.hdd
+ii...no
+colors 5043478248526228
+door R 6 5 2 5 0
+door L 0 0 2 7 9
+door L 0 3 3 0 7
+door D 2 7 1 6 0
+door R 6 1 2 2 0
+door U 2 0 2 3 8
+door D 3 7 2 8 0
+door L 0 6 2 4 0
+end
+level 495 time 105 par 21 proven 0 limit 25 score 823
+#bbb..#
+.jjggg.
+..jgdda
+...g..a
+cceeeaa
+cc.e.hk
+ccllihk
+#ffiih#
+colors 589403828991
+door R 6 3 3 5 0
+door L 0 2 3 8 0
+door D 1 7 2 9 0
+door U 2 0 3 0 10
+door R 6 2 1 4 0
+door L 0 1 1 1 0
+door L 1 7 1 3 7
+door D 3 7 1 2 0
+end
+level 496 time 90 par 24 proven 0 limit 29 score 586
+khhdd.f
+kkhddff
+.aaao..
+.a.cce.
+.acc.e.
+mbbbeep
+mnnblll
+jiig.gl
+jjiggg.
+colors 5419638440683131
+door L 0 1 3 6 0
+door L 0 5 2 1 0
+door D 0 8 3 4 0
+door R 6 4 2 3 0
+door U 4 0 3 5 15
+door R 6 2 2 0 12
+door D 4 8 3 8 0
+door U 0 0 2 9 0
+end
+level 497 time 110 par 28 proven 0 limit 34 score 805
+pil#.g.
+p.l#ogg
+ddd.ogj
+d.bb.cj
+..b.acc
+feeeaac
+fnneahh
+.nn#hhm
+.qq#kkm
+colors 47873752299555809
+door R 6 2 3 4 0
+door R 6 5 2 2 0
+door D 1 8 2 5 0
+door D 6 8 1 0 0
+door U 1 0 2 9 0
+door U 4 0 2 8 0
+door L 0 1 2 7 0
+door L 0 6 2 3 0
+end
+level 498 time 110 par 26 proven 0 limit 31 score 784
+ihhhcmm
+i..ccd.
+ia.nddd
+.aa#gdb
+.a.#..b
+eeejjjb
+.kkkfff
+ll.o.f.
+colors 283991714044272
+door U 1 0 2 3 13
+door L 0 3 1 0 0
+door R 6 3 3 8 9
+door D 4 7 3 4 0
+door L 0 1 2 1 0
+door U 4 0 2 2 0
+door L 0 5 3 9 0
+door U 6 0 1 7 0
+end
+level 499 time 90 par 19 proven 1 limit 23 score 719
+.aabb.
+aafb..
+llff..
+jlfdd.
+eiiddk
+eic.g.
+ecccgg
+hhh.g.
+colors 676455821016
+door U 1 0 2 7 0
+door L 0 2 2 6 0
+door R 5 0 2 1 0
+door U 0 0 1 0 0
+door D 4 7 2 5 0
+door U 3 0 2 4 0
+door R 5 3 1 2 0
+door L 0 4 3 8 0
+end
+level 500 time 105 par 23 proven 0 limit 28 score 805
+..g###
+ccg.##
+cc.d.#
+cc.dii
+bbjdmm
+bbaeee
+laaehf
+kkk.ff
+colors 5842932590810
+door R 5 4 2 5 0
+door L 0 6 2 9 0
+door L 0 2 3 4 0
+door R 5 3 1 0 0
+door U 3 1 1 1 0
+door D 2 7 2 3 12
+door L 0 0 2 8 0
+door U 5 3 1 2 0
+end
