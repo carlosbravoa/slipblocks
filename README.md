@@ -66,3 +66,7 @@ these per level range and fail when levels get obvious or stop getting harder.
 ## Not done yet
 
 Android project, music. Time limits come from a formula and need playtesting.
+
+## License
+
+MIT, see `LICENSE`. SDL3, built into the releases, has its own zlib license.
