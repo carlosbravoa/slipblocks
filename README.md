@@ -4,6 +4,12 @@ A sliding-block color puzzle: drag each block through free space to a door of it
 show a number that drops by one for every block that leaves; at zero they open and show their color.
 C++20, SDL3, CMake. Shapes, letters and sounds are all made in code; there are no asset files.
 
+<p align="center">
+  <img src="docs/start.png" width="30%" alt="Level 40: a stepped board with two gray doors that still count down">
+  <img src="docs/drag.png" width="30%" alt="Level 100: a pink block has just left and an orange one is being dragged">
+  <img src="docs/win.png" width="30%" alt="Level 25 cleared with three stars">
+</p>
+
 ## Build and run
 
     brew install sdl3 cmake ninja        # once
